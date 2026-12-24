@@ -1,0 +1,6 @@
+{
+  "name": "ASYL TOUR",
+  "description": "ASYL TOUR — международная платформа внутреннего туризма Кыргызстана: авторские маршруты, интерактивная карта, культура кочевников, путеводитель и ИИ-помощник.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

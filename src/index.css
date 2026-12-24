@@ -1,0 +1,172 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-navy-950: #091d31;
+  --color-navy-900: #0f2942;
+  --color-navy-800: #173a5c;
+  --color-navy-700: #23507a;
+  --color-sky-soft: #e6f1f8;
+  --color-sky-mist: #f3f7fb;
+  --color-sky-brand: #4a90b8;
+  --color-sky-bright: #6eb0d6;
+  --color-gold-600: #9f7420;
+  --color-gold-500: #c59b3b;
+  --color-gold-400: #dfb95e;
+  --color-gold-100: #f7eed6;
+  --color-felt-ivory: #fbf8f1;
+  --color-felt-sand: #f4eee0;
+  --color-ethno-crimson: #8f3228;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-urdu: "Noto Naskh Arabic", "Manrope", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #fbf8f1;
+    color: #0f2942;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html[dir="rtl"] {
+    font-family: var(--font-urdu);
+  }
+
+  html[dir="rtl"] .font-display {
+    font-family: var(--font-urdu);
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #fbf8f1;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c59b3b;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.ornament-rule {
+  background-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(197, 155, 59, 0.55) 18%,
+    rgba(143, 50, 40, 0.3) 50%,
+    rgba(197, 155, 59, 0.55) 82%,
+    transparent 100%
+  );
+  height: 1px;
+}
+
+.shyrdak-pattern-bg {
+  background-color: #f4eee0;
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M32 6L58 32L32 58L6 32L32 6Z' fill='none' stroke='%230F2942' stroke-opacity='0.055' stroke-width='1.1'/%3E%3Cpath d='M32 16L48 32L32 48L16 32L32 16Z' fill='none' stroke='%23C59B3B' stroke-opacity='0.09' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='2.5' fill='%238F3228' fill-opacity='0.06'/%3E%3C/svg%3E");
+  background-size: 64px 64px;
+}
+
+.ethno-felt-light {
+  background-color: #fbf8f1;
+  background-image: url("data:image/svg+xml,%3Csvg width='48' height='48' viewBox='0 0 48 48' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M24 4L44 24L24 44L4 24Z' fill='none' stroke='%23C59B3B' stroke-opacity='0.055' stroke-width='0.9'/%3E%3C/svg%3E");
+  background-size: 48px 48px;
+}
+
+.ethno-navy-texture {
+  background-color: #0f2942;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 8L52 30L30 52L8 30L30 8Z' fill='none' stroke='%23DFB95E' stroke-opacity='0.08' stroke-width='1'/%3E%3Ccircle cx='30' cy='30' r='2' fill='%23DFB95E' fill-opacity='0.09'/%3E%3C/svg%3E");
+  background-size: 60px 60px;
+}
+
+.asyl-fade-up {
+  animation: asylFadeUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes asylFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.asyl-modal-in {
+  animation: asylModalIn 0.24s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes asylModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .asyl-fade-up,
+  .asyl-modal-in {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Custom Leaflet controls & marker polish */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background-color: #eaf3f9;
+  z-index: 1;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(15, 41, 66, 0.16);
+  border: 1px solid rgba(197, 155, 59, 0.25);
+  padding: 0;
+}
+
+.leaflet-popup-content {
+  margin: 0;
+}
+
+.asyl-map-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  background: #0f2942;
+  border: 2px solid #f7eed6;
+  box-shadow: 0 4px 12px rgba(15, 41, 66, 0.35);
+  color: #dfb95e;
+  transition: transform 0.18s ease, background-color 0.18s ease;
+  cursor: pointer;
+}
+
+.asyl-map-pin:hover,
+.asyl-map-pin.active {
+  background: #8f3228;
+  color: #f7eed6;
+  transform: scale(1.16);
+}

@@ -1,0 +1,228 @@
+import {useMemo, useState} from 'react';
+import {Instagram, Play, Settings, Star} from 'lucide-react';
+import {useApp} from '../context/AppContext';
+import {MEDIA} from '../data/assets';
+import {LANGUAGES, UI} from '../data/translations';
+import {SafeImage} from '../components/SafeImage';
+import {EthnoCardCorners, KyrgyzDivider, TundukEmblem} from '../components/KyrgyzOrnament';
+import type {Language} from '../types';
+
+export function AboutPage() {
+  const {lang, adminState, setIsInstagramOpen, setIsAdminOpen, navigate} = useApp();
+  const [reviewLangFilter, setReviewLangFilter] = useState<Language | 'all'>('all');
+
+  const filteredReviews = useMemo(() => {
+    if (reviewLangFilter === 'all') return adminState.reviews;
+    return adminState.reviews.filter((r) => r.language === reviewLangFilter);
+  }, [adminState.reviews, reviewLangFilter]);
+
+  const pillars = [
+    {num: '01', text: 'DISCOVER KYRGYZSTAN'},
+    {num: '02', text: 'EXPERIENCE NOMADIC CULTURE'},
+    {num: '03', text: 'EXPLORE THE MOUNTAINS'},
+    {num: '04', text: 'FEEL THE SPIRIT OF KYRGYZSTAN'},
+  ];
+
+  return (
+    <div className="pt-24 pb-20 ethno-felt-light min-h-screen">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8">
+        {/* Brand Mission */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch pb-14 border-b border-gold-500/25">
+          <div className="lg:col-span-6 flex flex-col justify-center">
+            <div className="flex items-center gap-2.5 text-ethno-crimson mb-3">
+              <TundukEmblem className="w-6 h-6 text-gold-600" />
+              <span className="text-xs font-semibold tracking-wider">ASYL TOUR / АСЫЛ ТУР</span>
+            </div>
+            <h1 className="font-display text-4xl sm:text-5xl font-semibold text-navy-900 leading-tight">
+              {UI.about.title[lang]}
+            </h1>
+            <p className="mt-4 text-base sm:text-lg text-navy-800/80 leading-relaxed max-w-xl">
+              {UI.about.missionSubtitle[lang]}
+            </p>
+            <p className="mt-4 text-sm text-navy-800/75 leading-relaxed max-w-xl">
+              {UI.home.aboutDesc[lang]}
+            </p>
+
+            <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 pt-6 border-t border-navy-900/10">
+              {pillars.map((p) => (
+                <div key={p.num}>
+                  <span className="text-xs font-semibold text-gold-600 tabular-nums">{p.num}.</span>
+                  <p className="text-xs font-semibold tracking-wider text-navy-900 mt-1">{p.text}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="relative lg:col-span-6 overflow-hidden rounded-lg min-h-[320px] border border-gold-500/30 p-2 bg-white">
+            <div className="w-full h-full overflow-hidden rounded">
+              <SafeImage
+                src={MEDIA.horsesRider}
+                alt="ASYL TOUR"
+                loading="eager"
+                className="w-full h-full object-cover"
+              />
+            </div>
+            <EthnoCardCorners />
+          </div>
+        </div>
+
+        {/* Travel Stories (Reviews — clearly labeled demo examples with real dynamic count) */}
+        <section className="py-16">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-6">
+            <div>
+              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-navy-900">
+                {UI.about.reviewsTitle[lang]}
+              </h2>
+              <p className="mt-2 text-xs text-navy-800/65 max-w-xl leading-relaxed">
+                {UI.about.reviewsDemoNotice[lang]}
+              </p>
+            </div>
+            <div className="text-sm text-navy-800/75 tabular-nums whitespace-nowrap">
+              {UI.about.publishedCount[lang]}:{' '}
+              <strong className="text-navy-900">{adminState.reviews.length}</strong>
+            </div>
+          </div>
+
+          {/* Language Filter for Reviews */}
+          <div className="flex flex-wrap items-center gap-2 mb-8">
+            <button
+              onClick={() => setReviewLangFilter('all')}
+              className={`px-3 py-1.5 rounded-md text-xs font-semibold cursor-pointer transition-colors ${
+                reviewLangFilter === 'all'
+                  ? 'bg-navy-900 text-white'
+                  : 'bg-sky-mist text-navy-800 hover:bg-sky-soft'
+              }`}
+            >
+              {UI.about.allLanguages[lang]}
+            </button>
+            {LANGUAGES.map((lOpt) => (
+              <button
+                key={lOpt.code}
+                onClick={() => setReviewLangFilter(lOpt.code)}
+                className={`px-3 py-1.5 rounded-md text-xs font-semibold cursor-pointer transition-colors ${
+                  reviewLangFilter === lOpt.code
+                    ? 'bg-navy-900 text-white'
+                    : 'bg-sky-mist text-navy-800 hover:bg-sky-soft'
+                }`}
+              >
+                {lOpt.short}
+              </button>
+            ))}
+          </div>
+
+          {filteredReviews.length === 0 ? (
+            <p className="py-10 text-center text-sm text-navy-800/60 border border-navy-900/10 rounded-lg bg-sky-mist">
+              {UI.tours.noMatches[lang]}
+            </p>
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {filteredReviews.map((review) => (
+                <article
+                  key={review.id}
+                  className="relative p-6 rounded-lg border border-gold-500/25 bg-white flex flex-col justify-between gap-5"
+                >
+                  <EthnoCardCorners />
+                  <div>
+                    <div className="flex items-center justify-between gap-3 mb-4">
+                      <div className="flex items-center gap-0.5 text-gold-500" aria-label={`${review.rating} / 5`}>
+                        {Array.from({length: 5}).map((_, i) => (
+                          <Star
+                            key={i}
+                            className={`w-4 h-4 ${i < review.rating ? 'fill-current' : 'opacity-25'}`}
+                          />
+                        ))}
+                      </div>
+                      <span className="text-xs text-navy-800/55">
+                        {review.isDemo ? UI.about.demoBadge[lang] : 'Verified'} · {review.language.toUpperCase()}
+                      </span>
+                    </div>
+                    <p className="text-sm sm:text-base text-navy-800/85 leading-relaxed">
+                      “{review.text[lang]}”
+                    </p>
+                  </div>
+
+                  <div className="flex items-center justify-between gap-4 pt-4 border-t border-navy-900/8">
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 rounded-full bg-navy-900 text-gold-400 flex items-center justify-center text-xs font-semibold shrink-0">
+                        {review.initials}
+                      </div>
+                      <div>
+                        <p className="text-sm font-semibold text-navy-900">{review.name}</p>
+                        <p className="text-xs text-navy-800/60">{review.country[lang]}</p>
+                      </div>
+                    </div>
+                    {review.tourSlug && (
+                      <button
+                        onClick={() => navigate('tour-detail', {tourSlug: review.tourSlug})}
+                        className="text-xs font-medium text-sky-brand hover:text-navy-900 transition-colors cursor-pointer"
+                      >
+                        {UI.tours.details[lang]} →
+                      </button>
+                    )}
+                  </div>
+                </article>
+              ))}
+            </div>
+          )}
+        </section>
+
+        <KyrgyzDivider className="my-4" />
+
+        {/* Compact Instagram Videos + Owner Admin Access */}
+        <section className="py-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="p-7 rounded-lg bg-sky-mist border border-navy-900/10 flex flex-col justify-between">
+            <div>
+              <p className="text-xs font-semibold text-gold-600 mb-2">
+                {UI.home.instagramLabel[lang]}
+              </p>
+              <h3 className="font-display text-2xl sm:text-3xl font-semibold text-navy-900">
+                {UI.home.watchVideos[lang]}
+              </h3>
+              <p className="mt-2 text-sm text-navy-800/75 leading-relaxed">
+                {UI.instagram.demoNotice[lang]}
+              </p>
+            </div>
+            <div className="mt-6 flex flex-wrap items-center gap-3">
+              <button
+                onClick={() => setIsInstagramOpen(true)}
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-navy-900 text-white text-sm font-semibold hover:bg-navy-800 transition-colors cursor-pointer"
+              >
+                <Play className="w-4 h-4 text-gold-400" />
+                <span>{UI.home.watchVideos[lang]}</span>
+              </button>
+              <a
+                href={adminState.settings.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-navy-800 hover:text-navy-900"
+              >
+                <Instagram className="w-4 h-4" />
+                <span>{adminState.settings.instagramHandle}</span>
+              </a>
+            </div>
+          </div>
+
+          <div className="p-7 rounded-lg bg-white border border-navy-900/10 flex flex-col justify-between">
+            <div>
+              <p className="text-xs font-semibold text-navy-800/55 mb-2">ASYL TOUR CMS</p>
+              <h3 className="font-display text-2xl sm:text-3xl font-semibold text-navy-900">
+                {UI.about.adminTitle[lang]}
+              </h3>
+              <p className="mt-2 text-sm text-navy-800/75 leading-relaxed">
+                {UI.about.adminDesc[lang]}
+              </p>
+            </div>
+            <div className="mt-6">
+              <button
+                onClick={() => setIsAdminOpen(true)}
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-navy-900/20 text-navy-900 text-sm font-semibold hover:bg-sky-mist transition-colors cursor-pointer"
+              >
+                <Settings className="w-4 h-4 text-gold-600" />
+                <span>{UI.footer.adminAccess[lang]}</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  );
+}
