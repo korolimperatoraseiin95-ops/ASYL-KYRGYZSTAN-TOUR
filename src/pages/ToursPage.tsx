@@ -3,6 +3,7 @@ import {ArrowRight, Compass, RotateCcw} from 'lucide-react';
 import {useApp} from '../context/AppContext';
 import {DESTINATIONS} from '../data/destinations';
 import {UI} from '../data/translations';
+import {TumarStrip} from '../components/KyrgyzOrnament';
 import {SafeImage} from '../components/SafeImage';
 import type {RegionId, SeasonId, TourCategory} from '../types';
 
@@ -70,21 +71,21 @@ export function ToursPage() {
   ];
 
   return (
-    <div className="pt-24 pb-20 bg-white min-h-screen">
+    <div className="pt-24 pb-20 ethno-felt-light min-h-screen">
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
         {/* Page Header + SINGLE compact hidden Trip Builder button */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-navy-900/10">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-earth-900/10">
           <div>
-            <h1 className="font-display text-4xl sm:text-5xl font-semibold text-navy-900">
+            <h1 className="ethno-title font-display text-4xl sm:text-5xl font-semibold text-earth-900">
               {UI.tours.pageTitle[lang]}
             </h1>
-            <p className="mt-2.5 text-base text-navy-800/75 max-w-2xl">
+            <p className="mt-2.5 text-base text-earth-800/75 max-w-2xl">
               {UI.tours.pageSubtitle[lang]}
             </p>
           </div>
           <button
             onClick={() => setIsBuilderOpen(true)}
-            className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-md bg-navy-900 text-white text-sm font-semibold hover:bg-navy-800 transition-colors cursor-pointer whitespace-nowrap shrink-0 self-start md:self-auto"
+            className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-md bg-ethno-crimson text-white text-sm font-semibold hover:bg-ethno-wine transition-colors cursor-pointer whitespace-nowrap shrink-0 self-start md:self-auto"
           >
             <Compass className="w-4 h-4 text-gold-400" />
             <span>{UI.tours.buildTrip[lang]}</span>
@@ -92,13 +93,13 @@ export function ToursPage() {
         </div>
 
         {/* Clean Filters Row */}
-        <div className="py-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 border-b border-navy-900/8">
-          <label className="flex flex-col gap-1.5 text-xs font-medium text-navy-800/70">
+        <div className="py-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 border-b border-earth-900/8">
+          <label className="flex flex-col gap-1.5 text-xs font-medium text-earth-800/70">
             <span>{UI.builder.destination[lang]}</span>
             <select
               value={tourDestinationFilter}
               onChange={(e) => setTourDestinationFilter(e.target.value as typeof tourDestinationFilter)}
-              className="h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900 focus:border-sky-brand focus:outline-none"
+              className="h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900 focus:border-ethno-indigo focus:outline-none"
             >
               <option value="all">{UI.tours.all[lang]}</option>
               {DESTINATIONS.map((dest) => (
@@ -109,12 +110,12 @@ export function ToursPage() {
             </select>
           </label>
 
-          <label className="flex flex-col gap-1.5 text-xs font-medium text-navy-800/70">
+          <label className="flex flex-col gap-1.5 text-xs font-medium text-earth-800/70">
             <span>{UI.tours.filterRegion[lang]}</span>
             <select
               value={regionFilter}
               onChange={(e) => setRegionFilter(e.target.value as RegionId | 'all')}
-              className="h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900 focus:border-sky-brand focus:outline-none"
+              className="h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900 focus:border-ethno-indigo focus:outline-none"
             >
               <option value="all">{UI.tours.all[lang]}</option>
               {regionOptions.map((r) => (
@@ -125,12 +126,12 @@ export function ToursPage() {
             </select>
           </label>
 
-          <label className="flex flex-col gap-1.5 text-xs font-medium text-navy-800/70">
+          <label className="flex flex-col gap-1.5 text-xs font-medium text-earth-800/70">
             <span>{UI.tours.filterDuration[lang]}</span>
             <select
               value={durationFilter}
               onChange={(e) => setDurationFilter(e.target.value as DurationFilter)}
-              className="h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900 focus:border-sky-brand focus:outline-none"
+              className="h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900 focus:border-ethno-indigo focus:outline-none"
             >
               <option value="all">{UI.tours.all[lang]}</option>
               <option value="1-2">{UI.tours.durations['1-2'][lang]}</option>
@@ -140,12 +141,12 @@ export function ToursPage() {
             </select>
           </label>
 
-          <label className="flex flex-col gap-1.5 text-xs font-medium text-navy-800/70">
+          <label className="flex flex-col gap-1.5 text-xs font-medium text-earth-800/70">
             <span>{UI.tours.filterSeason[lang]}</span>
             <select
               value={seasonFilter}
               onChange={(e) => setSeasonFilter(e.target.value as SeasonId | 'all')}
-              className="h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900 focus:border-sky-brand focus:outline-none"
+              className="h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900 focus:border-ethno-indigo focus:outline-none"
             >
               <option value="all">{UI.tours.all[lang]}</option>
               {seasonOptions.map((s) => (
@@ -156,12 +157,12 @@ export function ToursPage() {
             </select>
           </label>
 
-          <label className="flex flex-col gap-1.5 text-xs font-medium text-navy-800/70">
+          <label className="flex flex-col gap-1.5 text-xs font-medium text-earth-800/70">
             <span>{UI.tours.filterCategory[lang]}</span>
             <select
               value={categoryFilter}
               onChange={(e) => setCategoryFilter(e.target.value as TourCategory | 'all')}
-              className="h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900 focus:border-sky-brand focus:outline-none"
+              className="h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900 focus:border-ethno-indigo focus:outline-none"
             >
               <option value="all">{UI.tours.all[lang]}</option>
               {categoryOptions.map((c) => (
@@ -173,14 +174,14 @@ export function ToursPage() {
           </label>
         </div>
 
-        <div className="py-4 flex items-center justify-between gap-4 text-xs text-navy-800/65">
+        <div className="py-4 flex items-center justify-between gap-4 text-xs text-earth-800/65">
           <p className="tabular-nums">
             {filteredTours.length} / {tours.length}
           </p>
           {hasActiveFilters && (
             <button
               onClick={resetAll}
-              className="inline-flex items-center gap-1.5 font-medium text-navy-900 hover:text-sky-brand transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 font-medium text-earth-900 hover:text-ethno-indigo transition-colors cursor-pointer"
             >
               <RotateCcw className="w-3.5 h-3.5" />
               <span>{UI.tours.resetFilters[lang]}</span>
@@ -190,20 +191,20 @@ export function ToursPage() {
 
         {/* Catalog Grid */}
         {filteredTours.length === 0 ? (
-          <div className="my-12 py-16 px-6 text-center rounded-lg border border-navy-900/10 bg-sky-mist">
-            <p className="text-base text-navy-800/80 max-w-md mx-auto">
+          <div className="my-12 py-16 px-6 text-center rounded-lg border border-earth-900/10 bg-felt-wool">
+            <p className="text-base text-earth-800/80 max-w-md mx-auto">
               {UI.tours.noMatches[lang]}
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <button
                 onClick={resetAll}
-                className="px-5 py-2.5 rounded-md border border-navy-900/20 text-sm font-medium text-navy-900 hover:bg-white cursor-pointer"
+                className="px-5 py-2.5 rounded-md border border-earth-900/20 text-sm font-medium text-earth-900 hover:bg-white cursor-pointer"
               >
                 {UI.tours.resetFilters[lang]}
               </button>
               <button
                 onClick={() => setIsBuilderOpen(true)}
-                className="px-5 py-2.5 rounded-md bg-navy-900 text-white text-sm font-semibold hover:bg-navy-800 cursor-pointer"
+                className="px-5 py-2.5 rounded-md bg-ethno-crimson text-white text-sm font-semibold hover:bg-ethno-wine cursor-pointer"
               >
                 {UI.tours.buildTrip[lang]}
               </button>
@@ -214,11 +215,11 @@ export function ToursPage() {
             {filteredTours.map((tour) => (
               <article
                 key={tour.id}
-                className="group flex flex-col border border-navy-900/10 rounded-lg overflow-hidden bg-white hover:border-navy-900/25 transition-colors"
+                className="group flex flex-col border border-earth-900/10 rounded-lg overflow-hidden bg-white hover:border-earth-900/25 transition-colors"
               >
                 <button
                   onClick={() => navigate('tour-detail', {tourSlug: tour.slug})}
-                  className="relative aspect-[4/3] overflow-hidden cursor-pointer bg-sky-mist"
+                  className="relative aspect-[4/3] overflow-hidden cursor-pointer bg-felt-wool"
                 >
                   <SafeImage
                     src={tour.image}
@@ -226,8 +227,9 @@ export function ToursPage() {
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </button>
+                <TumarStrip />
                 <div className="p-5 flex-1 flex flex-col">
-                  <p className="text-xs text-navy-800/60 mb-2">
+                  <p className="text-xs text-earth-800/60 mb-2">
                     <span>{UI.tours.regions[tour.region][lang]}</span>
                     <span aria-hidden="true"> · </span>
                     <span className="tabular-nums">
@@ -236,19 +238,19 @@ export function ToursPage() {
                     <span aria-hidden="true"> · </span>
                     <span>{UI.tours.categories[tour.category][lang]}</span>
                   </p>
-                  <h2 className="font-display text-2xl font-semibold text-navy-900 leading-snug">
+                  <h2 className="font-display text-2xl font-semibold text-earth-900 leading-snug">
                     {tour.title[lang]}
                   </h2>
-                  <p className="mt-2 text-sm text-navy-800/75 leading-relaxed line-clamp-3 flex-1">
+                  <p className="mt-2 text-sm text-earth-800/75 leading-relaxed line-clamp-3 flex-1">
                     {tour.shortDescription[lang]}
                   </p>
-                  <div className="mt-5 pt-4 border-t border-navy-900/10 flex items-center justify-between gap-4">
-                    <span className="text-xs text-navy-800/60 truncate">
+                  <div className="mt-5 pt-4 border-t border-earth-900/10 flex items-center justify-between gap-4">
+                    <span className="text-xs text-earth-800/60 truncate">
                       {tour.priceNote || UI.tours.priceOnRequest[lang]}
                     </span>
                     <button
                       onClick={() => navigate('tour-detail', {tourSlug: tour.slug})}
-                      className="inline-flex items-center gap-1 text-sm font-semibold text-navy-900 hover:text-gold-600 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                      className="inline-flex items-center gap-1 text-sm font-semibold text-earth-900 hover:text-gold-600 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                     >
                       <span>{UI.tours.details[lang]}</span>
                       <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
@@ -260,7 +262,7 @@ export function ToursPage() {
           </div>
         )}
 
-        <p className="mt-10 text-xs text-navy-800/55">{UI.tours.adminNote[lang]}</p>
+        <p className="mt-10 text-xs text-earth-800/55">{UI.tours.adminNote[lang]}</p>
       </div>
     </div>
   );

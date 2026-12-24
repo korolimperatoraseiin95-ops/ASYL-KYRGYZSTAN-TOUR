@@ -2,6 +2,7 @@ import {useEffect, useRef, useState, type FormEvent} from 'react';
 import L from 'leaflet';
 import {Clock, Instagram, MapPin, MessageCircle, Phone} from 'lucide-react';
 import {useApp} from '../context/AppContext';
+import {addBaseTiles} from '../data/mapTiles';
 import {UI} from '../data/translations';
 
 const OFFICE_COORDS: [number, number] = [42.8753, 74.6143]; // Bishkek, Usenbaeva St 106 area near TSUM / Beren Gold
@@ -23,10 +24,7 @@ export function ContactsPage() {
       zoom: 15,
       scrollWheelZoom: false,
     });
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-      attribution: '&copy; OpenStreetMap &copy; CARTO',
-      maxZoom: 19,
-    }).addTo(map);
+    addBaseTiles(map);
 
     const icon = L.divIcon({
       className: 'asyl-custom-marker',
@@ -41,8 +39,8 @@ export function ContactsPage() {
       .addTo(map)
       .bindPopup(
         `<div style="padding:10px 12px;font-family:Manrope,sans-serif;">
-          <strong style="color:#0F2942;font-size:13px;">ASYL TOUR / АСЫЛ ТУР</strong>
-          <div style="color:#334155;font-size:12px;margin-top:3px;">Усенбаева, 106, офис 501</div>
+          <strong style="color:#3A1A12;font-size:13px;">ASYL TOUR / АСЫЛ ТУР</strong>
+          <div style="color:#5A3020;font-size:12px;margin-top:3px;">Усенбаева, 106, офис 501</div>
         </div>`,
       )
       .openPopup();
@@ -71,13 +69,13 @@ export function ContactsPage() {
   };
 
   return (
-    <div className="pt-24 pb-20 bg-white min-h-screen">
+    <div className="pt-24 pb-20 ethno-felt-light min-h-screen">
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
-        <div className="pb-10 border-b border-navy-900/10 max-w-3xl">
-          <h1 className="font-display text-4xl sm:text-5xl font-semibold text-navy-900">
+        <div className="pb-10 border-b border-earth-900/10 max-w-3xl">
+          <h1 className="ethno-title font-display text-4xl sm:text-5xl font-semibold text-earth-900">
             {UI.contacts.title[lang]}
           </h1>
-          <p className="mt-3 text-base text-navy-800/75 leading-relaxed">
+          <p className="mt-3 text-base text-earth-800/75 leading-relaxed">
             {UI.contacts.subtitle[lang]}
           </p>
         </div>
@@ -88,26 +86,26 @@ export function ContactsPage() {
             <div className="space-y-5 text-sm">
               <div>
                 <p className="text-xs font-semibold text-gold-600 mb-1">ASYL TOUR / АСЫЛ ТУР</p>
-                <p className="flex items-start gap-2.5 text-navy-900 leading-relaxed">
-                  <MapPin className="w-4 h-4 mt-1 text-navy-800/60 shrink-0" />
+                <p className="flex items-start gap-2.5 text-earth-900 leading-relaxed">
+                  <MapPin className="w-4 h-4 mt-1 text-earth-800/60 shrink-0" />
                   <span>{UI.contacts.addressValue[lang]}</span>
                 </p>
               </div>
               <div>
-                <p className="text-xs font-semibold text-navy-800/60 mb-1">
+                <p className="text-xs font-semibold text-earth-800/60 mb-1">
                   {UI.contacts.hoursLabel[lang]}
                 </p>
-                <p className="flex items-start gap-2.5 text-navy-900">
-                  <Clock className="w-4 h-4 mt-0.5 text-navy-800/60 shrink-0" />
+                <p className="flex items-start gap-2.5 text-earth-900">
+                  <Clock className="w-4 h-4 mt-0.5 text-earth-800/60 shrink-0" />
                   <span>{UI.contacts.hoursValue[lang]}</span>
                 </p>
               </div>
               <div>
-                <p className="text-xs font-semibold text-navy-800/60 mb-1">
+                <p className="text-xs font-semibold text-earth-800/60 mb-1">
                   {UI.contacts.phoneLabel[lang]}
                 </p>
-                <p className="flex items-center gap-2.5 text-navy-900 font-medium tabular-nums">
-                  <Phone className="w-4 h-4 text-navy-800/60 shrink-0" />
+                <p className="flex items-center gap-2.5 text-earth-900 font-medium tabular-nums">
+                  <Phone className="w-4 h-4 text-earth-800/60 shrink-0" />
                   <span dir="ltr">{adminState.settings.phone}</span>
                 </p>
               </div>
@@ -116,7 +114,7 @@ export function ContactsPage() {
                   href={buildWhatsAppUrl('Hello ASYL TOUR!')}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-navy-900 text-white text-xs font-semibold hover:bg-navy-800 transition-colors"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-ethno-crimson text-white text-xs font-semibold hover:bg-ethno-wine transition-colors"
                 >
                   <MessageCircle className="w-4 h-4 text-gold-400" />
                   <span>WhatsApp</span>
@@ -125,7 +123,7 @@ export function ContactsPage() {
                   href={adminState.settings.instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-navy-900/20 text-navy-900 text-xs font-semibold hover:bg-sky-mist transition-colors"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-earth-900/20 text-earth-900 text-xs font-semibold hover:bg-felt-wool transition-colors"
                 >
                   <Instagram className="w-4 h-4 text-gold-600" />
                   <span>{adminState.settings.instagramHandle}</span>
@@ -135,40 +133,40 @@ export function ContactsPage() {
 
             <form
               onSubmit={handleSubmit}
-              className="p-6 rounded-lg border border-navy-900/12 bg-sky-mist space-y-4"
+              className="p-6 rounded-lg border border-earth-900/12 bg-felt-wool space-y-4"
             >
-              <h2 className="font-display text-2xl font-semibold text-navy-900">
+              <h2 className="font-display text-2xl font-semibold text-earth-900">
                 {UI.contacts.contactBtn[lang]}
               </h2>
 
-              <label className="block text-xs font-medium text-navy-800/75">
+              <label className="block text-xs font-medium text-earth-800/75">
                 <span>{UI.booking.name[lang]}</span>
                 <input
                   type="text"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900 focus:border-sky-brand focus:outline-none"
+                  className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900 focus:border-ethno-indigo focus:outline-none"
                 />
               </label>
 
-              <label className="block text-xs font-medium text-navy-800/75">
+              <label className="block text-xs font-medium text-earth-800/75">
                 <span>{UI.booking.phone[lang]}</span>
                 <input
                   type="text"
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   dir="ltr"
-                  className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900 focus:border-sky-brand focus:outline-none"
+                  className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900 focus:border-ethno-indigo focus:outline-none"
                 />
               </label>
 
-              <label className="block text-xs font-medium text-navy-800/75">
+              <label className="block text-xs font-medium text-earth-800/75">
                 <span>{UI.contacts.messageLabel[lang]}</span>
                 <textarea
                   rows={3}
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
-                  className="mt-1.5 w-full p-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900 focus:border-sky-brand focus:outline-none resize-none"
+                  className="mt-1.5 w-full p-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900 focus:border-ethno-indigo focus:outline-none resize-none"
                 />
               </label>
 
@@ -176,16 +174,16 @@ export function ContactsPage() {
 
               <button
                 type="submit"
-                className="w-full py-2.5 px-5 rounded-md bg-navy-900 text-white text-sm font-semibold hover:bg-navy-800 transition-colors cursor-pointer"
+                className="w-full py-2.5 px-5 rounded-md bg-ethno-crimson text-white text-sm font-semibold hover:bg-ethno-wine transition-colors cursor-pointer"
               >
                 {UI.booking.submit[lang]}
               </button>
-              <p className="text-xs text-navy-800/60">{UI.contacts.formSentNote[lang]}</p>
+              <p className="text-xs text-earth-800/60">{UI.contacts.formSentNote[lang]}</p>
             </form>
           </div>
 
           {/* Office Map */}
-          <div className="lg:col-span-7 rounded-lg overflow-hidden border border-navy-900/12 min-h-[420px] bg-sky-soft">
+          <div className="lg:col-span-7 rounded-lg overflow-hidden border border-earth-900/12 min-h-[420px] bg-felt-warm">
             <div ref={mapRef} className="w-full h-full min-h-[420px]" />
           </div>
         </div>

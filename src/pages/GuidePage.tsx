@@ -10,13 +10,13 @@ export function GuidePage() {
   const [openFaq, setOpenFaq] = useState<string | null>(FAQ_ITEMS[0].id);
 
   return (
-    <div className="pt-24 pb-20 bg-white min-h-screen">
+    <div className="pt-24 pb-20 ethno-felt-light min-h-screen">
       <div className="max-w-5xl mx-auto px-5 sm:px-8">
-        <div className="pb-10 border-b border-navy-900/10">
-          <h1 className="font-display text-4xl sm:text-5xl font-semibold text-navy-900">
+        <div className="pb-10 border-b border-earth-900/10">
+          <h1 className="ethno-title font-display text-4xl sm:text-5xl font-semibold text-earth-900">
             {UI.guide.title[lang]}
           </h1>
-          <p className="mt-3 text-base text-navy-800/75 max-w-2xl">
+          <p className="mt-3 text-base text-earth-800/75 max-w-2xl">
             {UI.guide.subtitle[lang]}
           </p>
         </div>
@@ -30,8 +30,8 @@ export function GuidePage() {
                 key={topic.id}
                 className={`rounded-lg border transition-colors ${
                   isOpen
-                    ? 'border-navy-900/25 bg-sky-mist md:col-span-2'
-                    : 'border-navy-900/10 bg-white hover:border-navy-900/20'
+                    ? 'border-earth-900/25 bg-felt-wool md:col-span-2'
+                    : 'border-earth-900/10 bg-white hover:border-earth-900/20'
                 }`}
               >
                 <button
@@ -43,20 +43,20 @@ export function GuidePage() {
                     <p className="text-xs font-semibold text-gold-600 tabular-nums mb-1">
                       0{index + 1}.
                     </p>
-                    <h2 className="font-display text-2xl font-semibold text-navy-900 leading-snug">
+                    <h2 className="font-display text-2xl font-semibold text-earth-900 leading-snug">
                       {topic.title[lang]}
                     </h2>
-                    <p className="mt-1 text-sm text-navy-800/70">{topic.summary[lang]}</p>
+                    <p className="mt-1 text-sm text-earth-800/70">{topic.summary[lang]}</p>
                   </div>
                   <ChevronDown
-                    className={`w-5 h-5 mt-1 text-navy-800/60 shrink-0 transition-transform ${
+                    className={`w-5 h-5 mt-1 text-earth-800/60 shrink-0 transition-transform ${
                       isOpen ? 'rotate-180' : ''
                     }`}
                   />
                 </button>
                 {isOpen && (
-                  <div className="px-5 pb-5 pt-1 border-t border-navy-900/8">
-                    <ul className="space-y-2.5 mt-3 text-sm text-navy-800/85 leading-relaxed">
+                  <div className="px-5 pb-5 pt-1 border-t border-earth-900/8">
+                    <ul className="space-y-2.5 mt-3 text-sm text-earth-800/85 leading-relaxed">
                       {topic.points.map((pt, i) => (
                         <li key={i} className="flex items-start gap-2.5">
                           <span className="mt-2 w-1.5 h-1.5 rounded-full bg-gold-500 shrink-0" aria-hidden="true" />
@@ -72,19 +72,19 @@ export function GuidePage() {
         </div>
 
         {/* FAQ Accordion */}
-        <section className="mt-16 pt-12 border-t border-navy-900/10">
+        <section className="mt-16 pt-12 border-t border-earth-900/10">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
-            <h2 className="font-display text-3xl sm:text-4xl font-semibold text-navy-900">
+            <h2 className="font-display text-3xl sm:text-4xl font-semibold text-earth-900">
               {UI.guide.faqTitle[lang]}
             </h2>
             <button
               onClick={() => setIsAssistantOpen(true)}
-              className="text-sm font-semibold text-sky-brand hover:text-navy-900 transition-colors cursor-pointer"
+              className="text-sm font-semibold text-ethno-indigo hover:text-earth-900 transition-colors cursor-pointer"
             >
               {UI.assistant.buttonLabel[lang]} →
             </button>
           </div>
-          <div className="divide-y divide-navy-900/10 border-y border-navy-900/10">
+          <div className="divide-y divide-earth-900/10 border-y border-earth-900/10">
             {FAQ_ITEMS.map((item) => {
               const isOpen = openFaq === item.id;
               return (
@@ -94,17 +94,17 @@ export function GuidePage() {
                     className="w-full py-5 flex items-center justify-between gap-4 text-start cursor-pointer"
                     aria-expanded={isOpen}
                   >
-                    <span className="text-base font-semibold text-navy-900">
+                    <span className="text-base font-semibold text-earth-900">
                       {item.question[lang]}
                     </span>
                     <ChevronDown
-                      className={`w-4 h-4 text-navy-800/60 shrink-0 transition-transform ${
+                      className={`w-4 h-4 text-earth-800/60 shrink-0 transition-transform ${
                         isOpen ? 'rotate-180' : ''
                       }`}
                     />
                   </button>
                   {isOpen && (
-                    <p className="pb-5 text-sm text-navy-800/80 leading-relaxed max-w-3xl">
+                    <p className="pb-5 text-sm text-earth-800/80 leading-relaxed max-w-3xl">
                       {item.answer[lang]}
                     </p>
                   )}

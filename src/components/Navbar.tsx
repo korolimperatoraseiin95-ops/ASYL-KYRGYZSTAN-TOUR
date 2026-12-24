@@ -2,7 +2,7 @@ import {useEffect, useRef, useState} from 'react';
 import {ChevronDown, Globe, Menu, X} from 'lucide-react';
 import {useApp} from '../context/AppContext';
 import {LANGUAGES, UI} from '../data/translations';
-import {ShyrdakBorderStrip, TundukEmblem} from './KyrgyzOrnament';
+import {TumarStrip, TundukEmblem} from './KyrgyzOrnament';
 import type {PageRoute} from '../types';
 
 export function Navbar() {
@@ -88,8 +88,8 @@ export function Navbar() {
     <header
       className={`fixed top-0 inset-x-0 z-40 transition-colors duration-200 ${
         transparent
-          ? 'bg-gradient-to-b from-navy-950/70 to-transparent text-white border-b border-gold-400/20'
-          : 'bg-felt-ivory/96 backdrop-blur-md text-navy-900 border-b border-gold-500/25 shadow-xs'
+          ? 'bg-gradient-to-b from-earth-950/70 to-transparent text-white border-b border-gold-400/20'
+          : 'bg-felt-ivory/96 backdrop-blur-md text-earth-900 border-b border-gold-500/25 shadow-xs'
       }`}
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-8">
@@ -97,7 +97,7 @@ export function Navbar() {
         <button
           onClick={() => handleNav('home')}
           className={`inline-flex items-center gap-2.5 font-display text-2xl font-semibold tracking-wider whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
-            transparent ? 'text-white hover:text-gold-400' : 'text-navy-900 hover:text-ethno-crimson'
+            transparent ? 'text-white hover:text-gold-400' : 'text-earth-900 hover:text-ethno-crimson'
           }`}
         >
           <TundukEmblem
@@ -121,8 +121,8 @@ export function Navbar() {
                       ? 'text-gold-400'
                       : 'text-white/90 hover:text-white'
                     : active
-                      ? 'text-navy-900 font-semibold'
-                      : 'text-navy-800/75 hover:text-navy-900'
+                      ? 'text-earth-900 font-semibold'
+                      : 'text-earth-800/75 hover:text-earth-900'
                 }`}
               >
                 {item.label}
@@ -144,10 +144,10 @@ export function Navbar() {
                 moreLinks.some((m) => m.key === route)
                   ? transparent
                     ? 'text-gold-400'
-                    : 'text-navy-900 font-semibold'
+                    : 'text-earth-900 font-semibold'
                   : transparent
                     ? 'text-white/90 hover:text-white'
-                    : 'text-navy-800/75 hover:text-navy-900'
+                    : 'text-earth-800/75 hover:text-earth-900'
               }`}
               aria-expanded={moreOpen}
             >
@@ -157,15 +157,15 @@ export function Navbar() {
               />
             </button>
             {moreOpen && (
-              <div className="absolute end-0 mt-3 w-48 rounded-lg bg-white text-navy-900 shadow-xl border border-navy-900/10 py-1.5 asyl-modal-in">
+              <div className="absolute end-0 mt-3 w-48 rounded-lg bg-white text-earth-900 shadow-xl border border-earth-900/10 py-1.5 asyl-modal-in">
                 {moreLinks.map((item) => (
                   <button
                     key={item.key}
                     onClick={() => handleNav(item.key)}
                     className={`w-full text-start px-4 py-2 text-sm whitespace-nowrap cursor-pointer transition-colors ${
                       route === item.key
-                        ? 'bg-sky-soft text-navy-900 font-semibold'
-                        : 'text-navy-800 hover:bg-sky-mist'
+                        ? 'bg-felt-warm text-earth-900 font-semibold'
+                        : 'text-earth-800 hover:bg-felt-wool'
                     }`}
                   >
                     {item.label}
@@ -184,7 +184,7 @@ export function Navbar() {
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-semibold tracking-wide whitespace-nowrap shrink-0 cursor-pointer border transition-colors ${
                 transparent
                   ? 'border-white/30 text-white hover:bg-white/10'
-                  : 'border-navy-900/15 text-navy-900 hover:bg-sky-mist'
+                  : 'border-earth-900/15 text-earth-900 hover:bg-felt-wool'
               }`}
               aria-label="Select language"
               aria-expanded={langMenuOpen}
@@ -194,7 +194,7 @@ export function Navbar() {
             </button>
 
             {langMenuOpen && (
-              <div className="absolute end-0 mt-2 w-44 rounded-lg bg-white text-navy-900 shadow-xl border border-navy-900/10 py-1.5 asyl-modal-in z-50">
+              <div className="absolute end-0 mt-2 w-44 rounded-lg bg-white text-earth-900 shadow-xl border border-earth-900/10 py-1.5 asyl-modal-in z-50">
                 {LANGUAGES.map((option) => (
                   <button
                     key={option.code}
@@ -204,12 +204,12 @@ export function Navbar() {
                     }}
                     className={`w-full flex items-center justify-between px-4 py-2 text-sm cursor-pointer transition-colors ${
                       lang === option.code
-                        ? 'bg-sky-soft text-navy-900 font-semibold'
-                        : 'text-navy-800 hover:bg-sky-mist'
+                        ? 'bg-felt-warm text-earth-900 font-semibold'
+                        : 'text-earth-800 hover:bg-felt-wool'
                     }`}
                   >
                     <span>{option.native}</span>
-                    <span className="text-xs text-navy-800/55">{option.short}</span>
+                    <span className="text-xs text-earth-800/55">{option.short}</span>
                   </button>
                 ))}
               </div>
@@ -219,7 +219,7 @@ export function Navbar() {
           <button
             onClick={() => setMobileOpen((v) => !v)}
             className={`lg:hidden p-2 rounded-md cursor-pointer transition-colors ${
-              transparent ? 'text-white hover:bg-white/10' : 'text-navy-900 hover:bg-sky-mist'
+              transparent ? 'text-white hover:bg-white/10' : 'text-earth-900 hover:bg-felt-wool'
             }`}
             aria-label={mobileOpen ? UI.nav.close[lang] : UI.nav.menu[lang]}
           >
@@ -230,14 +230,14 @@ export function Navbar() {
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="lg:hidden bg-white text-navy-900 border-t border-navy-900/10 shadow-xl">
-          <nav className="max-w-7xl mx-auto px-5 py-4 flex flex-col divide-y divide-navy-900/5">
+        <div className="lg:hidden bg-white text-earth-900 border-t border-earth-900/10 shadow-xl">
+          <nav className="max-w-7xl mx-auto px-5 py-4 flex flex-col divide-y divide-earth-900/5">
             {allLinks.map((item) => (
               <button
                 key={item.key}
                 onClick={() => handleNav(item.key)}
                 className={`py-3 text-start text-base font-medium cursor-pointer transition-colors ${
-                  route === item.key ? 'text-gold-600 font-semibold' : 'text-navy-900'
+                  route === item.key ? 'text-gold-600 font-semibold' : 'text-earth-900'
                 }`}
               >
                 {item.label}
@@ -246,7 +246,7 @@ export function Navbar() {
           </nav>
         </div>
       )}
-      {!transparent && <ShyrdakBorderStrip heightClass="h-[3px]" className="opacity-85" />}
+      {!transparent && <TumarStrip />}
     </header>
   );
 }

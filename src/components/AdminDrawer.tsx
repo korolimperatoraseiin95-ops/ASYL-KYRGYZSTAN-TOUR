@@ -100,27 +100,27 @@ export function AdminDrawer() {
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-navy-950/60 backdrop-blur-xs flex justify-end"
+      className="fixed inset-0 z-50 bg-earth-950/60 backdrop-blur-xs flex justify-end"
       role="dialog"
       aria-modal="true"
       onClick={() => setIsAdminOpen(false)}
     >
       <div
-        className="w-full max-w-lg bg-white text-navy-900 h-full overflow-y-auto shadow-2xl flex flex-col asyl-modal-in"
+        className="w-full max-w-lg bg-white text-earth-900 h-full overflow-y-auto shadow-2xl flex flex-col asyl-modal-in"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="p-5 border-b border-navy-900/10 flex items-start justify-between gap-4">
+        <div className="p-5 border-b border-earth-900/10 flex items-start justify-between gap-4">
           <div>
-            <h2 className="font-display text-2xl font-semibold text-navy-900">
+            <h2 className="font-display text-2xl font-semibold text-earth-900">
               {UI.about.adminTitle[lang]}
             </h2>
-            <p className="text-xs text-navy-800/65 mt-1 leading-relaxed">
+            <p className="text-xs text-earth-800/65 mt-1 leading-relaxed">
               {UI.about.adminDesc[lang]}
             </p>
           </div>
           <button
             onClick={() => setIsAdminOpen(false)}
-            className="p-1.5 rounded-md hover:bg-sky-mist cursor-pointer"
+            className="p-1.5 rounded-md hover:bg-felt-wool cursor-pointer"
             aria-label={UI.nav.close[lang]}
           >
             <X className="w-5 h-5" />
@@ -128,7 +128,7 @@ export function AdminDrawer() {
         </div>
 
         {/* Tabs */}
-        <div className="px-5 py-3 border-b border-navy-900/10 flex items-center gap-2 overflow-x-auto">
+        <div className="px-5 py-3 border-b border-earth-900/10 flex items-center gap-2 overflow-x-auto">
           {(
             [
               {id: 'contact', label: UI.nav.contacts[lang]},
@@ -141,7 +141,7 @@ export function AdminDrawer() {
               key={t.id}
               onClick={() => setTab(t.id)}
               className={`px-3 py-1.5 rounded-md text-xs font-semibold whitespace-nowrap cursor-pointer ${
-                tab === t.id ? 'bg-navy-900 text-white' : 'bg-sky-mist text-navy-800'
+                tab === t.id ? 'bg-earth-900 text-white' : 'bg-felt-wool text-earth-800'
               }`}
             >
               {t.label}
@@ -152,7 +152,7 @@ export function AdminDrawer() {
         <div className="p-5 flex-1 space-y-5">
           {tab === 'contact' && (
             <div className="space-y-4">
-              <label className="block text-xs font-medium text-navy-800/75">
+              <label className="block text-xs font-medium text-earth-800/75">
                 <span>{UI.contacts.phoneLabel[lang]}</span>
                 <input
                   type="text"
@@ -164,10 +164,10 @@ export function AdminDrawer() {
                     }))
                   }
                   dir="ltr"
-                  className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 text-sm"
+                  className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 text-sm"
                 />
               </label>
-              <label className="block text-xs font-medium text-navy-800/75">
+              <label className="block text-xs font-medium text-earth-800/75">
                 <span>WhatsApp (digits only, e.g. 996555000000)</span>
                 <input
                   type="text"
@@ -179,10 +179,10 @@ export function AdminDrawer() {
                     }))
                   }
                   dir="ltr"
-                  className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 text-sm tabular-nums"
+                  className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 text-sm tabular-nums"
                 />
               </label>
-              <label className="block text-xs font-medium text-navy-800/75">
+              <label className="block text-xs font-medium text-earth-800/75">
                 <span>Instagram Handle</span>
                 <input
                   type="text"
@@ -194,7 +194,7 @@ export function AdminDrawer() {
                     }))
                   }
                   dir="ltr"
-                  className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 text-sm"
+                  className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 text-sm"
                 />
               </label>
             </div>
@@ -207,9 +207,9 @@ export function AdminDrawer() {
                 return (
                   <div
                     key={tour.id}
-                    className="p-4 rounded-md border border-navy-900/10 bg-sky-mist space-y-2.5"
+                    className="p-4 rounded-md border border-earth-900/10 bg-felt-wool space-y-2.5"
                   >
-                    <p className="text-sm font-semibold text-navy-900">{tour.title[lang]}</p>
+                    <p className="text-sm font-semibold text-earth-900">{tour.title[lang]}</p>
                     <input
                       type="text"
                       placeholder={UI.tours.priceOnRequest[lang]}
@@ -223,7 +223,7 @@ export function AdminDrawer() {
                           },
                         }))
                       }
-                      className="w-full h-9 px-3 rounded-md border border-navy-900/15 bg-white text-xs"
+                      className="w-full h-9 px-3 rounded-md border border-earth-900/15 bg-white text-xs"
                     />
                     <input
                       type="text"
@@ -241,7 +241,7 @@ export function AdminDrawer() {
                           },
                         }))
                       }
-                      className="w-full h-9 px-3 rounded-md border border-navy-900/15 bg-white text-xs"
+                      className="w-full h-9 px-3 rounded-md border border-earth-900/15 bg-white text-xs"
                     />
                   </div>
                 );
@@ -251,29 +251,29 @@ export function AdminDrawer() {
 
           {tab === 'reviews' && (
             <div className="space-y-5">
-              <div className="p-4 rounded-md border border-navy-900/10 bg-sky-mist space-y-3">
-                <p className="text-xs font-semibold text-navy-900">Add review</p>
+              <div className="p-4 rounded-md border border-earth-900/10 bg-felt-wool space-y-3">
+                <p className="text-xs font-semibold text-earth-900">Add review</p>
                 <div className="grid grid-cols-2 gap-2">
                   <input
                     type="text"
                     placeholder="Name"
                     value={revName}
                     onChange={(e) => setRevName(e.target.value)}
-                    className="h-9 px-3 rounded-md border border-navy-900/15 bg-white text-xs"
+                    className="h-9 px-3 rounded-md border border-earth-900/15 bg-white text-xs"
                   />
                   <input
                     type="text"
                     placeholder="Country"
                     value={revCountry}
                     onChange={(e) => setRevCountry(e.target.value)}
-                    className="h-9 px-3 rounded-md border border-navy-900/15 bg-white text-xs"
+                    className="h-9 px-3 rounded-md border border-earth-900/15 bg-white text-xs"
                   />
                 </div>
                 <div className="grid grid-cols-2 gap-2">
                   <select
                     value={revLang}
                     onChange={(e) => setRevLang(e.target.value as Language)}
-                    className="h-9 px-2 rounded-md border border-navy-900/15 bg-white text-xs"
+                    className="h-9 px-2 rounded-md border border-earth-900/15 bg-white text-xs"
                   >
                     <option value="ru">RU</option>
                     <option value="en">EN</option>
@@ -285,7 +285,7 @@ export function AdminDrawer() {
                   <select
                     value={revRating}
                     onChange={(e) => setRevRating(Number(e.target.value))}
-                    className="h-9 px-2 rounded-md border border-navy-900/15 bg-white text-xs"
+                    className="h-9 px-2 rounded-md border border-earth-900/15 bg-white text-xs"
                   >
                     <option value={5}>5 / 5</option>
                     <option value={4}>4 / 5</option>
@@ -297,11 +297,11 @@ export function AdminDrawer() {
                   placeholder="Review text..."
                   value={revText}
                   onChange={(e) => setRevText(e.target.value)}
-                  className="w-full p-2.5 rounded-md border border-navy-900/15 bg-white text-xs resize-none"
+                  className="w-full p-2.5 rounded-md border border-earth-900/15 bg-white text-xs resize-none"
                 />
                 <button
                   onClick={handleAddReview}
-                  className="w-full py-2 rounded-md bg-navy-900 text-white text-xs font-semibold cursor-pointer"
+                  className="w-full py-2 rounded-md bg-earth-900 text-white text-xs font-semibold cursor-pointer"
                 >
                   Save review
                 </button>
@@ -311,13 +311,13 @@ export function AdminDrawer() {
                 {adminState.reviews.map((rev) => (
                   <div
                     key={rev.id}
-                    className="p-3 rounded-md border border-navy-900/10 flex items-center justify-between gap-3 text-xs"
+                    className="p-3 rounded-md border border-earth-900/10 flex items-center justify-between gap-3 text-xs"
                   >
                     <div className="min-w-0">
-                      <p className="font-semibold text-navy-900 truncate">
+                      <p className="font-semibold text-earth-900 truncate">
                         {rev.name} {rev.isDemo ? '(Sample)' : ''}
                       </p>
-                      <p className="text-navy-800/60 truncate">{rev.text[lang]}</p>
+                      <p className="text-earth-800/60 truncate">{rev.text[lang]}</p>
                     </div>
                     <button
                       onClick={() =>
@@ -339,14 +339,14 @@ export function AdminDrawer() {
 
           {tab === 'media' && (
             <div className="space-y-6">
-              <div className="p-4 rounded-md border border-navy-900/10 bg-sky-mist space-y-2.5">
-                <p className="text-xs font-semibold text-navy-900">Add Instagram Video Link</p>
+              <div className="p-4 rounded-md border border-earth-900/10 bg-felt-wool space-y-2.5">
+                <p className="text-xs font-semibold text-earth-900">Add Instagram Video Link</p>
                 <input
                   type="text"
                   placeholder="Title"
                   value={vidTitle}
                   onChange={(e) => setVidTitle(e.target.value)}
-                  className="w-full h-9 px-3 rounded-md border border-navy-900/15 bg-white text-xs"
+                  className="w-full h-9 px-3 rounded-md border border-earth-900/15 bg-white text-xs"
                 />
                 <input
                   type="url"
@@ -354,24 +354,24 @@ export function AdminDrawer() {
                   value={vidUrl}
                   onChange={(e) => setVidUrl(e.target.value)}
                   dir="ltr"
-                  className="w-full h-9 px-3 rounded-md border border-navy-900/15 bg-white text-xs"
+                  className="w-full h-9 px-3 rounded-md border border-earth-900/15 bg-white text-xs"
                 />
                 <button
                   onClick={handleAddVideo}
-                  className="w-full py-2 rounded-md bg-navy-900 text-white text-xs font-semibold cursor-pointer"
+                  className="w-full py-2 rounded-md bg-earth-900 text-white text-xs font-semibold cursor-pointer"
                 >
                   Add video
                 </button>
               </div>
 
-              <div className="p-4 rounded-md border border-navy-900/10 bg-sky-mist space-y-2.5">
-                <p className="text-xs font-semibold text-navy-900">Add Gallery Photo URL</p>
+              <div className="p-4 rounded-md border border-earth-900/10 bg-felt-wool space-y-2.5">
+                <p className="text-xs font-semibold text-earth-900">Add Gallery Photo URL</p>
                 <input
                   type="text"
                   placeholder="Photo title"
                   value={photoTitle}
                   onChange={(e) => setPhotoTitle(e.target.value)}
-                  className="w-full h-9 px-3 rounded-md border border-navy-900/15 bg-white text-xs"
+                  className="w-full h-9 px-3 rounded-md border border-earth-900/15 bg-white text-xs"
                 />
                 <input
                   type="url"
@@ -379,11 +379,11 @@ export function AdminDrawer() {
                   value={photoUrl}
                   onChange={(e) => setPhotoUrl(e.target.value)}
                   dir="ltr"
-                  className="w-full h-9 px-3 rounded-md border border-navy-900/15 bg-white text-xs"
+                  className="w-full h-9 px-3 rounded-md border border-earth-900/15 bg-white text-xs"
                 />
                 <button
                   onClick={handleAddPhoto}
-                  className="w-full py-2 rounded-md bg-navy-900 text-white text-xs font-semibold cursor-pointer"
+                  className="w-full py-2 rounded-md bg-earth-900 text-white text-xs font-semibold cursor-pointer"
                 >
                   Add photo
                 </button>
@@ -392,17 +392,17 @@ export function AdminDrawer() {
           )}
         </div>
 
-        <div className="p-4 border-t border-navy-900/10 flex justify-between items-center bg-sky-mist">
+        <div className="p-4 border-t border-earth-900/10 flex justify-between items-center bg-felt-wool">
           <button
             onClick={resetAdminState}
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-navy-800/70 hover:text-navy-900 cursor-pointer"
+            className="inline-flex items-center gap-1.5 text-xs font-medium text-earth-800/70 hover:text-earth-900 cursor-pointer"
           >
             <RotateCcw className="w-3.5 h-3.5" />
             <span>Reset defaults</span>
           </button>
           <button
             onClick={() => setIsAdminOpen(false)}
-            className="px-4 py-1.5 rounded-md bg-navy-900 text-white text-xs font-semibold cursor-pointer"
+            className="px-4 py-1.5 rounded-md bg-earth-900 text-white text-xs font-semibold cursor-pointer"
           >
             Done
           </button>

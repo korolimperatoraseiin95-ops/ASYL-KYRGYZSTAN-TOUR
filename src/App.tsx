@@ -52,7 +52,7 @@ function AppShell() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col ethno-felt-light text-navy-900">
+    <div className="min-h-screen flex flex-col ethno-felt-light text-earth-900">
       <Navbar />
       <main className="flex-1">{renderPage()}</main>
       <Footer />

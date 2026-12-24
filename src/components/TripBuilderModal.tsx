@@ -84,25 +84,25 @@ export function TripBuilderModal() {
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-navy-950/65 backdrop-blur-xs flex items-center justify-center p-4"
+      className="fixed inset-0 z-50 bg-earth-950/65 backdrop-blur-xs flex items-center justify-center p-4"
       role="dialog"
       aria-modal="true"
       onClick={() => setIsBuilderOpen(false)}
     >
       <div
-        className="w-full max-w-xl max-h-[90vh] overflow-y-auto rounded-lg bg-white text-navy-900 shadow-2xl border border-navy-900/12 asyl-modal-in"
+        className="w-full max-w-xl max-h-[90vh] overflow-y-auto rounded-lg bg-white text-earth-900 shadow-2xl border border-earth-900/12 asyl-modal-in"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="p-6 border-b border-navy-900/10 flex items-start justify-between gap-4">
+        <div className="p-6 border-b border-earth-900/10 flex items-start justify-between gap-4">
           <div>
-            <h2 className="font-display text-3xl font-semibold text-navy-900 leading-tight">
+            <h2 className="font-display text-3xl font-semibold text-earth-900 leading-tight">
               {UI.builder.title[lang]}
             </h2>
-            <p className="mt-1 text-sm text-navy-800/70">{UI.builder.subtitle[lang]}</p>
+            <p className="mt-1 text-sm text-earth-800/70">{UI.builder.subtitle[lang]}</p>
           </div>
           <button
             onClick={() => setIsBuilderOpen(false)}
-            className="p-1.5 rounded-md text-navy-800/60 hover:text-navy-900 hover:bg-sky-mist cursor-pointer"
+            className="p-1.5 rounded-md text-earth-800/60 hover:text-earth-900 hover:bg-felt-wool cursor-pointer"
             aria-label={UI.nav.close[lang]}
           >
             <X className="w-5 h-5" />
@@ -111,7 +111,7 @@ export function TripBuilderModal() {
 
         <div className="p-6 space-y-4">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <label className="text-xs font-medium text-navy-800/75">
+            <label className="text-xs font-medium text-earth-800/75">
               <span>{UI.builder.destination[lang]}</span>
               <select
                 value={criteria.destinationId}
@@ -119,7 +119,7 @@ export function TripBuilderModal() {
                   setCriteria((c) => ({...c, destinationId: e.target.value as DestinationId | 'any'}));
                   setHasSearched(false);
                 }}
-                className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900"
+                className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900"
               >
                 <option value="any">{UI.builder.any[lang]}</option>
                 {DESTINATIONS.map((dest) => (
@@ -130,7 +130,7 @@ export function TripBuilderModal() {
               </select>
             </label>
 
-            <label className="text-xs font-medium text-navy-800/75">
+            <label className="text-xs font-medium text-earth-800/75">
               <span>{UI.builder.days[lang]}</span>
               <select
                 value={criteria.durationRange}
@@ -141,7 +141,7 @@ export function TripBuilderModal() {
                   }));
                   setHasSearched(false);
                 }}
-                className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900"
+                className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900"
               >
                 <option value="1-2">{UI.tours.durations['1-2'][lang]}</option>
                 <option value="3-5">{UI.tours.durations['3-5'][lang]}</option>
@@ -150,7 +150,7 @@ export function TripBuilderModal() {
               </select>
             </label>
 
-            <label className="text-xs font-medium text-navy-800/75">
+            <label className="text-xs font-medium text-earth-800/75">
               <span>{UI.builder.travelers[lang]}</span>
               <input
                 type="number"
@@ -160,11 +160,11 @@ export function TripBuilderModal() {
                 onChange={(e) =>
                   setCriteria((c) => ({...c, travelers: Math.max(1, Number(e.target.value) || 1)}))
                 }
-                className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900 tabular-nums"
+                className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900 tabular-nums"
               />
             </label>
 
-            <label className="text-xs font-medium text-navy-800/75">
+            <label className="text-xs font-medium text-earth-800/75">
               <span>{UI.builder.season[lang]}</span>
               <select
                 value={criteria.season}
@@ -172,7 +172,7 @@ export function TripBuilderModal() {
                   setCriteria((c) => ({...c, season: e.target.value as SeasonId | 'any'}));
                   setHasSearched(false);
                 }}
-                className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900"
+                className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900"
               >
                 <option value="any">{UI.builder.any[lang]}</option>
                 {seasonOptions.map((s) => (
@@ -184,7 +184,7 @@ export function TripBuilderModal() {
             </label>
           </div>
 
-          <label className="block text-xs font-medium text-navy-800/75">
+          <label className="block text-xs font-medium text-earth-800/75">
             <span>{UI.builder.type[lang]}</span>
             <select
               value={criteria.category}
@@ -192,7 +192,7 @@ export function TripBuilderModal() {
                 setCriteria((c) => ({...c, category: e.target.value as TourCategory | 'any'}));
                 setHasSearched(false);
               }}
-              className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900"
+              className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900"
             >
               <option value="any">{UI.builder.any[lang]}</option>
               {categoryOptions.map((cat) => (
@@ -205,19 +205,19 @@ export function TripBuilderModal() {
 
           <button
             onClick={() => setHasSearched(true)}
-            className="w-full py-2.5 px-5 rounded-md bg-navy-900 text-white text-sm font-semibold hover:bg-navy-800 transition-colors cursor-pointer"
+            className="w-full py-2.5 px-5 rounded-md bg-ethno-crimson text-white text-sm font-semibold hover:bg-ethno-wine transition-colors cursor-pointer"
           >
             {UI.builder.matchBtn[lang]}
           </button>
 
           {hasSearched && (
-            <div className="pt-5 border-t border-navy-900/10 space-y-3">
-              <p className="text-xs font-semibold text-navy-800/65">
+            <div className="pt-5 border-t border-earth-900/10 space-y-3">
+              <p className="text-xs font-semibold text-earth-800/65">
                 {UI.builder.matchesFound[lang]} ({matches.length})
               </p>
 
               {matches.length === 0 ? (
-                <p className="text-sm text-navy-800/75 bg-sky-mist p-4 rounded-md border border-navy-900/8">
+                <p className="text-sm text-earth-800/75 bg-felt-wool p-4 rounded-md border border-earth-900/8">
                   {UI.builder.noExact[lang]}
                 </p>
               ) : (
@@ -229,15 +229,15 @@ export function TripBuilderModal() {
                         setIsBuilderOpen(false);
                         navigate('tour-detail', {tourSlug: tour.slug});
                       }}
-                      className="w-full p-3 rounded-md border border-navy-900/10 hover:border-navy-900/25 bg-sky-mist text-start flex items-center justify-between gap-3 cursor-pointer"
+                      className="w-full p-3 rounded-md border border-earth-900/10 hover:border-earth-900/25 bg-felt-wool text-start flex items-center justify-between gap-3 cursor-pointer"
                     >
                       <div>
-                        <p className="text-sm font-semibold text-navy-900">{tour.title[lang]}</p>
-                        <p className="text-xs text-navy-800/65 tabular-nums">
+                        <p className="text-sm font-semibold text-earth-900">{tour.title[lang]}</p>
+                        <p className="text-xs text-earth-800/65 tabular-nums">
                           {tour.durationDays} {UI.tours.days[lang]} · {UI.tours.categories[tour.category][lang]}
                         </p>
                       </div>
-                      <ArrowRight className="w-4 h-4 text-navy-800/60 shrink-0 rtl:rotate-180" />
+                      <ArrowRight className="w-4 h-4 text-earth-800/60 shrink-0 rtl:rotate-180" />
                     </button>
                   ))}
                 </div>
@@ -247,7 +247,7 @@ export function TripBuilderModal() {
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-5 rounded-md bg-gold-500 text-navy-950 text-sm font-semibold hover:bg-gold-400 transition-colors"
+                className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-5 rounded-md bg-gold-500 text-earth-950 text-sm font-semibold hover:bg-gold-400 transition-colors"
               >
                 <MessageCircle className="w-4 h-4" />
                 <span>{UI.builder.sendWhatsapp[lang]}</span>

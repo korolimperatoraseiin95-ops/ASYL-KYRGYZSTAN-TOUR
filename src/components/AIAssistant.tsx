@@ -72,7 +72,7 @@ export function AIAssistant() {
       {!isAssistantOpen && (
         <button
           onClick={() => setIsAssistantOpen(true)}
-          className="fixed bottom-5 end-5 z-40 inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-navy-900 text-white shadow-xl border border-gold-500/40 hover:bg-navy-800 transition-colors cursor-pointer text-xs sm:text-sm font-semibold"
+          className="fixed bottom-5 end-5 z-40 inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-ethno-crimson text-white shadow-xl border border-gold-500/40 hover:bg-ethno-wine transition-colors cursor-pointer text-xs sm:text-sm font-semibold"
           aria-label={UI.assistant.buttonLabel[lang]}
         >
           <MessageSquareText className="w-4 h-4 text-gold-400 shrink-0" />
@@ -83,11 +83,11 @@ export function AIAssistant() {
       {/* Slide-up Compact Chat Drawer */}
       {isAssistantOpen && (
         <div
-          className="fixed bottom-4 end-4 z-50 w-[calc(100vw-2rem)] sm:w-[390px] h-[520px] max-h-[82vh] rounded-xl bg-white text-navy-900 shadow-2xl border border-navy-900/15 flex flex-col overflow-hidden asyl-modal-in"
+          className="fixed bottom-4 end-4 z-50 w-[calc(100vw-2rem)] sm:w-[390px] h-[520px] max-h-[82vh] rounded-xl bg-white text-earth-900 shadow-2xl border border-earth-900/15 flex flex-col overflow-hidden asyl-modal-in"
           role="dialog"
           aria-label={UI.assistant.title[lang]}
         >
-          <div className="px-4 py-3.5 bg-navy-900 text-white flex items-center justify-between gap-3">
+          <div className="px-4 py-3.5 bg-earth-900 text-white flex items-center justify-between gap-3">
             <div className="flex items-center gap-2.5 min-w-0">
               <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center shrink-0">
                 <Compass className="w-4 h-4 text-gold-400" />
@@ -106,9 +106,9 @@ export function AIAssistant() {
             </button>
           </div>
 
-          <div className="flex-1 overflow-y-auto p-4 space-y-3 bg-sky-mist">
+          <div className="flex-1 overflow-y-auto p-4 space-y-3 bg-felt-wool">
             {/* Initial Greeting */}
-            <div className="max-w-[90%] rounded-lg bg-white border border-navy-900/8 px-3.5 py-2.5 text-sm text-navy-900 leading-relaxed shadow-xs">
+            <div className="max-w-[90%] rounded-lg bg-white border border-earth-900/8 px-3.5 py-2.5 text-sm text-earth-900 leading-relaxed shadow-xs">
               {UI.assistant.greeting[lang]}
             </div>
 
@@ -118,7 +118,7 @@ export function AIAssistant() {
                   <button
                     key={idx}
                     onClick={() => void sendMessage(prompt[lang])}
-                    className="text-start text-xs font-medium text-navy-800 bg-white hover:bg-sky-soft border border-navy-900/10 rounded-md px-3 py-2 transition-colors cursor-pointer"
+                    className="text-start text-xs font-medium text-earth-800 bg-white hover:bg-felt-warm border border-earth-900/10 rounded-md px-3 py-2 transition-colors cursor-pointer"
                   >
                     {prompt[lang]}
                   </button>
@@ -134,8 +134,8 @@ export function AIAssistant() {
                 <div
                   className={`max-w-[88%] rounded-lg px-3.5 py-2.5 text-sm leading-relaxed whitespace-pre-wrap ${
                     msg.role === 'user'
-                      ? 'bg-navy-900 text-white'
-                      : 'bg-white text-navy-900 border border-navy-900/8 shadow-xs'
+                      ? 'bg-earth-900 text-white'
+                      : 'bg-white text-earth-900 border border-earth-900/8 shadow-xs'
                   }`}
                 >
                   {msg.text}
@@ -144,7 +144,7 @@ export function AIAssistant() {
             ))}
 
             {loading && (
-              <div className="flex items-center gap-2 text-xs text-navy-800/70 px-1">
+              <div className="flex items-center gap-2 text-xs text-earth-800/70 px-1">
                 <Loader2 className="w-3.5 h-3.5 animate-spin text-gold-600" />
                 <span>{UI.assistant.thinking[lang]}</span>
               </div>
@@ -160,20 +160,20 @@ export function AIAssistant() {
 
           <form
             onSubmit={handleSubmit}
-            className="p-3 bg-white border-t border-navy-900/10 flex items-center gap-2"
+            className="p-3 bg-white border-t border-earth-900/10 flex items-center gap-2"
           >
             <input
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder={UI.assistant.placeholder[lang]}
-              className="flex-1 h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900 focus:border-sky-brand focus:outline-none"
+              className="flex-1 h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900 focus:border-ethno-indigo focus:outline-none"
               disabled={loading}
             />
             <button
               type="submit"
               disabled={loading || !input.trim()}
-              className="h-10 w-10 rounded-md bg-navy-900 text-white flex items-center justify-center hover:bg-navy-800 disabled:opacity-45 cursor-pointer shrink-0"
+              className="h-10 w-10 rounded-md bg-ethno-crimson text-white flex items-center justify-center hover:bg-ethno-wine disabled:opacity-45 cursor-pointer shrink-0"
               aria-label={UI.assistant.send[lang]}
             >
               <Send className="w-4 h-4 rtl:rotate-180" />

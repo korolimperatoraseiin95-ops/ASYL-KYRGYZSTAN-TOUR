@@ -46,14 +46,14 @@ export function GalleryPage() {
   const activePhoto = lightboxIndex !== null ? photos[lightboxIndex] : null;
 
   return (
-    <div className="pt-24 pb-20 bg-white min-h-screen">
+    <div className="pt-24 pb-20 ethno-felt-light min-h-screen">
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-navy-900/10">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-earth-900/10">
           <div>
-            <h1 className="font-display text-4xl sm:text-5xl font-semibold text-navy-900">
+            <h1 className="ethno-title font-display text-4xl sm:text-5xl font-semibold text-earth-900">
               {UI.gallery.title[lang]}
             </h1>
-            <p className="mt-2.5 text-base text-navy-800/75 max-w-xl">
+            <p className="mt-2.5 text-base text-earth-800/75 max-w-xl">
               {UI.gallery.subtitle[lang]}
             </p>
           </div>
@@ -63,7 +63,7 @@ export function GalleryPage() {
                 setLightboxIndex(0);
                 setIsPlaying(true);
               }}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-navy-900 text-white text-sm font-semibold hover:bg-navy-800 transition-colors cursor-pointer self-start md:self-auto whitespace-nowrap"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-ethno-crimson text-white text-sm font-semibold hover:bg-ethno-wine transition-colors cursor-pointer self-start md:self-auto whitespace-nowrap"
             >
               <Play className="w-4 h-4 text-gold-400" />
               <span>{UI.gallery.slideshow[lang]}</span>
@@ -85,8 +85,8 @@ export function GalleryPage() {
                 }}
                 className={`px-3.5 py-1.5 rounded-md text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${
                   active
-                    ? 'bg-navy-900 text-white'
-                    : 'bg-sky-mist text-navy-800 hover:bg-sky-soft'
+                    ? 'bg-earth-900 text-white'
+                    : 'bg-felt-wool text-earth-800 hover:bg-felt-warm'
                 }`}
               >
                 {UI.gallery.categories[cat][lang]}
@@ -104,7 +104,7 @@ export function GalleryPage() {
                 setLightboxIndex(index);
                 setIsPlaying(false);
               }}
-              className="group relative aspect-[4/3] overflow-hidden rounded-lg bg-sky-mist text-start cursor-pointer"
+              className="group relative aspect-[4/3] overflow-hidden rounded-lg bg-felt-wool text-start cursor-pointer"
             >
               <SafeImage
                 src={photo.src}
@@ -112,7 +112,7 @@ export function GalleryPage() {
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
               <div
-                className="absolute inset-0 bg-gradient-to-t from-navy-950/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"
+                className="absolute inset-0 bg-gradient-to-t from-earth-950/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"
                 aria-hidden="true"
               />
               <div className="absolute inset-x-0 bottom-0 p-4 text-white opacity-0 group-hover:opacity-100 transition-opacity">
@@ -127,7 +127,7 @@ export function GalleryPage() {
       {/* Lightbox & Slideshow */}
       {activePhoto && lightboxIndex !== null && (
         <div
-          className="fixed inset-0 z-50 bg-navy-950/95 flex flex-col justify-between p-4 sm:p-8"
+          className="fixed inset-0 z-50 bg-earth-950/95 flex flex-col justify-between p-4 sm:p-8"
           role="dialog"
           aria-modal="true"
           onClick={() => {

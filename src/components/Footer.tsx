@@ -20,8 +20,8 @@ export function Footer() {
   ];
 
   return (
-    <footer className="ethno-navy-texture text-white">
-      <ShyrdakBorderStrip heightClass="h-4" />
+    <footer className="ethno-dark-felt text-white">
+      <ShyrdakBorderStrip heightClass="h-10 sm:h-14" />
       <div className="max-w-7xl mx-auto px-5 sm:px-8 py-14">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
           <div className="md:col-span-5">

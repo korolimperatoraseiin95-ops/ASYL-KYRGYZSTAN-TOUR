@@ -2,22 +2,28 @@
 @import "leaflet/dist/leaflet.css";
 
 @theme {
-  --color-navy-950: #091d31;
-  --color-navy-900: #0f2942;
-  --color-navy-800: #173a5c;
-  --color-navy-700: #23507a;
-  --color-sky-soft: #e6f1f8;
-  --color-sky-mist: #f3f7fb;
-  --color-sky-brand: #4a90b8;
-  --color-sky-bright: #6eb0d6;
-  --color-gold-600: #9f7420;
-  --color-gold-500: #c59b3b;
-  --color-gold-400: #dfb95e;
-  --color-gold-100: #f7eed6;
-  --color-felt-ivory: #fbf8f1;
-  --color-felt-sand: #f4eee0;
-  --color-ethno-crimson: #8f3228;
-  --font-display: "Cormorant Garamond", Georgia, serif;
+  /* Kyrgyz felt palette: madder root, walnut brown, ochre, undyed wool, indigo */
+  --color-earth-950: #24100b;
+  --color-earth-900: #3a1a12;
+  --color-earth-800: #55281b;
+  --color-earth-700: #713624;
+  --color-gold-600: #94601a;
+  --color-gold-500: #cf9431;
+  --color-gold-400: #e8b95a;
+  --color-gold-100: #fbedcb;
+  --color-felt-ivory: #faf2e1;
+  --color-felt-sand: #f0e0c1;
+  --color-felt-wool: #f6ead2;
+  --color-felt-warm: #efdcb8;
+  --color-ethno-crimson: #9b2c22;
+  --color-ethno-wine: #7a1f18;
+  --color-ethno-indigo: #22566b;
+  --color-ethno-sky: #4c8a9e;
+  /* Felt is cut, not rounded */
+  --radius-md: 3px;
+  --radius-lg: 4px;
+  --radius-xl: 6px;
+  --font-display: "Yeseva One", Georgia, serif;
   --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
   --font-urdu: "Noto Naskh Arabic", "Manrope", system-ui, sans-serif;
 }
@@ -25,8 +31,8 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #fbf8f1;
-    color: #0f2942;
+    background-color: #faf2e1;
+    color: #3a1a12;
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -42,7 +48,7 @@
 
   body {
     overflow-x: hidden;
-    background-color: #fbf8f1;
+    background-color: #faf2e1;
   }
 
   h1,
@@ -52,13 +58,16 @@
   }
 
   :focus-visible {
-    outline: 2px solid #c59b3b;
+    outline: 2px solid #cf9431;
     outline-offset: 2px;
   }
 }
 
 .font-display {
   font-family: var(--font-display);
+  /* Yeseva One has a single weight: never fake a bold */
+  font-weight: 400;
+  font-synthesis: none;
 }
 
 .ornament-rule {
@@ -74,21 +83,42 @@
 }
 
 .shyrdak-pattern-bg {
-  background-color: #f4eee0;
-  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M32 6L58 32L32 58L6 32L32 6Z' fill='none' stroke='%230F2942' stroke-opacity='0.055' stroke-width='1.1'/%3E%3Cpath d='M32 16L48 32L32 48L16 32L32 16Z' fill='none' stroke='%23C59B3B' stroke-opacity='0.09' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='2.5' fill='%238F3228' fill-opacity='0.06'/%3E%3C/svg%3E");
-  background-size: 64px 64px;
+  background-color: #ecd9b4;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg opacity='0.13'%3E%3Cg transform='translate(60 60) rotate(0)'%3E%3Cg transform='translate(0 -6)'%3E%3Cg fill='none' stroke='%239B2C22' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0V-15C0 -29 -17 -33 -19 -21C-20 -12 -9 -10 -9 -18'/%3E%3Cpath d='M0 -15C0 -29 17 -33 19 -21C20 -12 9 -10 9 -18'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3Cg transform='translate(60 60) rotate(90)'%3E%3Cg transform='translate(0 -6)'%3E%3Cg fill='none' stroke='%239B2C22' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0V-15C0 -29 -17 -33 -19 -21C-20 -12 -9 -10 -9 -18'/%3E%3Cpath d='M0 -15C0 -29 17 -33 19 -21C20 -12 9 -10 9 -18'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3Cg transform='translate(60 60) rotate(180)'%3E%3Cg transform='translate(0 -6)'%3E%3Cg fill='none' stroke='%239B2C22' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0V-15C0 -29 -17 -33 -19 -21C-20 -12 -9 -10 -9 -18'/%3E%3Cpath d='M0 -15C0 -29 17 -33 19 -21C20 -12 9 -10 9 -18'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3Cg transform='translate(60 60) rotate(270)'%3E%3Cg transform='translate(0 -6)'%3E%3Cg fill='none' stroke='%239B2C22' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0V-15C0 -29 -17 -33 -19 -21C-20 -12 -9 -10 -9 -18'/%3E%3Cpath d='M0 -15C0 -29 17 -33 19 -21C20 -12 9 -10 9 -18'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3Cpath d='M0 -9L9 0L0 9L-9 0ZM120 -9L129 0L120 9L111 0ZM0 111L9 120L0 129L-9 120ZM120 111L129 120L120 129L111 120Z' fill='%239B2C22'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 120px 120px;
 }
 
 .ethno-felt-light {
-  background-color: #fbf8f1;
-  background-image: url("data:image/svg+xml,%3Csvg width='48' height='48' viewBox='0 0 48 48' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M24 4L44 24L24 44L4 24Z' fill='none' stroke='%23C59B3B' stroke-opacity='0.055' stroke-width='0.9'/%3E%3C/svg%3E");
-  background-size: 48px 48px;
+  background-color: #faf2e1;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg opacity='0.04'%3E%3Cg transform='translate(60 60) rotate(0)'%3E%3Cg transform='translate(0 -6)'%3E%3Cg fill='none' stroke='%2394601A' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0V-15C0 -29 -17 -33 -19 -21C-20 -12 -9 -10 -9 -18'/%3E%3Cpath d='M0 -15C0 -29 17 -33 19 -21C20 -12 9 -10 9 -18'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3Cg transform='translate(60 60) rotate(90)'%3E%3Cg transform='translate(0 -6)'%3E%3Cg fill='none' stroke='%2394601A' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0V-15C0 -29 -17 -33 -19 -21C-20 -12 -9 -10 -9 -18'/%3E%3Cpath d='M0 -15C0 -29 17 -33 19 -21C20 -12 9 -10 9 -18'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3Cg transform='translate(60 60) rotate(180)'%3E%3Cg transform='translate(0 -6)'%3E%3Cg fill='none' stroke='%2394601A' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0V-15C0 -29 -17 -33 -19 -21C-20 -12 -9 -10 -9 -18'/%3E%3Cpath d='M0 -15C0 -29 17 -33 19 -21C20 -12 9 -10 9 -18'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3Cg transform='translate(60 60) rotate(270)'%3E%3Cg transform='translate(0 -6)'%3E%3Cg fill='none' stroke='%2394601A' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0V-15C0 -29 -17 -33 -19 -21C-20 -12 -9 -10 -9 -18'/%3E%3Cpath d='M0 -15C0 -29 17 -33 19 -21C20 -12 9 -10 9 -18'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3Cpath d='M0 -9L9 0L0 9L-9 0ZM120 -9L129 0L120 9L111 0ZM0 111L9 120L0 129L-9 120ZM120 111L129 120L120 129L111 120Z' fill='%2394601A'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 160px 160px;
 }
 
-.ethno-navy-texture {
-  background-color: #0f2942;
-  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 8L52 30L30 52L8 30L30 8Z' fill='none' stroke='%23DFB95E' stroke-opacity='0.08' stroke-width='1'/%3E%3Ccircle cx='30' cy='30' r='2' fill='%23DFB95E' fill-opacity='0.09'/%3E%3C/svg%3E");
-  background-size: 60px 60px;
+.ethno-dark-felt {
+  background-color: #2f130d;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg opacity='0.06'%3E%3Cg transform='translate(60 60) rotate(0)'%3E%3Cg transform='translate(0 -6)'%3E%3Cg fill='none' stroke='%23E8B95A' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0V-15C0 -29 -17 -33 -19 -21C-20 -12 -9 -10 -9 -18'/%3E%3Cpath d='M0 -15C0 -29 17 -33 19 -21C20 -12 9 -10 9 -18'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3Cg transform='translate(60 60) rotate(90)'%3E%3Cg transform='translate(0 -6)'%3E%3Cg fill='none' stroke='%23E8B95A' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0V-15C0 -29 -17 -33 -19 -21C-20 -12 -9 -10 -9 -18'/%3E%3Cpath d='M0 -15C0 -29 17 -33 19 -21C20 -12 9 -10 9 -18'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3Cg transform='translate(60 60) rotate(180)'%3E%3Cg transform='translate(0 -6)'%3E%3Cg fill='none' stroke='%23E8B95A' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0V-15C0 -29 -17 -33 -19 -21C-20 -12 -9 -10 -9 -18'/%3E%3Cpath d='M0 -15C0 -29 17 -33 19 -21C20 -12 9 -10 9 -18'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3Cg transform='translate(60 60) rotate(270)'%3E%3Cg transform='translate(0 -6)'%3E%3Cg fill='none' stroke='%23E8B95A' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0V-15C0 -29 -17 -33 -19 -21C-20 -12 -9 -10 -9 -18'/%3E%3Cpath d='M0 -15C0 -29 17 -33 19 -21C20 -12 9 -10 9 -18'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3Cpath d='M0 -9L9 0L0 9L-9 0ZM120 -9L129 0L120 9L111 0ZM0 111L9 120L0 129L-9 120ZM120 111L129 120L120 129L111 120Z' fill='%23E8B95A'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 140px 140px;
+}
+
+/* Woven shyrdak band; the motif scales with the strip height */
+.shyrdak-band {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='104' height='56' viewBox='0 0 104 56'%3E%3Crect width='104' height='56' fill='%239B2C22'/%3E%3Cg transform='translate(26 46) rotate(0)'%3E%3Cg fill='none' stroke='%23F8EDD6' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0V-15C0 -29 -17 -33 -19 -21C-20 -12 -9 -10 -9 -18'/%3E%3Cpath d='M0 -15C0 -29 17 -33 19 -21C20 -12 9 -10 9 -18'/%3E%3C/g%3E%3C/g%3E%3Cg transform='translate(78 10) rotate(180)'%3E%3Cg fill='none' stroke='%23D9A441' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0V-15C0 -29 -17 -33 -19 -21C-20 -12 -9 -10 -9 -18'/%3E%3Cpath d='M0 -15C0 -29 17 -33 19 -21C20 -12 9 -10 9 -18'/%3E%3C/g%3E%3C/g%3E%3Cpath d='M52 21l5 7-5 7-5-7ZM0 21l5 7-5 7ZM104 21l-5 7 5 7Z' fill='%23F8EDD6'/%3E%3Cpath d='M0 0H104V5H0ZM0 51H104V56H0Z' fill='%232A120D'/%3E%3Cpath d='M0 5.8H104M0 50.2H104' stroke='%23D9A441' stroke-width='1.6'/%3E%3C/svg%3E") center / auto 100% repeat-x;
+}
+
+/* Narrow row of tumar (amulet) triangles */
+.tumar-band {
+  height: 8px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='10' viewBox='0 0 20 10'%3E%3Crect width='20' height='10' fill='%239B2C22'/%3E%3Cpath d='M0 10L10 0L20 10Z' fill='%23F8EDD6'/%3E%3Cpath d='M5 10L10 5L15 10Z' fill='%232A120D'/%3E%3C/svg%3E") center / auto 100% repeat-x;
+}
+
+/* Ram's horn mark under page and section titles */
+.ethno-title::after {
+  content: "";
+  display: block;
+  width: 124px;
+  height: 28px;
+  margin-top: 12px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='34' viewBox='0 0 150 34'%3E%3Cg transform='translate(75 33) rotate(0)'%3E%3Cg fill='none' stroke='%239B2C22' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0V-15C0 -29 -17 -33 -19 -21C-20 -12 -9 -10 -9 -18'/%3E%3Cpath d='M0 -15C0 -29 17 -33 19 -21C20 -12 9 -10 9 -18'/%3E%3C/g%3E%3C/g%3E%3Cpath d='M46 23h-34M104 23h34' stroke='%23C4872B' stroke-width='2'/%3E%3Cpath d='M12 17l5 6-5 6-5-6ZM138 17l5 6-5 6-5-6Z' fill='%239B2C22'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 .asyl-fade-up {
@@ -134,13 +164,13 @@
 /* Custom Leaflet controls & marker polish */
 .leaflet-container {
   font-family: var(--font-sans);
-  background-color: #eaf3f9;
+  background-color: #efdcb8;
   z-index: 1;
 }
 
 .leaflet-popup-content-wrapper {
   border-radius: 10px;
-  box-shadow: 0 12px 32px rgba(15, 41, 66, 0.16);
+  box-shadow: 0 12px 32px rgba(58, 26, 18, 0.16);
   border: 1px solid rgba(197, 155, 59, 0.25);
   padding: 0;
 }
@@ -156,17 +186,22 @@
   width: 28px;
   height: 28px;
   border-radius: 9999px;
-  background: #0f2942;
-  border: 2px solid #f7eed6;
-  box-shadow: 0 4px 12px rgba(15, 41, 66, 0.35);
-  color: #dfb95e;
+  background: #3a1a12;
+  border: 2px solid #fbedcb;
+  box-shadow: 0 4px 12px rgba(58, 26, 18, 0.35);
+  color: #e8b95a;
   transition: transform 0.18s ease, background-color 0.18s ease;
   cursor: pointer;
 }
 
 .asyl-map-pin:hover,
 .asyl-map-pin.active {
-  background: #8f3228;
-  color: #f7eed6;
+  background: #9b2c22;
+  color: #fbedcb;
   transform: scale(1.16);
+}
+
+/* Warm the base map to match the felt palette */
+.leaflet-tile-pane {
+  filter: sepia(0.28) saturate(0.85);
 }

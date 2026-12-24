@@ -67,25 +67,25 @@ export function BookingModal() {
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-navy-950/65 backdrop-blur-xs flex items-center justify-center p-4"
+      className="fixed inset-0 z-50 bg-earth-950/65 backdrop-blur-xs flex items-center justify-center p-4"
       role="dialog"
       aria-modal="true"
       onClick={closeBooking}
     >
       <div
-        className="w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-lg bg-white text-navy-900 shadow-2xl border border-navy-900/12 asyl-modal-in"
+        className="w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-lg bg-white text-earth-900 shadow-2xl border border-earth-900/12 asyl-modal-in"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="p-6 border-b border-navy-900/10 flex items-start justify-between gap-4">
+        <div className="p-6 border-b border-earth-900/10 flex items-start justify-between gap-4">
           <div>
-            <h2 className="font-display text-3xl font-semibold text-navy-900 leading-tight">
+            <h2 className="font-display text-3xl font-semibold text-earth-900 leading-tight">
               {UI.booking.title[lang]}
             </h2>
-            <p className="mt-1 text-xs text-navy-800/70">{UI.booking.subtitle[lang]}</p>
+            <p className="mt-1 text-xs text-earth-800/70">{UI.booking.subtitle[lang]}</p>
           </div>
           <button
             onClick={closeBooking}
-            className="p-1.5 rounded-md text-navy-800/60 hover:text-navy-900 hover:bg-sky-mist cursor-pointer"
+            className="p-1.5 rounded-md text-earth-800/60 hover:text-earth-900 hover:bg-felt-wool cursor-pointer"
             aria-label={UI.nav.close[lang]}
           >
             <X className="w-5 h-5" />
@@ -94,35 +94,35 @@ export function BookingModal() {
 
         <form onSubmit={handleSubmit} className="p-6 space-y-4">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <label className="text-xs font-medium text-navy-800/75">
+            <label className="text-xs font-medium text-earth-800/75">
               <span>{UI.booking.name[lang]} *</span>
               <input
                 type="text"
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-                className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900"
+                className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900"
               />
             </label>
-            <label className="text-xs font-medium text-navy-800/75">
+            <label className="text-xs font-medium text-earth-800/75">
               <span>{UI.booking.phone[lang]} *</span>
               <input
                 type="text"
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 dir="ltr"
-                className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900"
+                className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900"
               />
             </label>
-            <label className="text-xs font-medium text-navy-800/75">
+            <label className="text-xs font-medium text-earth-800/75">
               <span>{UI.booking.country[lang]} *</span>
               <input
                 type="text"
                 value={country}
                 onChange={(e) => setCountry(e.target.value)}
-                className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900"
+                className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900"
               />
             </label>
-            <label className="text-xs font-medium text-navy-800/75">
+            <label className="text-xs font-medium text-earth-800/75">
               <span>{UI.booking.travelers[lang]}</span>
               <input
                 type="number"
@@ -130,17 +130,17 @@ export function BookingModal() {
                 max={40}
                 value={travelers}
                 onChange={(e) => setTravelers(Math.max(1, Number(e.target.value) || 1))}
-                className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900 tabular-nums"
+                className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900 tabular-nums"
               />
             </label>
           </div>
 
-          <label className="block text-xs font-medium text-navy-800/75">
+          <label className="block text-xs font-medium text-earth-800/75">
             <span>{UI.booking.tour[lang]}</span>
             <select
               value={selectedSlug}
               onChange={(e) => setSelectedSlug(e.target.value)}
-              className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900"
+              className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900"
             >
               {tours.map((t) => (
                 <option key={t.id} value={t.slug}>
@@ -150,23 +150,23 @@ export function BookingModal() {
             </select>
           </label>
 
-          <label className="block text-xs font-medium text-navy-800/75">
+          <label className="block text-xs font-medium text-earth-800/75">
             <span>{UI.booking.date[lang]} *</span>
             <input
               type="date"
               value={date}
               onChange={(e) => setDate(e.target.value)}
-              className="mt-1.5 w-full h-10 px-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900 tabular-nums"
+              className="mt-1.5 w-full h-10 px-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900 tabular-nums"
             />
           </label>
 
-          <label className="block text-xs font-medium text-navy-800/75">
+          <label className="block text-xs font-medium text-earth-800/75">
             <span>{UI.booking.comment[lang]}</span>
             <textarea
               rows={2}
               value={comment}
               onChange={(e) => setComment(e.target.value)}
-              className="mt-1.5 w-full p-3 rounded-md border border-navy-900/15 bg-white text-sm text-navy-900 resize-none"
+              className="mt-1.5 w-full p-3 rounded-md border border-earth-900/15 bg-white text-sm text-earth-900 resize-none"
             />
           </label>
 
@@ -174,13 +174,13 @@ export function BookingModal() {
 
           <button
             type="submit"
-            className="w-full inline-flex items-center justify-center gap-2 py-3 px-5 rounded-md bg-navy-900 text-white text-sm font-semibold hover:bg-navy-800 transition-colors cursor-pointer"
+            className="w-full inline-flex items-center justify-center gap-2 py-3 px-5 rounded-md bg-ethno-crimson text-white text-sm font-semibold hover:bg-ethno-wine transition-colors cursor-pointer"
           >
             <MessageCircle className="w-4 h-4 text-gold-400" />
             <span>{UI.booking.submit[lang]}</span>
           </button>
 
-          <p className="text-xs text-navy-800/60 leading-relaxed">
+          <p className="text-xs text-earth-800/60 leading-relaxed">
             {UI.booking.disclaimer[lang]}
           </p>
         </form>

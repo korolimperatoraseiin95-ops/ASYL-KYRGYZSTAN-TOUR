@@ -3,13 +3,14 @@ import {useApp} from '../context/AppContext';
 import {DISCOVER_CHAPTERS} from '../data/content';
 import {MEDIA} from '../data/assets';
 import {UI} from '../data/translations';
+import {ShyrdakBorderStrip} from '../components/KyrgyzOrnament';
 import {SafeImage} from '../components/SafeImage';
 
 export function DiscoverPage() {
   const {lang, navigate} = useApp();
 
   return (
-    <div className="bg-navy-950 text-white">
+    <div className="bg-earth-950 text-white">
       {/* Opening Cinematic Frame */}
       <section className="relative h-[82vh] min-h-[520px] flex items-center justify-center text-center overflow-hidden">
         <SafeImage
@@ -19,7 +20,7 @@ export function DiscoverPage() {
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-b from-navy-950/60 via-navy-950/45 to-navy-950/85"
+          className="absolute inset-0 bg-gradient-to-b from-earth-950/60 via-earth-950/45 to-earth-950/85"
           aria-hidden="true"
         />
         <div className="relative z-10 max-w-3xl px-6 asyl-fade-up">
@@ -38,6 +39,8 @@ export function DiscoverPage() {
         </div>
       </section>
 
+      <ShyrdakBorderStrip heightClass="h-12 sm:h-16" />
+
       {/* Alternating Full-Width Story Bands */}
       <div className="divide-y divide-white/10">
         {DISCOVER_CHAPTERS.map((chapter, idx) => (
@@ -46,7 +49,7 @@ export function DiscoverPage() {
             className="max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-24 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center"
           >
             <div
-              className={`lg:col-span-7 overflow-hidden rounded-lg aspect-[16/10] bg-navy-900 ${
+              className={`lg:col-span-7 overflow-hidden rounded-lg aspect-[16/10] bg-earth-900 ${
                 idx % 2 === 1 ? 'lg:order-2' : ''
               }`}
             >
@@ -78,7 +81,7 @@ export function DiscoverPage() {
           alt={UI.discover.endTitle[lang]}
           className="absolute inset-0 w-full h-full object-cover opacity-45"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/60 to-navy-950" aria-hidden="true" />
+        <div className="absolute inset-0 bg-gradient-to-t from-earth-950 via-earth-950/60 to-earth-950" aria-hidden="true" />
         <div className="relative z-10 max-w-2xl mx-auto px-6">
           <h2 className="font-display text-4xl sm:text-6xl font-semibold leading-tight">
             {UI.discover.endTitle[lang]}
@@ -86,7 +89,7 @@ export function DiscoverPage() {
           <div className="mt-9">
             <button
               onClick={() => navigate('tours')}
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-md bg-gold-500 text-navy-950 text-sm font-semibold hover:bg-gold-400 transition-colors cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-md bg-gold-500 text-earth-950 text-sm font-semibold hover:bg-gold-400 transition-colors cursor-pointer whitespace-nowrap"
             >
               <span>{UI.discover.startBtn[lang]}</span>
               <ArrowRight className="w-4 h-4 rtl:rotate-180" />

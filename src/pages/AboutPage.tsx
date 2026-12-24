@@ -33,21 +33,21 @@ export function AboutPage() {
               <TundukEmblem className="w-6 h-6 text-gold-600" />
               <span className="text-xs font-semibold tracking-wider">ASYL TOUR / АСЫЛ ТУР</span>
             </div>
-            <h1 className="font-display text-4xl sm:text-5xl font-semibold text-navy-900 leading-tight">
+            <h1 className="ethno-title font-display text-4xl sm:text-5xl font-semibold text-earth-900 leading-tight">
               {UI.about.title[lang]}
             </h1>
-            <p className="mt-4 text-base sm:text-lg text-navy-800/80 leading-relaxed max-w-xl">
+            <p className="mt-4 text-base sm:text-lg text-earth-800/80 leading-relaxed max-w-xl">
               {UI.about.missionSubtitle[lang]}
             </p>
-            <p className="mt-4 text-sm text-navy-800/75 leading-relaxed max-w-xl">
+            <p className="mt-4 text-sm text-earth-800/75 leading-relaxed max-w-xl">
               {UI.home.aboutDesc[lang]}
             </p>
 
-            <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 pt-6 border-t border-navy-900/10">
+            <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 pt-6 border-t border-earth-900/10">
               {pillars.map((p) => (
                 <div key={p.num}>
                   <span className="text-xs font-semibold text-gold-600 tabular-nums">{p.num}.</span>
-                  <p className="text-xs font-semibold tracking-wider text-navy-900 mt-1">{p.text}</p>
+                  <p className="text-xs font-semibold tracking-wider text-earth-900 mt-1">{p.text}</p>
                 </div>
               ))}
             </div>
@@ -69,16 +69,16 @@ export function AboutPage() {
         <section className="py-16">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-6">
             <div>
-              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-navy-900">
+              <h2 className="font-display text-3xl sm:text-4xl font-semibold text-earth-900">
                 {UI.about.reviewsTitle[lang]}
               </h2>
-              <p className="mt-2 text-xs text-navy-800/65 max-w-xl leading-relaxed">
+              <p className="mt-2 text-xs text-earth-800/65 max-w-xl leading-relaxed">
                 {UI.about.reviewsDemoNotice[lang]}
               </p>
             </div>
-            <div className="text-sm text-navy-800/75 tabular-nums whitespace-nowrap">
+            <div className="text-sm text-earth-800/75 tabular-nums whitespace-nowrap">
               {UI.about.publishedCount[lang]}:{' '}
-              <strong className="text-navy-900">{adminState.reviews.length}</strong>
+              <strong className="text-earth-900">{adminState.reviews.length}</strong>
             </div>
           </div>
 
@@ -88,8 +88,8 @@ export function AboutPage() {
               onClick={() => setReviewLangFilter('all')}
               className={`px-3 py-1.5 rounded-md text-xs font-semibold cursor-pointer transition-colors ${
                 reviewLangFilter === 'all'
-                  ? 'bg-navy-900 text-white'
-                  : 'bg-sky-mist text-navy-800 hover:bg-sky-soft'
+                  ? 'bg-earth-900 text-white'
+                  : 'bg-felt-wool text-earth-800 hover:bg-felt-warm'
               }`}
             >
               {UI.about.allLanguages[lang]}
@@ -100,8 +100,8 @@ export function AboutPage() {
                 onClick={() => setReviewLangFilter(lOpt.code)}
                 className={`px-3 py-1.5 rounded-md text-xs font-semibold cursor-pointer transition-colors ${
                   reviewLangFilter === lOpt.code
-                    ? 'bg-navy-900 text-white'
-                    : 'bg-sky-mist text-navy-800 hover:bg-sky-soft'
+                    ? 'bg-earth-900 text-white'
+                    : 'bg-felt-wool text-earth-800 hover:bg-felt-warm'
                 }`}
               >
                 {lOpt.short}
@@ -110,7 +110,7 @@ export function AboutPage() {
           </div>
 
           {filteredReviews.length === 0 ? (
-            <p className="py-10 text-center text-sm text-navy-800/60 border border-navy-900/10 rounded-lg bg-sky-mist">
+            <p className="py-10 text-center text-sm text-earth-800/60 border border-earth-900/10 rounded-lg bg-felt-wool">
               {UI.tours.noMatches[lang]}
             </p>
           ) : (
@@ -131,29 +131,29 @@ export function AboutPage() {
                           />
                         ))}
                       </div>
-                      <span className="text-xs text-navy-800/55">
+                      <span className="text-xs text-earth-800/55">
                         {review.isDemo ? UI.about.demoBadge[lang] : 'Verified'} · {review.language.toUpperCase()}
                       </span>
                     </div>
-                    <p className="text-sm sm:text-base text-navy-800/85 leading-relaxed">
+                    <p className="text-sm sm:text-base text-earth-800/85 leading-relaxed">
                       “{review.text[lang]}”
                     </p>
                   </div>
 
-                  <div className="flex items-center justify-between gap-4 pt-4 border-t border-navy-900/8">
+                  <div className="flex items-center justify-between gap-4 pt-4 border-t border-earth-900/8">
                     <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-full bg-navy-900 text-gold-400 flex items-center justify-center text-xs font-semibold shrink-0">
+                      <div className="w-10 h-10 rounded-full bg-earth-900 text-gold-400 flex items-center justify-center text-xs font-semibold shrink-0">
                         {review.initials}
                       </div>
                       <div>
-                        <p className="text-sm font-semibold text-navy-900">{review.name}</p>
-                        <p className="text-xs text-navy-800/60">{review.country[lang]}</p>
+                        <p className="text-sm font-semibold text-earth-900">{review.name}</p>
+                        <p className="text-xs text-earth-800/60">{review.country[lang]}</p>
                       </div>
                     </div>
                     {review.tourSlug && (
                       <button
                         onClick={() => navigate('tour-detail', {tourSlug: review.tourSlug})}
-                        className="text-xs font-medium text-sky-brand hover:text-navy-900 transition-colors cursor-pointer"
+                        className="text-xs font-medium text-ethno-indigo hover:text-earth-900 transition-colors cursor-pointer"
                       >
                         {UI.tours.details[lang]} →
                       </button>
@@ -169,22 +169,22 @@ export function AboutPage() {
 
         {/* Compact Instagram Videos + Owner Admin Access */}
         <section className="py-12 grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="p-7 rounded-lg bg-sky-mist border border-navy-900/10 flex flex-col justify-between">
+          <div className="p-7 rounded-lg bg-felt-wool border border-earth-900/10 flex flex-col justify-between">
             <div>
               <p className="text-xs font-semibold text-gold-600 mb-2">
                 {UI.home.instagramLabel[lang]}
               </p>
-              <h3 className="font-display text-2xl sm:text-3xl font-semibold text-navy-900">
+              <h3 className="font-display text-2xl sm:text-3xl font-semibold text-earth-900">
                 {UI.home.watchVideos[lang]}
               </h3>
-              <p className="mt-2 text-sm text-navy-800/75 leading-relaxed">
+              <p className="mt-2 text-sm text-earth-800/75 leading-relaxed">
                 {UI.instagram.demoNotice[lang]}
               </p>
             </div>
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <button
                 onClick={() => setIsInstagramOpen(true)}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-navy-900 text-white text-sm font-semibold hover:bg-navy-800 transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-ethno-crimson text-white text-sm font-semibold hover:bg-ethno-wine transition-colors cursor-pointer"
               >
                 <Play className="w-4 h-4 text-gold-400" />
                 <span>{UI.home.watchVideos[lang]}</span>
@@ -193,7 +193,7 @@ export function AboutPage() {
                 href={adminState.settings.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-sm font-medium text-navy-800 hover:text-navy-900"
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-earth-800 hover:text-earth-900"
               >
                 <Instagram className="w-4 h-4" />
                 <span>{adminState.settings.instagramHandle}</span>
@@ -201,20 +201,20 @@ export function AboutPage() {
             </div>
           </div>
 
-          <div className="p-7 rounded-lg bg-white border border-navy-900/10 flex flex-col justify-between">
+          <div className="p-7 rounded-lg bg-white border border-earth-900/10 flex flex-col justify-between">
             <div>
-              <p className="text-xs font-semibold text-navy-800/55 mb-2">ASYL TOUR CMS</p>
-              <h3 className="font-display text-2xl sm:text-3xl font-semibold text-navy-900">
+              <p className="text-xs font-semibold text-earth-800/55 mb-2">ASYL TOUR CMS</p>
+              <h3 className="font-display text-2xl sm:text-3xl font-semibold text-earth-900">
                 {UI.about.adminTitle[lang]}
               </h3>
-              <p className="mt-2 text-sm text-navy-800/75 leading-relaxed">
+              <p className="mt-2 text-sm text-earth-800/75 leading-relaxed">
                 {UI.about.adminDesc[lang]}
               </p>
             </div>
             <div className="mt-6">
               <button
                 onClick={() => setIsAdminOpen(true)}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-navy-900/20 text-navy-900 text-sm font-semibold hover:bg-sky-mist transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-earth-900/20 text-earth-900 text-sm font-semibold hover:bg-felt-wool transition-colors cursor-pointer"
               >
                 <Settings className="w-4 h-4 text-gold-600" />
                 <span>{UI.footer.adminAccess[lang]}</span>

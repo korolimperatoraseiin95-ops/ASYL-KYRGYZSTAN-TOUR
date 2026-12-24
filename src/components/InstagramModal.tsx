@@ -20,25 +20,25 @@ export function InstagramModal() {
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-navy-950/70 backdrop-blur-xs flex items-center justify-center p-4"
+      className="fixed inset-0 z-50 bg-earth-950/70 backdrop-blur-xs flex items-center justify-center p-4"
       role="dialog"
       aria-modal="true"
       onClick={() => setIsInstagramOpen(false)}
     >
       <div
-        className="w-full max-w-3xl max-h-[88vh] overflow-y-auto rounded-lg bg-white text-navy-900 shadow-2xl border border-navy-900/12 asyl-modal-in"
+        className="w-full max-w-3xl max-h-[88vh] overflow-y-auto rounded-lg bg-white text-earth-900 shadow-2xl border border-earth-900/12 asyl-modal-in"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="p-6 border-b border-navy-900/10 flex items-start justify-between gap-4">
+        <div className="p-6 border-b border-earth-900/10 flex items-start justify-between gap-4">
           <div>
-            <h2 className="font-display text-2xl sm:text-3xl font-semibold text-navy-900">
+            <h2 className="font-display text-2xl sm:text-3xl font-semibold text-earth-900">
               {UI.instagram.modalTitle[lang]}
             </h2>
-            <p className="mt-1 text-xs text-navy-800/65">{UI.instagram.demoNotice[lang]}</p>
+            <p className="mt-1 text-xs text-earth-800/65">{UI.instagram.demoNotice[lang]}</p>
           </div>
           <button
             onClick={() => setIsInstagramOpen(false)}
-            className="p-1.5 rounded-md text-navy-800/60 hover:text-navy-900 hover:bg-sky-mist cursor-pointer"
+            className="p-1.5 rounded-md text-earth-800/60 hover:text-earth-900 hover:bg-felt-wool cursor-pointer"
             aria-label={UI.nav.close[lang]}
           >
             <X className="w-5 h-5" />
@@ -53,7 +53,7 @@ export function InstagramModal() {
                 href={video.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group relative aspect-[3/4] overflow-hidden rounded-lg bg-navy-950 text-white"
+                className="group relative aspect-[3/4] overflow-hidden rounded-lg bg-earth-950 text-white"
               >
                 <SafeImage
                   src={video.thumbnail}
@@ -61,11 +61,11 @@ export function InstagramModal() {
                   className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90"
                 />
                 <div
-                  className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/25 to-transparent"
+                  className="absolute inset-0 bg-gradient-to-t from-earth-950/90 via-earth-950/25 to-transparent"
                   aria-hidden="true"
                 />
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="w-11 h-11 rounded-full bg-white/90 text-navy-900 flex items-center justify-center shadow-lg transition-transform group-hover:scale-110">
+                  <span className="w-11 h-11 rounded-full bg-white/90 text-earth-900 flex items-center justify-center shadow-lg transition-transform group-hover:scale-110">
                     <Play className="w-4 h-4 fill-current ms-0.5" />
                   </span>
                 </div>
@@ -87,7 +87,7 @@ export function InstagramModal() {
               href={adminState.settings.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-navy-900 text-white text-sm font-semibold hover:bg-navy-800 transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-ethno-crimson text-white text-sm font-semibold hover:bg-ethno-wine transition-colors"
             >
               <Instagram className="w-4 h-4 text-gold-400" />
               <span>{UI.instagram.openProfile[lang]}</span>
