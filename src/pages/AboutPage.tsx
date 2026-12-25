@@ -23,8 +23,8 @@ export function AboutPage() {
   }, [adminState.reviews, reviewLangFilter]);
 
   const stats = [
-    {value: '10+', label: UI.about.yearsLabel[lang]},
-    {value: '10 000+', label: UI.about.clientsLabel[lang]},
+    {value: '10+', label: UI.about.yearsLabel[lang], note: UI.about.yearsNote[lang]},
+    {value: '10 000+', label: UI.about.clientsLabel[lang], note: UI.about.clientsNote[lang]},
   ];
 
   return (
@@ -40,20 +40,18 @@ export function AboutPage() {
             <h1 className="ethno-title font-display text-4xl sm:text-5xl font-semibold text-earth-900 leading-tight">
               {UI.about.title[lang]}
             </h1>
-            <p className="mt-4 text-lg sm:text-xl font-semibold text-ethno-crimson leading-snug max-w-xl">
-              {UI.about.lead[lang]}
-            </p>
             <p className="mt-4 text-base text-earth-800/80 leading-relaxed max-w-xl">
               {UI.home.aboutDesc[lang]}
             </p>
 
             <dl className="mt-8 grid grid-cols-2 gap-6 pt-6 border-t border-earth-900/10">
               {stats.map((stat) => (
-                <div key={stat.label} className="flex flex-col-reverse justify-end">
-                  <dt className="mt-1 text-sm text-earth-800/75">{stat.label}</dt>
-                  <dd className="font-display text-4xl sm:text-5xl text-ethno-crimson whitespace-nowrap">
+                <div key={stat.label} className="flex flex-col">
+                  <dt className="order-2 mt-1 text-base font-semibold text-earth-900">{stat.label}</dt>
+                  <dd className="order-1 font-display text-4xl sm:text-5xl text-ethno-crimson whitespace-nowrap">
                     {stat.value}
                   </dd>
+                  <dd className="order-3 mt-1 text-sm text-earth-800/75 leading-snug">{stat.note}</dd>
                 </div>
               ))}
             </dl>
