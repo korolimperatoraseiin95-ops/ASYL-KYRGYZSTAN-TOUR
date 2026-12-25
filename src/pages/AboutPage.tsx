@@ -5,7 +5,12 @@ import {MEDIA} from '../data/assets';
 import {LANGUAGES, UI} from '../data/translations';
 import {AsylLogo} from '../components/AsylLogo';
 import {SafeImage} from '../components/SafeImage';
-import {EthnoCardCorners, KyrgyzDivider} from '../components/KyrgyzOrnament';
+import {
+  EthnoCardCorners,
+  KyrgyzDivider,
+  ShyrdakMedallion,
+  TumarStrip,
+} from '../components/KyrgyzOrnament';
 import type {Language} from '../types';
 
 export function AboutPage() {
@@ -17,11 +22,9 @@ export function AboutPage() {
     return adminState.reviews.filter((r) => r.language === reviewLangFilter);
   }, [adminState.reviews, reviewLangFilter]);
 
-  const pillars = [
-    {num: '01', text: 'DISCOVER KYRGYZSTAN'},
-    {num: '02', text: 'EXPERIENCE NOMADIC CULTURE'},
-    {num: '03', text: 'EXPLORE THE MOUNTAINS'},
-    {num: '04', text: 'FEEL THE SPIRIT OF KYRGYZSTAN'},
+  const stats = [
+    {value: '10+', label: UI.about.yearsLabel[lang]},
+    {value: '10 000+', label: UI.about.clientsLabel[lang]},
   ];
 
   return (
@@ -37,26 +40,28 @@ export function AboutPage() {
             <h1 className="ethno-title font-display text-4xl sm:text-5xl font-semibold text-earth-900 leading-tight">
               {UI.about.title[lang]}
             </h1>
-            <p className="mt-4 text-base sm:text-lg text-earth-800/80 leading-relaxed max-w-xl">
-              {UI.about.missionSubtitle[lang]}
+            <p className="mt-4 text-lg sm:text-xl font-semibold text-ethno-crimson leading-snug max-w-xl">
+              {UI.about.lead[lang]}
             </p>
-            <p className="mt-4 text-sm text-earth-800/75 leading-relaxed max-w-xl">
+            <p className="mt-4 text-base text-earth-800/80 leading-relaxed max-w-xl">
               {UI.home.aboutDesc[lang]}
             </p>
 
-            <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 pt-6 border-t border-earth-900/10">
-              {pillars.map((p) => (
-                <div key={p.num}>
-                  <span className="text-xs font-semibold text-gold-600 tabular-nums">{p.num}.</span>
-                  <p className="text-xs font-semibold tracking-wider text-earth-900 mt-1">{p.text}</p>
+            <dl className="mt-8 grid grid-cols-2 gap-6 pt-6 border-t border-earth-900/10">
+              {stats.map((stat) => (
+                <div key={stat.label} className="flex flex-col-reverse justify-end">
+                  <dt className="mt-1 text-sm text-earth-800/75">{stat.label}</dt>
+                  <dd className="font-display text-4xl sm:text-5xl text-ethno-crimson whitespace-nowrap">
+                    {stat.value}
+                  </dd>
                 </div>
               ))}
-            </div>
+            </dl>
           </div>
           <div className="relative lg:col-span-6 overflow-hidden rounded-lg min-h-[320px] border border-gold-500/30 p-2 bg-white">
             <div className="w-full h-full overflow-hidden rounded">
               <SafeImage
-                src={MEDIA.horsesRider}
+                src={MEDIA.horses}
                 alt="ASYL TOUR"
                 loading="eager"
                 className="w-full h-full object-cover"
@@ -65,6 +70,30 @@ export function AboutPage() {
             <EthnoCardCorners />
           </div>
         </div>
+
+        {/* Company Story + Mission */}
+        <section className="py-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center border-b border-gold-500/25">
+          <div className="lg:col-span-7 space-y-5 text-base text-earth-800/85 leading-relaxed">
+            {UI.about.story.map((paragraph) => (
+              <p key={paragraph.ru}>{paragraph[lang]}</p>
+            ))}
+          </div>
+          <div className="lg:col-span-5 rounded-lg overflow-hidden bg-ethno-crimson text-white text-center">
+            <TumarStrip />
+            <div className="px-7 py-10">
+              <ShyrdakMedallion className="w-16 h-16 mx-auto text-gold-400" />
+              <h2 className="mt-5 font-display text-3xl text-gold-100">
+                {UI.about.missionTitle[lang]}
+              </h2>
+              <p className="mt-3 text-base text-white/90 leading-relaxed">
+                {UI.about.missionText[lang]}
+              </p>
+            </div>
+          </div>
+          <p className="lg:col-span-12 font-display text-2xl sm:text-3xl text-earth-900 text-center text-balance">
+            {UI.about.slogan[lang]}
+          </p>
+        </section>
 
         {/* Travel Stories (Reviews — clearly labeled demo examples with real dynamic count) */}
         <section className="py-16">

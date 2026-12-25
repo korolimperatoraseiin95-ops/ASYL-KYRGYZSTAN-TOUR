@@ -14,7 +14,7 @@ export function DiscoverPage() {
       {/* Opening Cinematic Frame */}
       <section className="relative h-[82vh] min-h-[520px] flex items-center justify-center text-center overflow-hidden">
         <SafeImage
-          src={MEDIA.heroMountains}
+          src={MEDIA.alaArcha}
           alt={UI.home.discoverEyebrow[lang]}
           loading="eager"
           className="absolute inset-0 w-full h-full object-cover"
@@ -77,7 +77,7 @@ export function DiscoverPage() {
       {/* Finale */}
       <section className="relative py-28 overflow-hidden text-center border-t border-white/10">
         <SafeImage
-          src={MEDIA.issykkulLake}
+          src={MEDIA.issykKul}
           alt={UI.discover.endTitle[lang]}
           className="absolute inset-0 w-full h-full object-cover opacity-45"
         />

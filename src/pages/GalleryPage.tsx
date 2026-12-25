@@ -2,6 +2,7 @@ import {useEffect, useMemo, useState} from 'react';
 import {ChevronLeft, ChevronRight, Pause, Play, X} from 'lucide-react';
 import {useApp} from '../context/AppContext';
 import {UI} from '../data/translations';
+import {PlaceVideos} from '../components/PlaceVideos';
 import {SafeImage} from '../components/SafeImage';
 import type {GalleryPhoto} from '../types';
 
@@ -122,6 +123,8 @@ export function GalleryPage() {
             </button>
           ))}
         </div>
+
+        <PlaceVideos />
       </div>
 
       {/* Lightbox & Slideshow */}

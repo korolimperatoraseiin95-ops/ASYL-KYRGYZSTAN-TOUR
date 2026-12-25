@@ -38,7 +38,7 @@ export const CULTURE_SECTIONS: CultureSection[] = [
       'Por séculos, famílias migram entre vales e pastagens altas seguindo o ritmo da natureza.',
     ),
     fact: l('Лето на жайлоо длится с июня по сентябрь на высоте 2 500–3 200 м.', 'Summer jailoo season runs June to September between 2,500 and 3,200 m.', 'La temporada jailoo va de junio a septiembre.', 'La saison d’alpage dure de juin à septembre.', 'A temporada de verão ocorre de junho a setembro.'),
-    image: MEDIA.songkulYurts,
+    image: MEDIA.horses,
   },
   {
     id: 'yurt',
@@ -52,7 +52,7 @@ export const CULTURE_SECTIONS: CultureSection[] = [
       'A iurta de madeira e feltro traz o tunduk no topo, símbolo presente na bandeira nacional.',
     ),
     fact: l('Опытные мастера собирают традиционную юрту всего за 1,5–2 часа.', 'Experienced families assemble a full yurt in under two hours.', 'Una yurta completa se arma en menos de dos horas.', 'Une yourte se monte en moins de deux heures.', 'Uma iurta pode ser montada em menos de duas horas.'),
-    image: MEDIA.songkulYurts,
+    image: MEDIA.songKulYurts,
   },
   {
     id: 'cuisine',
@@ -66,7 +66,7 @@ export const CULTURE_SECTIONS: CultureSection[] = [
       'Beshbarmak, lagman, manty, pão boorsok e kymyz reúnem famílias e hóspedes.',
     ),
     fact: l('Хлеб и чай всегда подают первыми — это знак уважения к гостю.', 'Tea and warm flatbread are always offered first as a gesture of honor.', 'El té y el pan siempre se ofrecen primero al invitado.', 'Le thé et le pain sont toujours servis en premier.', 'Chá e pão quente são sempre oferecidos primeiro ao visitante.'),
-    image: MEDIA.cultureShyrdak,
+    image: MEDIA.beshbarmak,
   },
   {
     id: 'komuz',
@@ -80,7 +80,7 @@ export const CULTURE_SECTIONS: CultureSection[] = [
       'Alaúde de três cordas esculpido em madeira de damasco ou nogueira.',
     ),
     fact: l('Мастера комуза нередко играют, держа инструмент над головой или за спиной.', 'Virtuoso players often perform with expressive hand gestures and shifting postures.', 'Los músicos interpretan melodías con gestos muy expresivos.', 'Les virtuoses accompagnent souvent leur jeu de gestes théâtraux.', 'Os músicos tocam com grande expressividade e movimentos rítmicos.'),
-    image: MEDIA.cultureShyrdak,
+    image: MEDIA.komuz,
   },
   {
     id: 'horses',
@@ -94,7 +94,7 @@ export const CULTURE_SECTIONS: CultureSection[] = [
       'O cavalo simboliza liberdade e bravura nos passos íngremes de Tian Shan.',
     ),
     fact: l('Выносливые кыргызские кони способны преодолевать перевалы выше 3 500 м.', 'Local mountain horses comfortably cross passes above 3,500 meters.', 'Los caballos locales cruzan pasos por encima de los 3.500 m.', 'Les chevaux locaux franchissent des cols au-delà de 3 500 m.', 'Cavalos locais cruzam passos acima de 3.500 m com facilidade.'),
-    image: MEDIA.horsesRider,
+    image: MEDIA.altynArashan,
   },
   {
     id: 'games',
@@ -108,7 +108,7 @@ export const CULTURE_SECTIONS: CultureSection[] = [
       'Kok-Boru e Kyz-Kuumai são estrelas dos Jogos Mundiais Nômades.',
     ),
     fact: l('Первые Всемирные игры кочевников прошли на берегу Иссык-Куля в 2014 году.', 'The inaugural World Nomad Games were hosted on Issyk-Kul shore in 2014.', 'Los primeros Juegos Nómadas se celebraron en Issyk-Kul en 2014.', 'Les premiers Jeux Nomades ont eu lieu à Issyk-Koul en 2014.', 'Os primeiros Jogos Nômades ocorreram em Issyk-Kul em 2014.'),
-    image: MEDIA.horsesRider,
+    image: MEDIA.kokBoru,
   },
   {
     id: 'shyrdak',
@@ -122,7 +122,7 @@ export const CULTURE_SECTIONS: CultureSection[] = [
       'Os tapetes de feltro shyrdak são reconhecidos como patrimônio pela UNESCO.',
     ),
     fact: l('На создание одного большого шырдака уходит до нескольких месяцев ручного труда.', 'A single heirloom shyrdak can take months of dedicated stitching.', 'Un solo shyrdak puede requerir meses de trabajo manual.', 'Un grand shyrdak demande parfois plusieurs mois de couture.', 'Um tapete shyrdak completo pode levar meses para ficar pronto.'),
-    image: MEDIA.cultureShyrdak,
+    image: MEDIA.shyrdak,
   },
   {
     id: 'clothing',
@@ -136,7 +136,7 @@ export const CULTURE_SECTIONS: CultureSection[] = [
       'O chapéu branco ak-kalpak e os bordados evocam as montanhas nevadas.',
     ),
     fact: l('5 марта в Кыргызстане ежегодно отмечают День ак-калпака.', 'March 5 is celebrated annually across Kyrgyzstan as Ak-Kalpak Day.', 'El 5 de marzo se celebra el Día del Ak-Kalpak.', 'Le 5 mars est célébré comme la Journée de l’Ak-Kalpak.', 'O dia 5 de março é o Dia do Ak-Kalpak.'),
-    image: MEDIA.cultureShyrdak,
+    image: MEDIA.akKalpak,
   },
   {
     id: 'hospitality',
@@ -150,7 +150,7 @@ export const CULTURE_SECTIONS: CultureSection[] = [
       '“O hóspede é a bênção do lar”: sempre há chá quente e boas-vindas sinceras.',
     ),
     fact: l('Самое почётное место в юрте — тёр — всегда уступают дорогому гостю.', 'The honored seat opposite the doorway (tor) is always reserved for guests.', 'El asiento de honor (tor) siempre se cede al visitante.', 'La place d’honneur (tor) est toujours offerte à l’invité.', 'O lugar de honra (tor) é sempre reservado ao visitante.'),
-    image: MEDIA.songkulYurts,
+    image: MEDIA.yurtBreakfast,
   },
   {
     id: 'customs',
@@ -164,7 +164,7 @@ export const CULTURE_SECTIONS: CultureSection[] = [
       'Respeito aos mais velhos, bênção Bata e celebrações de primavera.',
     ),
     fact: l('Перед дальней дорогой принято просить благословение (Бата) у старейшин.', 'Before long journeys, families gather to offer a traditional Bata blessing.', 'Antes de un viaje largo se ofrece una bendición tradicional llamada Bata.', 'Avant un long voyage, on partage traditionnellement la bénédiction Bata.', 'Antes de longas viagens, oferece-se a bênção tradicional Bata.'),
-    image: MEDIA.jetiOguz,
+    image: MEDIA.eagleHunters,
   },
 ];
 
@@ -300,47 +300,56 @@ export const DISCOVER_CHAPTERS = [
     id: 'mountains',
     title: l('Величественные горы', 'Majestic Mountains', 'Montañas majestuosas', 'Montagnes majestueuses', 'Montanhas majestosas'),
     subtitle: l('Более 90% территории Кыргызстана занимают хребты Тянь-Шаня и Памира.', 'Over 90% of Kyrgyzstan rises across the Tian Shan and Pamir ranges.', 'Más del 90% del país pertenece a las cordilleras de Tian Shan y Pamir.', 'Plus de 90 % du pays s’élève au cœur du Tian Shan et du Pamir.', 'Mais de 90% do território se eleva nas cordilheiras de Tian Shan.'),
-    image: MEDIA.heroMountains,
+    image: MEDIA.alaArcha,
   },
   {
     id: 'lakes',
     title: l('Голубые озёра', 'Turquoise Alpine Lakes', 'Lagos alpinos azules', 'Lacs alpins turquoise', 'Lagos alpinos turquesa'),
     subtitle: l('Зеркальные воды Иссык-Куля и Сон-Куля отражают чистое высокогорное небо.', 'Mirror waters of Issyk-Kul and Song-Kul reflect endless alpine skies.', 'Las aguas de Issyk-Kul y Song-Kul reflejan el cielo puro.', 'Les eaux miroir d’Issyk-Koul reflètent le ciel d’altitude.', 'As águas espelhadas de Issyk-Kul refletem o céu alpino.'),
-    image: MEDIA.issykkulLake,
+    image: MEDIA.issykKul,
   },
   {
     id: 'yurts',
     title: l('Бескрайние жайлоо и юрты', 'Endless Jailoo & Yurts', 'Praderas jailoo y yurtas', 'Alpages infinis et yourtes', 'Pastagens sem fim e iurtas'),
     subtitle: l('Утренний туман, аромат трав и тепло войлочного очага вдалеке от городов.', 'Morning mist, alpine meadows, and warm felt yurts far from city noise.', 'Niebla matinal, hierba fresca y cálidas yurtas en la naturaleza.', 'Brume matinale, fleurs d’alpage et chaleur des yourtes.', 'Neblina matinal, campos verdes e acolhedoras iurtas.'),
-    image: MEDIA.songkulYurts,
+    image: MEDIA.songKulYurts,
   },
   {
     id: 'horses',
     title: l('Лошади и свобода', 'Horses & Open Valleys', 'Caballos y libertad', 'Chevaux et liberté', 'Cavalos e liberdade'),
     subtitle: l('Верховые маршруты повторяют древние тропы кочевников через широкие долины.', 'Horseback routes follow ancient nomadic trails across sweeping valleys.', 'Rutas ecuestres que recorren antiguos caminos nómadas.', 'Des sentiers équestres hérités des nomades.', 'Rotas a cavalo pelos antigos caminhos nômades.'),
-    image: MEDIA.horsesRider,
+    image: MEDIA.horses,
   },
   {
     id: 'canyons',
     title: l('Красные каньоны', 'Red Sandstone Canyons', 'Cañones rojos', 'Canyons de grès rouge', 'Cânions vermelhos'),
     subtitle: l('Закаты на скалах Джети-Огуз превращают зелёные склоны в живую картину.', 'Golden light turns Jeti-Oguz cliffs into a living canvas.', 'El sol dorado transforma los acantilados de Jeti-Oguz.', 'La lumière dorée embrase les falaises de Jeti-Oguz.', 'O pôr do sol ilumina as falésias de Jeti-Oguz.'),
-    image: MEDIA.jetiOguz,
+    image: MEDIA.jetiOguzCanyon,
   },
   {
     id: 'culture',
     title: l('Живые традиции и гостеприимство', 'Living Heritage & Hospitality', 'Tradiciones y hospitalidad', 'Traditions vivantes et hospitalité', 'Tradições e hospitalidade'),
     subtitle: l('Орнаменты шырдака, звучание комуза и искреннее тепло кыргызских семей.', 'Shyrdak artistry, komuz melodies, and the warmth of Kyrgyz families.', 'Alfombras shyrdak, música de komuz y familias acogedoras.', 'Art du shyrdak, komuz et accueil chaleureux des familles.', 'Arte shyrdak, komuz e o calor das famílias locais.'),
-    image: MEDIA.cultureShyrdak,
+    image: MEDIA.yurtInterior,
   },
 ];
 
 export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
-  {id: 'g-1', title: l('Золотой рассвет Тянь-Шаня', 'Golden Dawn in Tian Shan', 'Amanecer dorado en Tian Shan', 'Aube dorée dans le Tian Shan', 'Amanhecer dourado em Tian Shan'), category: 'mountains', location: l('Тянь-Шань', 'Tian Shan', 'Tian Shan', 'Tian Shan', 'Tian Shan'), src: MEDIA.heroMountains},
-  {id: 'g-2', title: l('Спокойные воды Иссык-Куля', 'Calm Waters of Issyk-Kul', 'Aguas tranquilas de Issyk-Kul', 'Eaux paisibles d’Issyk-Koul', 'Águas calmas de Issyk-Kul'), category: 'lakes', location: l('Иссык-Куль', 'Issyk-Kul', 'Issyk-Kul', 'Issyk-Koul', 'Issyk-Kul'), src: MEDIA.issykkulLake},
-  {id: 'g-3', title: l('Юрточный лагерь на Сон-Куле', 'Yurt Camp at Song-Kul', 'Campamento en Song-Kul', 'Camp de yourtes à Song-Koul', 'Acampamento em Song-Kul'), category: 'yurts', location: l('Сон-Куль', 'Song-Kul', 'Song-Kul', 'Song-Koul', 'Song-Kul'), src: MEDIA.songkulYurts},
-  {id: 'g-4', title: l('Табун на горной тропе', 'Herd Along the Valley Trail', 'Caballos en el valle', 'Troupeau dans la vallée', 'Cavalos no vale'), category: 'horses', location: l('Нарын', 'Naryn', 'Naryn', 'Naryn', 'Naryn'), src: MEDIA.horsesRider},
-  {id: 'g-5', title: l('Скалы Семь Быков', 'Seven Bulls Cliffs', 'Acantilados Siete Toros', 'Falaises des Sept Taureaux', 'Falésias Sete Touros'), category: 'routes', location: l('Джети-Огуз', 'Jeti-Oguz', 'Jeti-Oguz', 'Jeti-Oguz', 'Jeti-Oguz'), src: MEDIA.jetiOguz},
-  {id: 'g-6', title: l('Шырдак и комуз в юрте', 'Shyrdak & Komuz Inside a Yurt', 'Shyrdak y komuz', 'Shyrdak et komuz', 'Shyrdak e komuz'), category: 'culture', location: l('Кыргызстан', 'Kyrgyzstan', 'Kirguistán', 'Kirghizistan', 'Quirguistão'), src: MEDIA.cultureShyrdak},
+  {id: 'g-1', title: l('Горы Ала-Арчи', 'Ala-Archa Mountains', 'Montañas de Ala-Archa', 'Montagnes d’Ala-Artcha', 'Montanhas de Ala-Archa'), category: 'mountains', location: l('Чуйская область', 'Chuy Region', 'Región de Chuy', 'Région de Tchouï', 'Região de Chuy'), src: MEDIA.alaArcha},
+  {id: 'g-2', title: l('Озеро Иссык-Куль', 'Lake Issyk-Kul', 'Lago Issyk-Kul', 'Lac Issyk-Koul', 'Lago Issyk-Kul'), category: 'lakes', location: l('Иссык-Кульская область', 'Issyk-Kul Region', 'Región de Issyk-Kul', 'Région d’Issyk-Koul', 'Região de Issyk-Kul'), src: MEDIA.issykKul},
+  {id: 'g-3', title: l('Юрты на Сон-Куле', 'Yurts at Song-Kul', 'Yurtas en Song-Kul', 'Yourtes à Song-Koul', 'Iurtas em Song-Kul'), category: 'yurts', location: l('Нарынская область', 'Naryn Region', 'Región de Naryn', 'Région de Naryn', 'Região de Naryn'), src: MEDIA.songKulYurts},
+  {id: 'g-4', title: l('Табун у скал Джети-Огуз', 'Herd by the Jeti-Oguz Rocks', 'Caballos junto a Jeti-Oguz', 'Troupeau près de Jeti-Oguz', 'Cavalos junto a Jeti-Oguz'), category: 'horses', location: l('Иссык-Кульская область', 'Issyk-Kul Region', 'Región de Issyk-Kul', 'Région d’Issyk-Koul', 'Região de Issyk-Kul'), src: MEDIA.horses},
+  {id: 'g-5', title: l('Скалы Джети-Огуз', 'Jeti-Oguz Rocks', 'Rocas de Jeti-Oguz', 'Rochers de Jeti-Oguz', 'Rochas de Jeti-Oguz'), category: 'routes', location: l('Иссык-Кульская область', 'Issyk-Kul Region', 'Región de Issyk-Kul', 'Région d’Issyk-Koul', 'Região de Issyk-Kul'), src: MEDIA.jetiOguz},
+  {id: 'g-6', title: l('Кыргызский шырдак', 'Kyrgyz Shyrdak', 'Shyrdak kirguís', 'Shyrdak kirghize', 'Shyrdak quirguiz'), category: 'culture', location: l('Кыргызстан', 'Kyrgyzstan', 'Kirguistán', 'Kirghizistan', 'Quirguistão'), src: MEDIA.shyrdak},
+  {id: 'g-7', title: l('Озеро Кель-Суу', 'Lake Kel-Suu', 'Lago Kel-Suu', 'Lac Kel-Suu', 'Lago Kel-Suu'), category: 'lakes', location: l('Нарынская область', 'Naryn Region', 'Región de Naryn', 'Région de Naryn', 'Região de Naryn'), src: MEDIA.kelSuu},
+  {id: 'g-8', title: l('Караван-сарай Таш-Рабат', 'Tash-Rabat Caravanserai', 'Caravasar Tash-Rabat', 'Caravansérail de Tach-Rabat', 'Caravançarai Tash-Rabat'), category: 'routes', location: l('Нарынская область', 'Naryn Region', 'Región de Naryn', 'Région de Naryn', 'Região de Naryn'), src: MEDIA.tashRabat},
+  {id: 'g-9', title: l('Озеро Сары-Челек', 'Lake Sary-Chelek', 'Lago Sary-Chelek', 'Lac Sary-Tchelek', 'Lago Sary-Chelek'), category: 'lakes', location: l('Джалал-Абадская область', 'Jalal-Abad Region', 'Región de Jalal-Abad', 'Région de Djalal-Abad', 'Região de Jalal-Abad'), src: MEDIA.saryChelek},
+  {id: 'g-10', title: l('Горы Арсланбоба', 'Arslanbob Mountains', 'Montañas de Arslanbob', 'Montagnes d’Arslanbob', 'Montanhas de Arslanbob'), category: 'mountains', location: l('Джалал-Абадская область', 'Jalal-Abad Region', 'Región de Jalal-Abad', 'Région de Djalal-Abad', 'Região de Jalal-Abad'), src: MEDIA.arslanbob},
+  {id: 'g-11', title: l('Лошади в Алтын-Арашане', 'Horses at Altyn-Arashan', 'Caballos en Altyn-Arashan', 'Chevaux à Altyn-Arachan', 'Cavalos em Altyn-Arashan'), category: 'horses', location: l('Иссык-Кульская область', 'Issyk-Kul Region', 'Región de Issyk-Kul', 'Région d’Issyk-Koul', 'Região de Issyk-Kul'), src: MEDIA.altynArashan},
+  {id: 'g-12', title: l('Внутри кыргызской юрты', 'Inside a Kyrgyz Yurt', 'Interior de una yurta', 'Intérieur d’une yourte', 'Interior de uma iurta'), category: 'yurts', location: l('Кыргызстан', 'Kyrgyzstan', 'Kirguistán', 'Kirghizistan', 'Quirguistão'), src: MEDIA.yurtInterior},
+  {id: 'g-13', title: l('Игра кок-бору', 'Kok-Boru Game', 'Juego de kok-boru', 'Jeu de kok-borou', 'Jogo de kok-boru'), category: 'culture', location: l('Кыргызстан', 'Kyrgyzstan', 'Kirguistán', 'Kirghizistan', 'Quirguistão'), src: MEDIA.kokBoru},
+  {id: 'g-14', title: l('Беркутчи с ловчей птицей', 'Eagle Hunters', 'Cazadores con águila', 'Chasseurs à l’aigle', 'Caçadores com águia'), category: 'culture', location: l('Кыргызстан', 'Kyrgyzstan', 'Kirguistán', 'Kirghizistan', 'Quirguistão'), src: MEDIA.eagleHunters},
+  {id: 'g-15', title: l('Площадь Ала-Тоо', 'Ala-Too Square', 'Plaza Ala-Too', 'Place Ala-Too', 'Praça Ala-Too'), category: 'routes', location: l('Бишкек', 'Bishkek', 'Biskek', 'Bichkek', 'Bishkek'), src: MEDIA.bishkek},
 ];
 
 export const DEFAULT_DEMO_REVIEWS: ReviewItem[] = [
@@ -379,23 +388,6 @@ export const DEFAULT_DEMO_REVIEWS: ReviewItem[] = [
     ),
   },
   {
-    id: 'demo-rev-3',
-    name: 'Hamza Tariq',
-    country: l('Пакистан', 'Pakistan', 'Pakistán', 'Pakistan', 'Paquistão'),
-    language: 'en',
-    rating: 5,
-    initials: 'HT',
-    isDemo: true,
-    tourSlug: 'ala-archa-alpine-day',
-    text: l(
-      'Пример отзыва: очень тёплое гостеприимство, лёгкая прогулка в Ала-Арче и красивейшие горы всего рядом с Бишкеком.',
-      'Sample review: warm hospitality, an easy walk in Ala-Archa, and towering peaks right outside Bishkek.',
-      'Reseña de ejemplo: gran hospitalidad y montañas impresionantes cerca de Biskek.',
-      'Avis exemple : hospitalité chaleureuse et sommets majestueux près de Bichkek.',
-      'Avaliação exemplo: hospitalidade calorosa e montanhas incríveis perto de Bishkek.',
-    ),
-  },
-  {
     id: 'demo-rev-4',
     name: 'Claire Laurent',
     country: l('Франция', 'France', 'Francia', 'France', 'França'),
@@ -420,7 +412,7 @@ export const DEFAULT_INSTAGRAM_VIDEOS: InstagramVideoItem[] = [
     title: l('Утро на Сон-Куле', 'Morning at Song-Kul', 'Mañana en Song-Kul', 'Matin à Song-Koul', 'Manhã em Song-Kul'),
     caption: l('Тишина высокогорных жайлоо и тёплый дым над юртами.', 'Quiet alpine jailoo meadows and morning mist.', 'Praderas alpinas y niebla matinal.', 'Alpages paisibles et brume matinale.', 'Prados alpinos e neblina.'),
     url: 'https://www.instagram.com/asyl_tour_kg/',
-    thumbnail: MEDIA.songkulYurts,
+    thumbnail: MEDIA.songKulYurts,
     isDemo: true,
   },
   {
@@ -436,7 +428,7 @@ export const DEFAULT_INSTAGRAM_VIDEOS: InstagramVideoItem[] = [
     title: l('Дух кочевников', 'Nomadic Spirit', 'Espíritu nómada', 'Esprit nomade', 'Espírito nômade'),
     caption: l('Конные переходы по бескрайним долинам.', 'Horseback trails across open mountain valleys.', 'Rutas ecuestres por el valle.', 'Balades à cheval dans la vallée.', 'Cavalgadas pelos vales abertos.'),
     url: 'https://www.instagram.com/asyl_tour_kg/',
-    thumbnail: MEDIA.horsesRider,
+    thumbnail: MEDIA.horses,
     isDemo: true,
   },
 ];

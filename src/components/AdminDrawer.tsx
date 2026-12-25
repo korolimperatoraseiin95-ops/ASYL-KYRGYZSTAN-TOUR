@@ -69,7 +69,7 @@ export function AdminDrawer() {
           title: l(vidTitle.trim(), vidTitle.trim(), vidTitle.trim(), vidTitle.trim(), vidTitle.trim()),
           caption: l('Видео ASYL TOUR', 'ASYL TOUR video', 'Video ASYL TOUR', 'Vidéo ASYL TOUR', 'Vídeo ASYL TOUR'),
           url: vidUrl.trim(),
-          thumbnail: MEDIA.heroMountains,
+          thumbnail: MEDIA.alaArcha,
           isDemo: false,
         },
         ...prev.instagramVideos,

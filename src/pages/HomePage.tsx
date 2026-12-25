@@ -25,7 +25,7 @@ export function HomePage() {
       {/* Hero */}
       <section className="relative h-[88vh] min-h-[560px] max-h-[880px] flex items-end overflow-hidden bg-earth-950">
         <SafeImage
-          src={MEDIA.heroMountains}
+          src={MEDIA.alaArcha}
           alt={UI.hero.title[lang]}
           loading="eager"
           className="absolute inset-0 w-full h-full object-cover"
@@ -199,7 +199,7 @@ export function HomePage() {
           <div className="relative lg:col-span-6 overflow-hidden rounded-lg min-h-[300px] border border-gold-500/30 p-2 bg-white">
             <div className="relative w-full h-full overflow-hidden rounded">
               <SafeImage
-                src={MEDIA.cultureShyrdak}
+                src={MEDIA.yurtInterior}
                 alt={UI.home.cultureTitle[lang]}
                 className="w-full h-full object-cover"
               />
@@ -238,7 +238,7 @@ export function HomePage() {
       {/* Discover Kyrgyzstan Compact Cinematic Banner */}
       <section className="relative py-24 sm:py-28 overflow-hidden bg-earth-950">
         <SafeImage
-          src={MEDIA.songkulYurts}
+          src={MEDIA.songKulYurts}
           alt={UI.home.discoverTitle[lang]}
           className="absolute inset-0 w-full h-full object-cover"
         />

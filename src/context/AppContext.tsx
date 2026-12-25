@@ -39,20 +39,29 @@ function loadInitialLang(): Language {
   return 'ru';
 }
 
+// Raise this when the built-in reviews, photos or videos change.
+const CONTENT_VERSION = 2;
+const BUILT_IN_ID = /^(demo-rev|g|ig)-\d{1,2}$/;
+
+// Keeps what the owner added in the admin panel and swaps outdated built-in items for the current ones.
+function refreshBuiltIns<T extends {id: string}>(saved: T[] | undefined, current: T[], isCurrent: boolean): T[] {
+  if (!Array.isArray(saved) || saved.length === 0) return current;
+  if (isCurrent) return saved;
+  return [...saved.filter((item) => !BUILT_IN_ID.test(item.id)), ...current];
+}
+
 function loadInitialAdminState(): AdminManagedState {
   try {
     const raw = localStorage.getItem(ADMIN_STORAGE_KEY);
     if (!raw) return DEFAULT_ADMIN_STATE;
-    const parsed = JSON.parse(raw) as Partial<AdminManagedState>;
+    const parsed = JSON.parse(raw) as Partial<AdminManagedState> & {contentVersion?: number};
+    const isCurrent = parsed.contentVersion === CONTENT_VERSION;
     return {
       customTours: Array.isArray(parsed.customTours) ? parsed.customTours : [],
       tourOverrides: parsed.tourOverrides && typeof parsed.tourOverrides === 'object' ? parsed.tourOverrides : {},
-      reviews: Array.isArray(parsed.reviews) && parsed.reviews.length > 0 ? parsed.reviews : DEFAULT_DEMO_REVIEWS,
-      gallery: Array.isArray(parsed.gallery) && parsed.gallery.length > 0 ? parsed.gallery : DEFAULT_GALLERY_PHOTOS,
-      instagramVideos:
-        Array.isArray(parsed.instagramVideos) && parsed.instagramVideos.length > 0
-          ? parsed.instagramVideos
-          : DEFAULT_INSTAGRAM_VIDEOS,
+      reviews: refreshBuiltIns(parsed.reviews, DEFAULT_DEMO_REVIEWS, isCurrent),
+      gallery: refreshBuiltIns(parsed.gallery, DEFAULT_GALLERY_PHOTOS, isCurrent),
+      instagramVideos: refreshBuiltIns(parsed.instagramVideos, DEFAULT_INSTAGRAM_VIDEOS, isCurrent),
       settings: {...DEFAULT_SITE_SETTINGS, ...(parsed.settings || {})},
     };
   } catch {
@@ -114,7 +123,10 @@ export function AppProvider({children}: {children: ReactNode}) {
 
   useEffect(() => {
     try {
-      localStorage.setItem(ADMIN_STORAGE_KEY, JSON.stringify(adminState));
+      localStorage.setItem(
+        ADMIN_STORAGE_KEY,
+        JSON.stringify({...adminState, contentVersion: CONTENT_VERSION}),
+      );
     } catch {
       // ignore
     }

@@ -1,5 +1,6 @@
 import {Instagram, MapPin, Phone, Settings} from 'lucide-react';
 import {useApp} from '../context/AppContext';
+import {MEDIA_CREDITS} from '../data/photoCredits';
 import {UI} from '../data/translations';
 import {AsylLogo} from './AsylLogo';
 import {ShyrdakBorderStrip} from './KyrgyzOrnament';
@@ -94,7 +95,30 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/55">
+        <details className="mt-10 text-xs text-white/55">
+          <summary className="cursor-pointer hover:text-gold-400 transition-colors">
+            {UI.footer.mediaCredits[lang]}
+          </summary>
+          <ul className="mt-3 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-1.5">
+            {MEDIA_CREDITS.map((credit) => (
+              <li key={credit.page} className="break-words">
+                <a href={credit.page} target="_blank" rel="noopener noreferrer" className="underline hover:text-white">
+                  {credit.title}
+                </a>{' '}
+                — {credit.author},{' '}
+                {credit.licenseUrl ? (
+                  <a href={credit.licenseUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-white">
+                    {credit.license}
+                  </a>
+                ) : (
+                  credit.license
+                )}
+              </li>
+            ))}
+          </ul>
+        </details>
+
+        <div className="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/55">
           <p>
             © {new Date().getFullYear()} ASYL TOUR / АСЫЛ ТУР. {UI.footer.rights[lang]}
           </p>

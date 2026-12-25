@@ -48,8 +48,8 @@ export const TOURS: Tour[] = [
     ),
     priceNote: '',
     scheduleNote: '',
-    image: MEDIA.issykkulLake,
-    gallery: [MEDIA.issykkulLake, MEDIA.jetiOguz, MEDIA.heroMountains],
+    image: MEDIA.issykKul,
+    gallery: [MEDIA.issykKul, MEDIA.jetiOguz, MEDIA.horses],
     featured: true,
     itinerary: [
       {
@@ -143,8 +143,8 @@ export const TOURS: Tour[] = [
     ),
     priceNote: '',
     scheduleNote: '',
-    image: MEDIA.songkulYurts,
-    gallery: [MEDIA.songkulYurts, MEDIA.horsesRider, MEDIA.cultureShyrdak],
+    image: MEDIA.songKulYurts,
+    gallery: [MEDIA.songKulYurts, MEDIA.songKul, MEDIA.yurtInterior],
     featured: true,
     itinerary: [
       {
@@ -227,8 +227,8 @@ export const TOURS: Tour[] = [
     ),
     priceNote: '',
     scheduleNote: '',
-    image: MEDIA.heroMountains,
-    gallery: [MEDIA.heroMountains, MEDIA.horsesRider],
+    image: MEDIA.alaArcha,
+    gallery: [MEDIA.alaArcha, MEDIA.alaArchaGorge],
     featured: true,
     itinerary: [
       {
@@ -289,8 +289,8 @@ export const TOURS: Tour[] = [
     ),
     priceNote: '',
     scheduleNote: '',
-    image: MEDIA.horsesRider,
-    gallery: [MEDIA.horsesRider, MEDIA.issykkulLake, MEDIA.songkulYurts],
+    image: MEDIA.kelSuu,
+    gallery: [MEDIA.kelSuu, MEDIA.kelSuuCliffs],
     featured: false,
     itinerary: [
       {
@@ -366,7 +366,7 @@ export const TOURS: Tour[] = [
     priceNote: '',
     scheduleNote: '',
     image: MEDIA.jetiOguz,
-    gallery: [MEDIA.jetiOguz, MEDIA.heroMountains, MEDIA.songkulYurts],
+    gallery: [MEDIA.jetiOguz, MEDIA.jetiOguzCanyon, MEDIA.horses],
     featured: false,
     itinerary: [
       {
@@ -446,8 +446,8 @@ export const TOURS: Tour[] = [
     ),
     priceNote: '',
     scheduleNote: '',
-    image: MEDIA.cultureShyrdak,
-    gallery: [MEDIA.cultureShyrdak, MEDIA.songkulYurts],
+    image: MEDIA.tashRabat,
+    gallery: [MEDIA.tashRabat, MEDIA.tashRabatValley],
     featured: false,
     itinerary: [
       {
@@ -512,8 +512,8 @@ export const TOURS: Tour[] = [
     ),
     priceNote: '',
     scheduleNote: '',
-    image: MEDIA.issykkulLake,
-    gallery: [MEDIA.issykkulLake, MEDIA.heroMountains],
+    image: MEDIA.saryChelek,
+    gallery: [MEDIA.saryChelek],
     featured: false,
     itinerary: [
       {
@@ -588,8 +588,8 @@ export const TOURS: Tour[] = [
     ),
     priceNote: '',
     scheduleNote: '',
-    image: MEDIA.jetiOguz,
-    gallery: [MEDIA.jetiOguz, MEDIA.cultureShyrdak, MEDIA.heroMountains],
+    image: MEDIA.arslanbob,
+    gallery: [MEDIA.arslanbob],
     featured: false,
     itinerary: [
       {day: 1, title: l('Бишкек — Токтогул', 'Bishkek — Toktogul', 'Biskek — Toktogul', 'Bichkek — Toktogul', 'Bishkek — Toktogul'), description: l('Переезд по горной трассе.', 'Mountain highway transfer.', 'Traslado panorámico.', 'Route de montagne.', 'Viagem pela serra.')},
@@ -646,8 +646,8 @@ export const TOURS: Tour[] = [
     ),
     priceNote: '',
     scheduleNote: '',
-    image: MEDIA.cultureShyrdak,
-    gallery: [MEDIA.cultureShyrdak, MEDIA.heroMountains],
+    image: MEDIA.bishkek,
+    gallery: [MEDIA.bishkek, MEDIA.komuz, MEDIA.shyrdak],
     featured: false,
     itinerary: [
       {

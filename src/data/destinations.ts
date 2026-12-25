@@ -18,7 +18,7 @@ export const DESTINATIONS: Destination[] = [
     altitude: '1 607 m',
     bestSeason: ['spring', 'summer', 'autumn'],
     coords: [42.45, 77.25],
-    image: MEDIA.issykkulLake,
+    image: MEDIA.issykKul,
   },
   {
     id: 'song-kul',
@@ -35,7 +35,7 @@ export const DESTINATIONS: Destination[] = [
     altitude: '3 016 m',
     bestSeason: ['summer', 'autumn'],
     coords: [41.8427, 75.1342],
-    image: MEDIA.songkulYurts,
+    image: MEDIA.songKulYurts,
   },
   {
     id: 'ala-archa',
@@ -52,7 +52,7 @@ export const DESTINATIONS: Destination[] = [
     altitude: '2 200 m',
     bestSeason: ['spring', 'summer', 'autumn', 'winter'],
     coords: [42.5678, 74.482],
-    image: MEDIA.heroMountains,
+    image: MEDIA.alaArcha,
   },
   {
     id: 'kel-suu',
@@ -69,7 +69,7 @@ export const DESTINATIONS: Destination[] = [
     altitude: '3 514 m',
     bestSeason: ['summer'],
     coords: [40.6644, 76.3822],
-    image: MEDIA.issykkulLake,
+    image: MEDIA.kelSuu,
   },
   {
     id: 'jeti-oguz',
@@ -103,7 +103,7 @@ export const DESTINATIONS: Destination[] = [
     altitude: '1 873 m',
     bestSeason: ['spring', 'summer', 'autumn'],
     coords: [41.8694, 71.9469],
-    image: MEDIA.heroMountains,
+    image: MEDIA.saryChelek,
   },
   {
     id: 'tash-rabat',
@@ -120,7 +120,7 @@ export const DESTINATIONS: Destination[] = [
     altitude: '3 105 m',
     bestSeason: ['summer', 'autumn'],
     coords: [40.8225, 75.2917],
-    image: MEDIA.horsesRider,
+    image: MEDIA.tashRabat,
   },
   {
     id: 'arslanbob',
@@ -137,7 +137,7 @@ export const DESTINATIONS: Destination[] = [
     altitude: '1 600 m',
     bestSeason: ['spring', 'summer', 'autumn'],
     coords: [41.3347, 72.9414],
-    image: MEDIA.jetiOguz,
+    image: MEDIA.arslanbob,
   },
   {
     id: 'bishkek',
@@ -154,6 +154,6 @@ export const DESTINATIONS: Destination[] = [
     altitude: '800 m',
     bestSeason: ['spring', 'summer', 'autumn', 'winter'],
     coords: [42.8746, 74.5698],
-    image: MEDIA.cultureShyrdak,
+    image: MEDIA.bishkek,
   },
 ];
