@@ -1,4 +1,4 @@
-export type Language = 'ru' | 'en' | 'es' | 'fr' | 'pt' | 'ur';
+export type Language = 'ru' | 'en' | 'es' | 'fr' | 'pt';
 
 export type LocalizedText = Record<Language, string>;
 

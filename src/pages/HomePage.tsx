@@ -343,8 +343,8 @@ export function HomePage() {
               <p className="mt-1 text-xs text-earth-800/65">{UI.map.allLocations[lang]}</p>
             </div>
             <div>
-              <p className="font-display text-4xl font-semibold text-earth-900 tabular-nums">6</p>
-              <p className="mt-1 text-xs text-earth-800/65">RU · EN · ES · FR · PT · UR</p>
+              <p className="font-display text-4xl font-semibold text-earth-900 tabular-nums">5</p>
+              <p className="mt-1 text-xs text-earth-800/65">RU · EN · ES · FR · PT</p>
             </div>
           </div>
         </div>

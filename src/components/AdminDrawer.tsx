@@ -44,10 +44,10 @@ export function AdminDrawer() {
         {
           id: `rev-${Date.now()}`,
           name: revName.trim(),
-          country: l(revCountry || '—', revCountry || '—', revCountry || '—', revCountry || '—', revCountry || '—', revCountry || '—'),
+          country: l(revCountry || '—', revCountry || '—', revCountry || '—', revCountry || '—', revCountry || '—'),
           language: revLang,
           rating: revRating,
-          text: l(revText.trim(), revText.trim(), revText.trim(), revText.trim(), revText.trim(), revText.trim()),
+          text: l(revText.trim(), revText.trim(), revText.trim(), revText.trim(), revText.trim()),
           initials: initials || 'AT',
           isDemo: false,
         },
@@ -66,8 +66,8 @@ export function AdminDrawer() {
       instagramVideos: [
         {
           id: `ig-${Date.now()}`,
-          title: l(vidTitle.trim(), vidTitle.trim(), vidTitle.trim(), vidTitle.trim(), vidTitle.trim(), vidTitle.trim()),
-          caption: l('Видео ASYL TOUR', 'ASYL TOUR video', 'Video ASYL TOUR', 'Vidéo ASYL TOUR', 'Vídeo ASYL TOUR', 'ASYL TOUR ویڈیو'),
+          title: l(vidTitle.trim(), vidTitle.trim(), vidTitle.trim(), vidTitle.trim(), vidTitle.trim()),
+          caption: l('Видео ASYL TOUR', 'ASYL TOUR video', 'Video ASYL TOUR', 'Vidéo ASYL TOUR', 'Vídeo ASYL TOUR'),
           url: vidUrl.trim(),
           thumbnail: MEDIA.heroMountains,
           isDemo: false,
@@ -86,9 +86,9 @@ export function AdminDrawer() {
       gallery: [
         {
           id: `g-${Date.now()}`,
-          title: l(photoTitle.trim(), photoTitle.trim(), photoTitle.trim(), photoTitle.trim(), photoTitle.trim(), photoTitle.trim()),
+          title: l(photoTitle.trim(), photoTitle.trim(), photoTitle.trim(), photoTitle.trim(), photoTitle.trim()),
           category: 'routes',
-          location: l('Кыргызстан', 'Kyrgyzstan', 'Kirguistán', 'Kirghizistan', 'Quirguistão', 'کرغزستان'),
+          location: l('Кыргызстан', 'Kyrgyzstan', 'Kirguistán', 'Kirghizistan', 'Quirguistão'),
           src: photoUrl.trim(),
         },
         ...prev.gallery,
@@ -280,7 +280,6 @@ export function AdminDrawer() {
                     <option value="es">ES</option>
                     <option value="fr">FR</option>
                     <option value="pt">PT</option>
-                    <option value="ur">UR</option>
                   </select>
                   <select
                     value={revRating}

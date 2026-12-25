@@ -2,7 +2,8 @@ import {useEffect, useRef, useState} from 'react';
 import {ChevronDown, Globe, Menu, X} from 'lucide-react';
 import {useApp} from '../context/AppContext';
 import {LANGUAGES, UI} from '../data/translations';
-import {TumarStrip, TundukEmblem} from './KyrgyzOrnament';
+import {AsylLogo} from './AsylLogo';
+import {TumarStrip} from './KyrgyzOrnament';
 import type {PageRoute} from '../types';
 
 export function Navbar() {
@@ -100,9 +101,7 @@ export function Navbar() {
             transparent ? 'text-white hover:text-gold-400' : 'text-earth-900 hover:text-ethno-crimson'
           }`}
         >
-          <TundukEmblem
-            className={`w-6 h-6 shrink-0 ${transparent ? 'text-gold-400' : 'text-gold-600'}`}
-          />
+          <AsylLogo className="w-12 h-12 shrink-0" />
           <span>ASYL TOUR</span>
         </button>
 

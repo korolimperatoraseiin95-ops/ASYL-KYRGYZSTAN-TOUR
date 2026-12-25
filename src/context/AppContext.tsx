@@ -63,7 +63,6 @@ function loadInitialAdminState(): AdminManagedState {
 interface AppContextValue {
   lang: Language;
   setLang: (lang: Language) => void;
-  isRtl: boolean;
   route: PageRoute;
   activeTourSlug: string | null;
   tourDestinationFilter: DestinationId | 'all';
@@ -103,17 +102,15 @@ export function AppProvider({children}: {children: ReactNode}) {
   const [isAdminOpen, setIsAdminOpen] = useState(false);
   const [isAssistantOpen, setIsAssistantOpen] = useState(false);
 
-  const isRtl = lang === 'ur';
-
   useEffect(() => {
     document.documentElement.lang = lang;
-    document.documentElement.dir = isRtl ? 'rtl' : 'ltr';
+    document.documentElement.dir = 'ltr';
     try {
       localStorage.setItem(LANG_STORAGE_KEY, lang);
     } catch {
       // ignore
     }
-  }, [lang, isRtl]);
+  }, [lang]);
 
   useEffect(() => {
     try {
@@ -189,7 +186,6 @@ export function AppProvider({children}: {children: ReactNode}) {
       value={{
         lang,
         setLang,
-        isRtl,
         route,
         activeTourSlug,
         tourDestinationFilter,

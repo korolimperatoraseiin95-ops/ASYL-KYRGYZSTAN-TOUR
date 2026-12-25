@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import "leaflet/dist/leaflet.css";
 
 @theme {
   /* Kyrgyz felt palette: madder root, walnut brown, ochre, undyed wool, indigo */
@@ -25,7 +24,6 @@
   --radius-xl: 6px;
   --font-display: "Yeseva One", Georgia, serif;
   --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
-  --font-urdu: "Noto Naskh Arabic", "Manrope", system-ui, sans-serif;
 }
 
 @layer base {
@@ -36,14 +34,6 @@
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-  }
-
-  html[dir="rtl"] {
-    font-family: var(--font-urdu);
-  }
-
-  html[dir="rtl"] .font-display {
-    font-family: var(--font-urdu);
   }
 
   body {
@@ -161,30 +151,35 @@
   }
 }
 
-/* Custom Leaflet controls & marker polish */
-.leaflet-container {
+/* Map controls, popup & marker polish */
+.maplibregl-map {
   font-family: var(--font-sans);
-  background-color: #efdcb8;
-  z-index: 1;
 }
 
-.leaflet-popup-content-wrapper {
-  border-radius: 10px;
-  box-shadow: 0 12px 32px rgba(58, 26, 18, 0.16);
-  border: 1px solid rgba(197, 155, 59, 0.25);
-  padding: 0;
+.maplibregl-popup-content {
+  max-width: 230px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(207, 148, 49, 0.45);
+  box-shadow: 0 12px 32px rgba(58, 26, 18, 0.2);
+  color: #5a3020;
+  font-size: 12px;
+  line-height: 1.45;
 }
 
-.leaflet-popup-content {
-  margin: 0;
+.maplibregl-popup-content strong {
+  display: block;
+  margin-bottom: 2px;
+  color: #3a1a12;
+  font-size: 13px;
 }
 
 .asyl-map-pin {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 28px;
-  height: 28px;
+  width: 34px;
+  height: 34px;
   border-radius: 9999px;
   background: #3a1a12;
   border: 2px solid #fbedcb;
@@ -199,9 +194,4 @@
   background: #9b2c22;
   color: #fbedcb;
   transform: scale(1.16);
-}
-
-/* Warm the base map to match the felt palette */
-.leaflet-tile-pane {
-  filter: sepia(0.28) saturate(0.85);
 }

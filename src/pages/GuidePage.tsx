@@ -2,6 +2,7 @@ import {useState} from 'react';
 import {ChevronDown} from 'lucide-react';
 import {useApp} from '../context/AppContext';
 import {FAQ_ITEMS, GUIDE_TOPICS} from '../data/content';
+import {HAS_ASSISTANT_API} from '../data/features';
 import {UI} from '../data/translations';
 
 export function GuidePage() {
@@ -77,12 +78,14 @@ export function GuidePage() {
             <h2 className="font-display text-3xl sm:text-4xl font-semibold text-earth-900">
               {UI.guide.faqTitle[lang]}
             </h2>
-            <button
-              onClick={() => setIsAssistantOpen(true)}
-              className="text-sm font-semibold text-ethno-indigo hover:text-earth-900 transition-colors cursor-pointer"
-            >
-              {UI.assistant.buttonLabel[lang]} →
-            </button>
+            {HAS_ASSISTANT_API && (
+              <button
+                onClick={() => setIsAssistantOpen(true)}
+                className="text-sm font-semibold text-ethno-indigo hover:text-earth-900 transition-colors cursor-pointer"
+              >
+                {UI.assistant.buttonLabel[lang]} →
+              </button>
+            )}
           </div>
           <div className="divide-y divide-earth-900/10 border-y border-earth-900/10">
             {FAQ_ITEMS.map((item) => {

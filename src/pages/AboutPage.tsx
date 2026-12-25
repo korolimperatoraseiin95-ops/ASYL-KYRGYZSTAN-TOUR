@@ -3,8 +3,9 @@ import {Instagram, Play, Settings, Star} from 'lucide-react';
 import {useApp} from '../context/AppContext';
 import {MEDIA} from '../data/assets';
 import {LANGUAGES, UI} from '../data/translations';
+import {AsylLogo} from '../components/AsylLogo';
 import {SafeImage} from '../components/SafeImage';
-import {EthnoCardCorners, KyrgyzDivider, TundukEmblem} from '../components/KyrgyzOrnament';
+import {EthnoCardCorners, KyrgyzDivider} from '../components/KyrgyzOrnament';
 import type {Language} from '../types';
 
 export function AboutPage() {
@@ -30,7 +31,7 @@ export function AboutPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch pb-14 border-b border-gold-500/25">
           <div className="lg:col-span-6 flex flex-col justify-center">
             <div className="flex items-center gap-2.5 text-ethno-crimson mb-3">
-              <TundukEmblem className="w-6 h-6 text-gold-600" />
+              <AsylLogo className="w-16 h-16 shrink-0" />
               <span className="text-xs font-semibold tracking-wider">ASYL TOUR / АСЫЛ ТУР</span>
             </div>
             <h1 className="ethno-title font-display text-4xl sm:text-5xl font-semibold text-earth-900 leading-tight">

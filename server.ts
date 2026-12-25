@@ -27,7 +27,6 @@ const LANGUAGE_NAMES: Record<string, string> = {
   es: 'Spanish',
   fr: 'French',
   pt: 'Portuguese',
-  ur: 'Urdu (Pakistan)',
 };
 
 function buildSystemInstruction(lang: string): string {
@@ -38,7 +37,7 @@ ALWAYS respond in ${langName}. Be warm, concise, inspiring, well-structured, and
 
 Key verified facts about ASYL TOUR:
 - Name: ASYL TOUR / АСЫЛ ТУР
-- Office address: Bishkek, Usenbaeva Street 106, near TSUM / Beren Gold, 5th floor, Office 501.
+- Office address: Bishkek, Usenbaeva Street 106, Beren Gold, near TSUM, 5th floor, Office 501.
 - Instagram: @asyl_tour_kg
 - Working hours: Monday–Friday 10:00–17:00 (Saturday & Sunday closed).
 - Core destinations covered: Issyk-Kul, Song-Kul, Ala-Archa, Kel-Suu, Jeti-Oguz, Sary-Chelek, Tash-Rabat, Arslanbob, and Bishkek.

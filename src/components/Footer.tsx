@@ -1,7 +1,8 @@
 import {Instagram, MapPin, Phone, Settings} from 'lucide-react';
 import {useApp} from '../context/AppContext';
 import {UI} from '../data/translations';
-import {ShyrdakBorderStrip, TundukEmblem} from './KyrgyzOrnament';
+import {AsylLogo} from './AsylLogo';
+import {ShyrdakBorderStrip} from './KyrgyzOrnament';
 import type {PageRoute} from '../types';
 
 export function Footer() {
@@ -29,7 +30,7 @@ export function Footer() {
               onClick={() => navigate('home')}
               className="inline-flex items-center gap-3 font-display text-3xl font-semibold tracking-wider text-white cursor-pointer"
             >
-              <TundukEmblem className="w-8 h-8 text-gold-400 shrink-0" />
+              <AsylLogo className="w-20 h-20 shrink-0" />
               <span>ASYL TOUR</span>
             </button>
             <p className="mt-3 text-sm text-white/70 max-w-sm leading-relaxed">

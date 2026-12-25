@@ -1,6 +1,7 @@
 import {useEffect, useRef, useState, type FormEvent} from 'react';
-import {Compass, Loader2, MessageSquareText, Send, X} from 'lucide-react';
+import {Loader2, Send, X} from 'lucide-react';
 import {useApp} from '../context/AppContext';
+import {AsylLogo} from './AsylLogo';
 import {UI} from '../data/translations';
 
 interface Message {
@@ -72,10 +73,10 @@ export function AIAssistant() {
       {!isAssistantOpen && (
         <button
           onClick={() => setIsAssistantOpen(true)}
-          className="fixed bottom-5 end-5 z-40 inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-ethno-crimson text-white shadow-xl border border-gold-500/40 hover:bg-ethno-wine transition-colors cursor-pointer text-xs sm:text-sm font-semibold"
+          className="fixed bottom-5 end-5 z-40 inline-flex items-center gap-2.5 ps-1.5 pe-4 py-1.5 rounded-full bg-ethno-crimson text-white shadow-xl border border-gold-500/40 hover:bg-ethno-wine transition-colors cursor-pointer text-xs sm:text-sm font-semibold"
           aria-label={UI.assistant.buttonLabel[lang]}
         >
-          <MessageSquareText className="w-4 h-4 text-gold-400 shrink-0" />
+          <AsylLogo className="w-11 h-11 shrink-0" />
           <span>{UI.assistant.buttonLabel[lang]}</span>
         </button>
       )}
@@ -89,9 +90,7 @@ export function AIAssistant() {
         >
           <div className="px-4 py-3.5 bg-earth-900 text-white flex items-center justify-between gap-3">
             <div className="flex items-center gap-2.5 min-w-0">
-              <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center shrink-0">
-                <Compass className="w-4 h-4 text-gold-400" />
-              </div>
+              <AsylLogo className="w-11 h-11 shrink-0" />
               <div className="min-w-0">
                 <p className="text-sm font-semibold truncate">{UI.assistant.title[lang]}</p>
                 <p className="text-[11px] text-white/70 truncate">{UI.assistant.subtitle[lang]}</p>

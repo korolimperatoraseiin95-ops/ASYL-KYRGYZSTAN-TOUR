@@ -1,83 +1,25 @@
-import {useEffect, useRef, useState} from 'react';
-import L from 'leaflet';
+import {lazy, Suspense, useMemo, useState} from 'react';
 import {ArrowRight, MapPin} from 'lucide-react';
 import {useApp} from '../context/AppContext';
 import {DESTINATIONS} from '../data/destinations';
-import {addBaseTiles} from '../data/mapTiles';
 import {UI} from '../data/translations';
 import {SafeImage} from '../components/SafeImage';
 import type {Destination} from '../types';
 
+// The map library is large, so it loads only with the pages that show a map
+const EthnoMap = lazy(() => import('../components/EthnoMap'));
+
 export function MapPage() {
   const {lang, navigate} = useApp();
   const [selected, setSelected] = useState<Destination>(DESTINATIONS[0]);
-  const mapContainerRef = useRef<HTMLDivElement>(null);
-  const mapInstanceRef = useRef<L.Map | null>(null);
-  const markersRef = useRef<Map<string, L.Marker>>(new Map());
+  const points = useMemo(
+    () => DESTINATIONS.map((dest) => ({id: dest.id, coords: dest.coords, label: dest.name[lang]})),
+    [lang],
+  );
 
-  useEffect(() => {
-    if (!mapContainerRef.current || mapInstanceRef.current) return;
-
-    const map = L.map(mapContainerRef.current, {
-      center: [41.75, 74.9],
-      zoom: 7,
-      minZoom: 6,
-      maxZoom: 13,
-      scrollWheelZoom: true,
-    });
-
-    addBaseTiles(map);
-
-    mapInstanceRef.current = map;
-
-    DESTINATIONS.forEach((dest) => {
-      const icon = L.divIcon({
-        className: 'asyl-custom-marker',
-        html: `<div class="asyl-map-pin ${dest.id === selected.id ? 'active' : ''}" data-dest="${dest.id}" title="${dest.name[lang]}">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg>
-        </div>`,
-        iconSize: [28, 28],
-        iconAnchor: [14, 14],
-      });
-
-      const marker = L.marker(dest.coords, {icon}).addTo(map);
-      marker.on('click', () => {
-        setSelected(dest);
-        map.panTo(dest.coords, {animate: true, duration: 0.45});
-      });
-      markersRef.current.set(dest.id, marker);
-    });
-
-    return () => {
-      map.remove();
-      mapInstanceRef.current = null;
-      markersRef.current.clear();
-    };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  useEffect(() => {
-    markersRef.current.forEach((marker, id) => {
-      const dest = DESTINATIONS.find((d) => d.id === id);
-      if (!dest) return;
-      const isActive = id === selected.id;
-      const icon = L.divIcon({
-        className: 'asyl-custom-marker',
-        html: `<div class="asyl-map-pin ${isActive ? 'active' : ''}" title="${dest.name[lang]}">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg>
-        </div>`,
-        iconSize: [28, 28],
-        iconAnchor: [14, 14],
-      });
-      marker.setIcon(icon);
-    });
-  }, [selected, lang]);
-
-  const handleSelectFromList = (dest: Destination) => {
-    setSelected(dest);
-    if (mapInstanceRef.current) {
-      mapInstanceRef.current.setView(dest.coords, 8, {animate: true});
-    }
+  const selectById = (id: string) => {
+    const dest = DESTINATIONS.find((d) => d.id === id);
+    if (dest) setSelected(dest);
   };
 
   return (
@@ -93,9 +35,19 @@ export function MapPage() {
         </div>
 
         <div className="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-          {/* Real Leaflet Map */}
+          {/* Interactive map */}
           <div className="lg:col-span-8 relative rounded-lg overflow-hidden border border-earth-900/12 min-h-[430px] lg:min-h-[540px] bg-felt-warm">
-            <div ref={mapContainerRef} className="w-full h-full min-h-[430px] lg:min-h-[540px]" />
+            <Suspense fallback={null}>
+              <EthnoMap
+                points={points}
+                center={[41.45, 74.7]}
+                zoom={5.9}
+                lang={lang}
+                selectedId={selected.id}
+                onSelect={selectById}
+                className="absolute inset-0"
+              />
+            </Suspense>
           </div>
 
           {/* Compact Selected Destination Card + Quick List */}
@@ -141,7 +93,7 @@ export function MapPage() {
                   return (
                     <button
                       key={dest.id}
-                      onClick={() => handleSelectFromList(dest)}
+                      onClick={() => setSelected(dest)}
                       className={`px-3 py-2 rounded-md text-start text-xs font-medium truncate cursor-pointer transition-colors ${
                         active
                           ? 'bg-earth-900 text-white'

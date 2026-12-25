@@ -1,56 +1,25 @@
-import {useEffect, useRef, useState, type FormEvent} from 'react';
-import L from 'leaflet';
+import {lazy, Suspense, useMemo, useState, type FormEvent} from 'react';
 import {Clock, Instagram, MapPin, MessageCircle, Phone} from 'lucide-react';
 import {useApp} from '../context/AppContext';
-import {addBaseTiles} from '../data/mapTiles';
 import {UI} from '../data/translations';
 
-const OFFICE_COORDS: [number, number] = [42.8753, 74.6143]; // Bishkek, Usenbaeva St 106 area near TSUM / Beren Gold
+// The map library is large, so it loads only with the pages that show a map
+const EthnoMap = lazy(() => import('../components/EthnoMap'));
+
+const OFFICE_COORDS: [number, number] = [42.8762351, 74.613112]; // Beren Gold, Usenbaeva St 106, Bishkek (OpenStreetMap)
 
 export function ContactsPage() {
   const {lang, adminState, buildWhatsAppUrl} = useApp();
-  const mapRef = useRef<HTMLDivElement>(null);
-  const instanceRef = useRef<L.Map | null>(null);
+  const officePoint = useMemo(() => [{id: 'office', coords: OFFICE_COORDS, label: 'ASYL TOUR'}], []);
+  const officePopup = useMemo(
+    () => ({title: 'ASYL TOUR / АСЫЛ ТУР', text: UI.contacts.addressValue[lang]}),
+    [lang],
+  );
 
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [message, setMessage] = useState('');
   const [error, setError] = useState('');
-
-  useEffect(() => {
-    if (!mapRef.current || instanceRef.current) return;
-    const map = L.map(mapRef.current, {
-      center: OFFICE_COORDS,
-      zoom: 15,
-      scrollWheelZoom: false,
-    });
-    addBaseTiles(map);
-
-    const icon = L.divIcon({
-      className: 'asyl-custom-marker',
-      html: `<div class="asyl-map-pin active" title="ASYL TOUR">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-      </div>`,
-      iconSize: [28, 28],
-      iconAnchor: [14, 14],
-    });
-
-    L.marker(OFFICE_COORDS, {icon})
-      .addTo(map)
-      .bindPopup(
-        `<div style="padding:10px 12px;font-family:Manrope,sans-serif;">
-          <strong style="color:#3A1A12;font-size:13px;">ASYL TOUR / АСЫЛ ТУР</strong>
-          <div style="color:#5A3020;font-size:12px;margin-top:3px;">Усенбаева, 106, офис 501</div>
-        </div>`,
-      )
-      .openPopup();
-
-    instanceRef.current = map;
-    return () => {
-      map.remove();
-      instanceRef.current = null;
-    };
-  }, []);
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
@@ -183,8 +152,19 @@ export function ContactsPage() {
           </div>
 
           {/* Office Map */}
-          <div className="lg:col-span-7 rounded-lg overflow-hidden border border-earth-900/12 min-h-[420px] bg-felt-warm">
-            <div ref={mapRef} className="w-full h-full min-h-[420px]" />
+          <div className="lg:col-span-7 relative rounded-lg overflow-hidden border border-earth-900/12 min-h-[420px] bg-felt-warm">
+            <Suspense fallback={null}>
+              <EthnoMap
+                points={officePoint}
+                center={OFFICE_COORDS}
+                zoom={15.6}
+                pitch={50}
+                lang={lang}
+                scrollZoom={false}
+                popup={officePopup}
+                className="absolute inset-0"
+              />
+            </Suspense>
           </div>
         </div>
       </div>

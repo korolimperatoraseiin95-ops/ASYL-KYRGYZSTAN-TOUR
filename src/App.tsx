@@ -11,6 +11,8 @@ import {BookingModal} from './components/BookingModal';
 import {InstagramModal} from './components/InstagramModal';
 import {AdminDrawer} from './components/AdminDrawer';
 import {AIAssistant} from './components/AIAssistant';
+import {WhatsAppButton} from './components/WhatsAppButton';
+import {HAS_ASSISTANT_API} from './data/features';
 import {HomePage} from './pages/HomePage';
 import {ToursPage} from './pages/ToursPage';
 import {TourDetailPage} from './pages/TourDetailPage';
@@ -62,7 +64,8 @@ function AppShell() {
       <BookingModal />
       <InstagramModal />
       <AdminDrawer />
-      <AIAssistant />
+      <WhatsAppButton />
+      {HAS_ASSISTANT_API && <AIAssistant />}
     </div>
   );
 }

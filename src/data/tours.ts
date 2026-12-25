@@ -17,7 +17,6 @@ export const TOURS: Tour[] = [
       'Perla de Issyk-Kul y acantilados rojos',
       'Perle d’Issyk-Koul et falaises rouges',
       'Pérola de Issyk-Kul e falésias vermelhas',
-      'اسک کول کا موتی اور سرخ چٹانیں',
     ),
     shortDescription: l(
       'Спокойные берега высокогорного озера, каньоны южного побережья и панорамы Джети-Огуз.',
@@ -25,7 +24,6 @@ export const TOURS: Tour[] = [
       'Orillas tranquilas del lago alpino, cañones del sur y vistas de Jeti-Oguz.',
       'Rives paisibles du lac alpin, canyons du sud et panoramas de Jeti-Oguz.',
       'Margens tranquilas do lago, cânions do sul e paisagens de Jeti-Oguz.',
-      'بلند جھیل کے پرسکون کنارے، جنوبی وادیاں اور جیٹی اوگز کے نظارے۔',
     ),
     fullDescription: l(
       'Сбалансированный маршрут вокруг Иссык-Куля: от древней башни Бурана и бирюзовой глади озера до красных скал Джети-Огуз и ремесленных мастерских кочевников.',
@@ -33,7 +31,6 @@ export const TOURS: Tour[] = [
       'Un recorrido equilibrado alrededor de Issyk-Kul que combina historia, playas alpinas, cañones y talleres artesanales.',
       'Un voyage équilibré autour du lac Issyk-Koul mêlant histoire, rives alpines, canyons et artisanat nomade.',
       'Um roteiro equilibrado ao redor de Issyk-Kul unindo história, praias alpinas, cânions e oficinas artesanais.',
-      'اسک کول کے گرد متوازن سفر جس میں تاریخی مقامات، جھیل کے کنارے اور روایتی دستکاری شامل ہے۔',
     ),
     routeSummary: l(
       'Бишкек → Башня Бурана → Чолпон-Ата → Каракол → Джети-Огуз → Южный берег → Бишкек',
@@ -41,7 +38,6 @@ export const TOURS: Tour[] = [
       'Biskek → Burana → Cholpon-Ata → Karakol → Jeti-Oguz → Costa sur → Biskek',
       'Bichkek → Burana → Cholpon-Ata → Karakol → Jeti-Oguz → Rive sud → Bichkek',
       'Bishkek → Burana → Cholpon-Ata → Karakol → Jeti-Oguz → Costa sul → Bishkek',
-      'بشکیک ← برانا مینار ← چولپون آتا ← کاراکول ← جیٹی اوگز ← جنوبی کنارہ ← بشکیک',
     ),
     bookingConditions: l(
       'Индивидуальный расчёт стоимости зависит от сезона, размера группы и уровня проживания. Подтверждение дат происходит после согласования в WhatsApp.',
@@ -49,7 +45,6 @@ export const TOURS: Tour[] = [
       'La tarifa depende de la temporada y tamaño del grupo. Fechas confirmadas por WhatsApp.',
       'Le tarif dépend de la saison et du groupe. Confirmation finale via WhatsApp.',
       'Valores variam conforme temporada e grupo. Confirmação final pelo WhatsApp.',
-      'قیمت موسم، گروپ کے سائز اور رہائش کی نوعیت پر منحصر ہے۔ تاریخ کی تصدیق واٹس ایپ پر کی جاتی ہے۔',
     ),
     priceNote: '',
     scheduleNote: '',
@@ -59,50 +54,46 @@ export const TOURS: Tour[] = [
     itinerary: [
       {
         day: 1,
-        title: l('Бишкек — Бурана — Северный берег', 'Bishkek — Burana — North Shore', 'Biskek — Burana — Costa norte', 'Bichkek — Burana — Rive nord', 'Bishkek — Burana — Costa norte', 'بشکیک — برانا — شمالی کنارہ'),
+        title: l('Бишкек — Бурана — Северный берег', 'Bishkek — Burana — North Shore', 'Biskek — Burana — Costa norte', 'Bichkek — Burana — Rive nord', 'Bishkek — Burana — Costa norte'),
         description: l(
           'Выезд из Бишкека, осмотр минарета XI века Бурана, переезд к берегам Иссык-Куля и вечерняя прогулка у воды.',
           'Depart Bishkek, explore the 11th-century Burana minaret, transfer to Issyk-Kul shore for a sunset walk.',
           'Salida de Biskek, visita a Burana y llegada al lago Issyk-Kul.',
           'Départ de Bichkek, visite de la tour Burana et arrivée au lac.',
           'Saída de Bishkek, visita a Burana e pôr do sol no lago.',
-          'بشکیک سے روانگی، برانا مینار کی سیر اور جھیل کے کنارے شام کی چہل قدمی۔',
         ),
       },
       {
         day: 2,
-        title: l('Григорьевское ущелье — Каракол', 'Grigoriev Gorge — Karakol', 'Desfiladero Grigoriev — Karakol', 'Gorge de Grigoriev — Karakol', 'Desfiladeiro Grigoriev — Karakol', 'گریگورییف درہ — کاراکول'),
+        title: l('Григорьевское ущелье — Каракол', 'Grigoriev Gorge — Karakol', 'Desfiladero Grigoriev — Karakol', 'Gorge de Grigoriev — Karakol', 'Desfiladeiro Grigoriev — Karakol'),
         description: l(
           'Живописная дорога через хвойное ущелье, знакомство с архитектурой Каракола и национальной кухней.',
           'Scenic drive through alpine spruce forests, cultural landmarks in Karakol, and traditional dinner.',
           'Ruta por bosques alpinos, arquitectura de Karakol y cocina local.',
           'Route dans les gorges boisées, patrimoine de Karakol et dîner local.',
           'Estrada por florestas alpinas, centro de Karakol e jantar típico.',
-          'سرسبز دروں سے گزرتے ہوئے کاراکول شہر اور مقامی کھانوں کا تجربہ۔',
         ),
       },
       {
         day: 3,
-        title: l('Джети-Огуз — Южный берег', 'Jeti-Oguz — South Shore', 'Jeti-Oguz — Costa sur', 'Jeti-Oguz — Rive sud', 'Jeti-Oguz — Costa sul', 'جیٹی اوگز — جنوبی کنارہ'),
+        title: l('Джети-Огуз — Южный берег', 'Jeti-Oguz — South Shore', 'Jeti-Oguz — Costa sur', 'Jeti-Oguz — Rive sud', 'Jeti-Oguz — Costa sul'),
         description: l(
           'Прогулка к красным скалам «Семь Быков», посещение ущелья и закат у каньонов южного побережья.',
           'Walk beneath the Seven Bulls red cliffs and continue along the wild southern shore canyons.',
           'Caminata junto a los Siete Toros y atardecer en la costa sur.',
           'Balade face aux Sept Taureaux et coucher de soleil sur la rive sud.',
           'Caminhada nos Sete Touros e pôr do sol na costa sul.',
-          'سات بیل سرخ چٹانوں کی سیر اور جنوبی کنارے پر غروب آفتاب۔',
         ),
       },
       {
         day: 4,
-        title: l('Мастерская войлока — Возвращение в Бишкек', 'Felt Workshop — Return to Bishkek', 'Taller de fieltro — Regreso a Biskek', 'Atelier de feutre — Retour à Bichkek', 'Oficina de feltro — Retorno a Bishkek', 'دستکاری ورکشاپ — بشکیک واپسی'),
+        title: l('Мастерская войлока — Возвращение в Бишкек', 'Felt Workshop — Return to Bishkek', 'Taller de fieltro — Regreso a Biskek', 'Atelier de feutre — Retour à Bichkek', 'Oficina de feltro — Retorno a Bishkek'),
         description: l(
           'Знакомство с искусством создания шырдака в селе мастеров и комфортный возврат в столицу.',
           'Meet local artisans crafting shyrdak felt carpets before returning to Bishkek.',
           'Encuentro con artesanos de alfombras shyrdak y regreso a Biskek.',
           'Rencontre avec des artisans du shyrdak puis retour à Bichkek.',
           'Visita a artesãos de shyrdak e retorno confortável a Bishkek.',
-          'مقامی کاریگروں سے شیرداک بنانے کے فن کا مشاہدہ اور بشکیک واپسی۔',
         ),
       },
     ],
@@ -121,7 +112,6 @@ export const TOURS: Tour[] = [
       'Vida nómada en el lago Song-Kul',
       'Vie nomade au lac Song-Koul',
       'Vida nômade no lago Song-Kul',
-      'سون کول جھیل پر خانہ بدوش زندگی',
     ),
     shortDescription: l(
       'Ночёвка в традиционных юртах на 3 016 м, верховая прогулка по жайлоо и звёздное небо Тянь-Шаня.',
@@ -129,7 +119,6 @@ export const TOURS: Tour[] = [
       'Noche en yurtas tradicionales a 3.016 m, cabalgata y cielo estrellado.',
       'Nuit en yourte traditionnelle à 3 016 m, balade à cheval et ciel étoilé.',
       'Noite em iurtas tradicionais a 3.016 m, cavalgada e céu estrelado.',
-      '3,016 میٹر پر یورت میں قیام، گھوڑے کی سواری اور ستاروں بھرا آسمان۔',
     ),
     fullDescription: l(
       'Погружение в подлинную культуру кочевников: без мобильной связи и городской суеты. Свежий воздух, кумыс, тёплые боорсоки и гостеприимство семей чабанов.',
@@ -137,7 +126,6 @@ export const TOURS: Tour[] = [
       'Inmersión total en el ritmo nómada, aire puro, kumis, pan boorsok y paseos a caballo.',
       'Immersion nomade loin des villes : air pur, koumis, boorsok chauds et chevauchées.',
       'Imersão na cultura nômade com ar puro, kymyz, pão boorsok e passeios a cavalo.',
-      'شہری شور سے دور حقیقی خانہ بدوش زندگی، تازہ ہوا، روایتی قمیز اور بورسوق۔',
     ),
     routeSummary: l(
       'Бишкек → Перевал Калмак-Ашуу → Озеро Сон-Куль → Кочкор → Бишкек',
@@ -145,7 +133,6 @@ export const TOURS: Tour[] = [
       'Biskek → Paso Kalmak-Ashuu → Song-Kul → Kochkor → Biskek',
       'Bichkek → Col Kalmak-Ashuu → Song-Koul → Kochkor → Bichkek',
       'Bishkek → Passo Kalmak-Ashuu → Song-Kul → Kochkor → Bishkek',
-      'بشکیک ← کلماک اشو پاس ← سون کول ← کوچکور ← بشکیک',
     ),
     bookingConditions: l(
       'Юртовые лагеря открыты с июня по сентябрь. Тёплые вещи обязательны даже летом из-за высоты 3 016 м.',
@@ -153,7 +140,6 @@ export const TOURS: Tour[] = [
       'Campamentos abiertos de junio a septiembre. Ropa de abrigo recomendada.',
       'Camps ouverts de juin à septembre. Vêtements chauds indispensables.',
       'Acampamentos abertos de junho a setembro. Leve agasalhos quentes.',
-      'یورت کیمپ جون سے ستمبر تک کھلے رہتے ہیں۔ بلندی کی وجہ سے گرم کپڑے ضروری ہیں۔',
     ),
     priceNote: '',
     scheduleNote: '',
@@ -163,38 +149,35 @@ export const TOURS: Tour[] = [
     itinerary: [
       {
         day: 1,
-        title: l('Подъём на жайлоо Сон-Куль', 'Ascent to Song-Kul Jailoo', 'Ascenso al jailoo Song-Kul', 'Montée vers l’alpage Song-Koul', 'Subida ao jailoo Song-Kul', 'سون کول چراگاہ کی طرف سفر'),
+        title: l('Подъём на жайлоо Сон-Куль', 'Ascent to Song-Kul Jailoo', 'Ascenso al jailoo Song-Kul', 'Montée vers l’alpage Song-Koul', 'Subida ao jailoo Song-Kul'),
         description: l(
           'Дорога через серпантин горного перевала, размещение в юрте и традиционный ужин при свечах.',
           'Cross a dramatic mountain pass, settle into your felt yurt, and share a warm Kyrgyz dinner.',
           'Cruce de paso de montaña, alojamiento en yurta y cena tradicional.',
           'Passage d’un col alpin, installation en yourte et dîner convivial.',
           'Travessia de passo alpino, acomodação na iurta e jantar típico.',
-          'پہاڑی درے سے گزر کر یورت کیمپ آمد اور روایتی عشائیہ۔',
         ),
       },
       {
         day: 2,
-        title: l('Конная прогулка и закат', 'Horseback Ride & Sunset', 'Cabalgata y atardecer', 'Randonnée équestre et coucher de soleil', 'Cavalgada e pôr do sol', 'گھڑ سواری اور غروب آفتاب'),
+        title: l('Конная прогулка и закат', 'Horseback Ride & Sunset', 'Cabalgata y atardecer', 'Randonnée équestre et coucher de soleil', 'Cavalgada e pôr do sol'),
         description: l(
           'Спокойная верховая прогулка к панорамному гребню над озером и знакомство с традициями чабанов.',
           'Guided horseback ride toward panoramic ridges above the lake with nomadic host families.',
           'Paseo a caballo hacia miradores naturales sobre el lago.',
           'Balade à cheval vers les crêtes panoramiques surplombant le lac.',
           'Cavalgada até mirantes panorâmicos sobre as águas do lago.',
-          'جھیل کے اوپر خوبصورت پہاڑی نظاروں تک گھوڑے کی سواری۔',
         ),
       },
       {
         day: 3,
-        title: l('Рассвет у воды — Возвращение', 'Lakeside Dawn — Return', 'Amanecer — Regreso', 'Aube sur le lac — Retour', 'Amanhecer — Retorno', 'طلوع آفتاب — واپسی'),
+        title: l('Рассвет у воды — Возвращение', 'Lakeside Dawn — Return', 'Amanecer — Regreso', 'Aube sur le lac — Retour', 'Amanhecer — Retorno'),
         description: l(
           'Утренний туман над озером, завтрак с домашним каймаком и возвращение в Бишкек.',
           'Quiet misty sunrise, breakfast with homemade kaymak cream, and scenic return to Bishkek.',
           'Amanecer entre niebla, desayuno casero y regreso a Biskek.',
           'Matin brumeux, petit-déjeuner fermier et retour à Bichkek.',
           'Amanhecer com neblina, café da manhã caseiro e retorno.',
-          'دھند میں طلوع آفتاب، روایتی ناشتہ اور بشکیک واپسی۔',
         ),
       },
     ],
@@ -213,7 +196,6 @@ export const TOURS: Tour[] = [
       'Excursión a Ala-Archa',
       'Escapade alpine à Ala-Archa',
       'Escapada alpina em Ala-Archa',
-      'الا آرچہ کا ایک روزہ سفر',
     ),
     shortDescription: l(
       'Идеальный маршрут на один день для всей семьи: хвойные тропы, горная река и вид на ледники.',
@@ -221,7 +203,6 @@ export const TOURS: Tour[] = [
       'Excursión ideal de un día en familia entre senderos de montaña y glaciares.',
       'Excursion idéale en famille entre sentiers de sapins, torrent et glaciers.',
       'Passeio perfeito em família entre trilhas, rio glacial e picos nevados.',
-      'خاندان کے لیے بہترین ایک روزہ سفر: پہاڑی راستے، دریا اور گلیشیئر کے نظارے۔',
     ),
     fullDescription: l(
       'Всего в 40 км от Бишкека открывается панорама Кыргызского хребта. Маршрут подходит как для спокойной прогулки, так и для лёгкого трекинга к водопаду Ак-Сай.',
@@ -229,7 +210,6 @@ export const TOURS: Tour[] = [
       'A 40 km de Biskek, un cañón alpino perfecto para caminar en familia.',
       'À 40 km de Bichkek, un canyon alpin parfait pour une randonnée accessible.',
       'A 40 km de Bishkek, um cânion alpino ideal para caminhadas leves.',
-      'بشکیک سے صرف 40 کلومیٹر دور حسین وادی جو ہلکی پیدل سیر کے لیے بہترین ہے۔',
     ),
     routeSummary: l(
       'Бишкек → Национальный парк Ала-Арча → Панорамная тропа → Бишкек',
@@ -237,7 +217,6 @@ export const TOURS: Tour[] = [
       'Biskek → Parque Ala-Archa → Sendero panorámico → Biskek',
       'Bichkek → Parc Ala-Archa → Sentier panoramique → Bichkek',
       'Bishkek → Parque Ala-Archa → Trilha panorâmica → Bishkek',
-      'بشکیک ← الا آرچہ پارک ← قدرتی پگڈنڈی ← بشکیک',
     ),
     bookingConditions: l(
       'Маршрут доступен круглый год. Для зимней прогулки рекомендуем нескользящую обувь.',
@@ -245,7 +224,6 @@ export const TOURS: Tour[] = [
       'Disponible todo el año. Calzado antideslizante en invierno.',
       'Accessible toute l’année. Chaussures antidérapantes en hiver.',
       'Disponível o ano todo. Recomendamos calçado firme no inverno.',
-      'یہ ٹور سال بھر دستیاب ہے۔ سردیوں میں گرم اور مضبوط جوتے پہنیں۔',
     ),
     priceNote: '',
     scheduleNote: '',
@@ -255,14 +233,13 @@ export const TOURS: Tour[] = [
     itinerary: [
       {
         day: 1,
-        title: l('Утренний выезд и прогулка в горах', 'Morning Transfer & Canyon Walk', 'Salida y caminata en la montaña', 'Départ et balade en montagne', 'Saída e caminhada alpina', 'صبح روانگی اور پہاڑی سیر'),
+        title: l('Утренний выезд и прогулка в горах', 'Morning Transfer & Canyon Walk', 'Salida y caminata en la montaña', 'Départ et balade en montagne', 'Saída e caminhada alpina'),
         description: l(
           'Трансфер в парк, лёгкий маршрут вдоль реки, пикник на свежем воздухе и свободное время для фотографий.',
           'Morning transfer, gentle trail beside the river, picnic break, and photography stop beneath the peaks.',
           'Traslado al parque, caminata suave, pausa de descanso y regreso.',
           'Transfert matinal, marche douce au bord du torrent, pause pique-nique.',
           'Traslado, trilha leve junto ao rio, pausa para lanche e retorno.',
-          'پارک کی طرف سفر، دریا کے کنارے سیر، پکنک اور تصاویر کے لیے وقت۔',
         ),
       },
     ],
@@ -281,7 +258,6 @@ export const TOURS: Tour[] = [
       'Expedición al lago Kel-Suu',
       'Expédition au lac Kel-Sou',
       'Expedição ao lago Kel-Suu',
-      'کیل سو مہم جوئی کا سفر',
     ),
     shortDescription: l(
       'Внедорожное приключение на юг Нарынской области к одному из самых диких озёр Центральной Азии.',
@@ -289,7 +265,6 @@ export const TOURS: Tour[] = [
       'Aventura 4x4 por valles remotos hasta uno de los lagos más salvajes de Asia Central.',
       'Aventure 4x4 vers l’un des lacs les plus sauvages d’Asie centrale.',
       'Aventura 4x4 até um dos lagos mais selvagens da Ásia Central.',
-      'وسطی ایشیا کی سب سے خوبصورت اور بلند جھیل تک 4x4 ایڈونچر سفر۔',
     ),
     fullDescription: l(
       'Для тех, кто ищет масштаб, тишину и первозданную природу. Включает переезд через высокие перевалы, юрточный лагерь долины Кок-Кыя и трекинг или конный подход к каньону.',
@@ -297,7 +272,6 @@ export const TOURS: Tour[] = [
       'Ideal para amantes de la aventura: pasos elevados, campamento de yurtas y caminata al cañón.',
       'Pour les voyageurs en quête de grands espaces sauvages, cols d’altitude et yourtes.',
       'Para quem busca paisagens grandiosas, passos altos e contato direto com a natureza.',
-      'قدرت کی وسعت اور سکون چاہنے والوں کے لیے بلند درے، یورت کیمپ اور وادی کا سفر۔',
     ),
     routeSummary: l(
       'Бишкек → Нарын → Долина Кок-Кыя → Озеро Кель-Суу → Бишкек',
@@ -305,7 +279,6 @@ export const TOURS: Tour[] = [
       'Biskek → Naryn → Valle Kok-Kiya → Kel-Suu → Biskek',
       'Bichkek → Naryn → Vallée Kok-Kiya → Kel-Sou → Bichkek',
       'Bishkek → Naryn → Vale Kok-Kiya → Kel-Suu → Bishkek',
-      'بشکیک ← نارین ← کوک کیا وادی ← کیل سو ← بشکیک',
     ),
     bookingConditions: l(
       'Для посещения приграничной зоны требуется оформление пропуска — мы подскажем сроки подачи документов.',
@@ -313,7 +286,6 @@ export const TOURS: Tour[] = [
       'Se requiere permiso de zona fronteriza. Te asesoramos con el trámite.',
       'Un permis de zone frontalière est requis ; notre équipe vous accompagne.',
       'É necessário salvo-conduto de fronteira; nossa equipe orienta o processo.',
-      'سرحدی علاقے کا اجازت نامہ درکار ہوتا ہے، ہماری ٹیم آپ کی رہنمائی کرے گی۔',
     ),
     priceNote: '',
     scheduleNote: '',
@@ -323,28 +295,28 @@ export const TOURS: Tour[] = [
     itinerary: [
       {
         day: 1,
-        title: l('Бишкек — Нарын', 'Bishkek — Naryn', 'Biskek — Naryn', 'Bichkek — Naryn', 'Bishkek — Naryn', 'بشکیک — نارین'),
-        description: l('Переезд в горный город Нарын с остановками на панорамных перевалах.', 'Scenic drive to Naryn town across high-altitude valleys.', 'Viaje panorámico hacia Naryn.', 'Route panoramique vers Naryn.', 'Viagem panorâmica até Naryn.', 'بلند وادیوں سے گزرتے ہوئے نارین آمد۔'),
+        title: l('Бишкек — Нарын', 'Bishkek — Naryn', 'Biskek — Naryn', 'Bichkek — Naryn', 'Bishkek — Naryn'),
+        description: l('Переезд в горный город Нарын с остановками на панорамных перевалах.', 'Scenic drive to Naryn town across high-altitude valleys.', 'Viaje panorámico hacia Naryn.', 'Route panoramique vers Naryn.', 'Viagem panorâmica até Naryn.'),
       },
       {
         day: 2,
-        title: l('Долина Кок-Кыя', 'Kok-Kiya Valley', 'Valle de Kok-Kiya', 'Vallée de Kok-Kiya', 'Vale de Kok-Kiya', 'کوک کیا وادی'),
-        description: l('Внедорожный переезд среди скальных хребтов к юртовому лагерю.', '4x4 drive through dramatic canyons to the yurt camp.', 'Ruta 4x4 hasta el campamento de yurtas.', 'Piste 4x4 jusqu’au camp de yourtes.', 'Estrada 4x4 até o acampamento.', 'چٹانی دروں سے ہوتے ہوئے یورت کیمپ آمد۔'),
+        title: l('Долина Кок-Кыя', 'Kok-Kiya Valley', 'Valle de Kok-Kiya', 'Vallée de Kok-Kiya', 'Vale de Kok-Kiya'),
+        description: l('Внедорожный переезд среди скальных хребтов к юртовому лагерю.', '4x4 drive through dramatic canyons to the yurt camp.', 'Ruta 4x4 hasta el campamento de yurtas.', 'Piste 4x4 jusqu’au camp de yourtes.', 'Estrada 4x4 até o acampamento.'),
       },
       {
         day: 3,
-        title: l('Озеро Кель-Суу', 'Kel-Suu Lake', 'Lago Kel-Suu', 'Lac Kel-Sou', 'Lago Kel-Suu', 'کیل سو جھیل'),
-        description: l('Полный день у бирюзового озера среди отвесных скал (пешком или верхом).', 'Full day exploring emerald waters framed by sheer rock walls.', 'Día completo explorando las aguas esmeralda.', 'Journée entière face aux falaises et eaux émeraude.', 'Dia inteiro explorando o lago esmeralda.', 'بلند چٹانوں کے درمیان زمرد رنگ جھیل کی سیر۔'),
+        title: l('Озеро Кель-Суу', 'Kel-Suu Lake', 'Lago Kel-Suu', 'Lac Kel-Sou', 'Lago Kel-Suu'),
+        description: l('Полный день у бирюзового озера среди отвесных скал (пешком или верхом).', 'Full day exploring emerald waters framed by sheer rock walls.', 'Día completo explorando las aguas esmeralda.', 'Journée entière face aux falaises et eaux émeraude.', 'Dia inteiro explorando o lago esmeralda.'),
       },
       {
         day: 4,
-        title: l('Возвращение в Нарын', 'Return to Naryn', 'Regreso a Naryn', 'Retour à Naryn', 'Retorno a Naryn', 'نارین واپسی'),
-        description: l('Спокойный выезд из долины и отдых в гостевом доме.', 'Leisurely drive out of the valley and evening rest.', 'Salida tranquila del valle y descanso.', 'Retour paisible vers Naryn.', 'Saída tranquila do vale e descanso.', 'وادی سے واپسی اور آرام۔'),
+        title: l('Возвращение в Нарын', 'Return to Naryn', 'Regreso a Naryn', 'Retour à Naryn', 'Retorno a Naryn'),
+        description: l('Спокойный выезд из долины и отдых в гостевом доме.', 'Leisurely drive out of the valley and evening rest.', 'Salida tranquila del valle y descanso.', 'Retour paisible vers Naryn.', 'Saída tranquila do vale e descanso.'),
       },
       {
         day: 5,
-        title: l('Нарын — Бишкек', 'Naryn — Bishkek', 'Naryn — Biskek', 'Naryn — Bichkek', 'Naryn — Bishkek', 'نارین — بشکیک'),
-        description: l('Возвращение в столицу через перевал Долон.', 'Return to Bishkek over Dolon mountain pass.', 'Regreso a la capital por el paso Dolon.', 'Retour à Bichkek par le col Dolon.', 'Retorno à capital pelo passo Dolon.', 'ڈولون پاس سے ہوتے ہوئے بشکیک واپسی۔'),
+        title: l('Нарын — Бишкек', 'Naryn — Bishkek', 'Naryn — Biskek', 'Naryn — Bichkek', 'Naryn — Bishkek'),
+        description: l('Возвращение в столицу через перевал Долон.', 'Return to Bishkek over Dolon mountain pass.', 'Regreso a la capital por el paso Dolon.', 'Retour à Bichkek par le col Dolon.', 'Retorno à capital pelo passo Dolon.'),
       },
     ],
   },
@@ -362,7 +334,6 @@ export const TOURS: Tour[] = [
       'Senderos de Jeti-Oguz y Terskey',
       'Sentiers de Jeti-Oguz et Terskey',
       'Trilhas de Jeti-Oguz e Terskey',
-      'جیٹی اوگز اور تیرسکے پہاڑی ٹریک',
     ),
     shortDescription: l(
       'Живописный трекинг по еловым ущельям, цветущим долинам и панорамным хребтам восточного Иссык-Куля.',
@@ -370,7 +341,6 @@ export const TOURS: Tour[] = [
       'Senderismo guiado por valles alpinos, bosques y cumbres de Issyk-Kul.',
       'Randonnée guidée entre gorges boisées, alpages et crêtes panoramiques.',
       'Caminhada guiada por vales alpinos, florestas e cumes de Issyk-Kul.',
-      'مشرقی اسک کول کے جنگلات اور بلند پہاڑی راستوں پر یادگار ٹریکنگ۔',
     ),
     fullDescription: l(
       'Для ценителей чистого горного воздуха и активной ходьбы. Маршрут чередует несложные дневные переходы, ночёвки в юртах и горячие источники.',
@@ -378,7 +348,6 @@ export const TOURS: Tour[] = [
       'Para amantes de la montaña, combinando caminatas, yurtas y aguas termales.',
       'Idéal pour les marcheurs : crêtes alpines, accueil en yourte et sources chaudes.',
       'Para quem ama trilhas, combinando montanha, iurtas e águas termais.',
-      'پہاڑی ہوا کے شوقین افراد کے لیے بہترین ٹریکنگ، یورت قیام اور گرم چشمے۔',
     ),
     routeSummary: l(
       'Бишкек → Каракол → Джети-Огуз → Долина Цветов → Горячие источники → Бишкек',
@@ -386,7 +355,6 @@ export const TOURS: Tour[] = [
       'Biskek → Karakol → Jeti-Oguz → Valle de Flores → Biskek',
       'Bichkek → Karakol → Jeti-Oguz → Vallée des Fleurs → Bichkek',
       'Bishkek → Karakol → Jeti-Oguz → Vale das Flores → Bishkek',
-      'بشکیک ← کاراکول ← جیٹی اوگز ← پھولوں کی وادی ← بشکیک',
     ),
     bookingConditions: l(
       'Требуется средняя физическая подготовка и трекинговая обувь.',
@@ -394,7 +362,6 @@ export const TOURS: Tour[] = [
       'Se recomienda condición física media y botas de montaña.',
       'Bonne condition physique et chaussures de randonnée conseillées.',
       'Recomendado condicionamento moderado e botas de trilha.',
-      'درمیانی جسمانی فٹنس اور مضبوط ٹریکنگ جوتے ضروری ہیں۔',
     ),
     priceNote: '',
     scheduleNote: '',
@@ -404,33 +371,33 @@ export const TOURS: Tour[] = [
     itinerary: [
       {
         day: 1,
-        title: l('Приезд в Каракол', 'Arrival in Karakol', 'Llegada a Karakol', 'Arrivée à Karakol', 'Chegada em Karakol', 'کاراکول آمد'),
-        description: l('Переезд вдоль озера и подготовка к горному маршруту.', 'Transfer along the lake shore and trek briefing.', 'Traslado junto al lago y preparación.', 'Transfert le long du lac et briefing.', 'Traslado e preparação para as trilhas.', 'جھیل کے کنارے سفر اور ٹریک کی تیاری۔'),
+        title: l('Приезд в Каракол', 'Arrival in Karakol', 'Llegada a Karakol', 'Arrivée à Karakol', 'Chegada em Karakol'),
+        description: l('Переезд вдоль озера и подготовка к горному маршруту.', 'Transfer along the lake shore and trek briefing.', 'Traslado junto al lago y preparación.', 'Transfert le long du lac et briefing.', 'Traslado e preparação para as trilhas.'),
       },
       {
         day: 2,
-        title: l('Ущелье Джети-Огуз', 'Jeti-Oguz Canyon', 'Cañón de Jeti-Oguz', 'Canyon de Jeti-Oguz', 'Cânion Jeti-Oguz', 'جیٹی اوگز وادی'),
-        description: l('Тропа к Долине Цветов мимо скал «Семь Быков».', 'Walk past the Seven Bulls formations to the Valley of Flowers.', 'Caminata hacia el Valle de las Flores.', 'Marche vers la Vallée des Fleurs.', 'Trilha até o Vale das Flores.', 'سات بیل چٹانوں سے پھولوں کی وادی تک پیدل سفر۔'),
+        title: l('Ущелье Джети-Огуз', 'Jeti-Oguz Canyon', 'Cañón de Jeti-Oguz', 'Canyon de Jeti-Oguz', 'Cânion Jeti-Oguz'),
+        description: l('Тропа к Долине Цветов мимо скал «Семь Быков».', 'Walk past the Seven Bulls formations to the Valley of Flowers.', 'Caminata hacia el Valle de las Flores.', 'Marche vers la Vallée des Fleurs.', 'Trilha até o Vale das Flores.'),
       },
       {
         day: 3,
-        title: l('Высокогорные луга', 'Alpine Meadows', 'Praderas alpinas', 'Alpages d’altitude', 'Prados alpinos', 'بلند چراگاہیں'),
-        description: l('День активной прогулки среди тянь-шаньских елей и рек.', 'Panoramic alpine day hike surrounded by snow-dusted ridges.', 'Día panorámico entre picos y bosques.', 'Journée panoramique au cœur du massif.', 'Dia panorâmico entre montanhas e pinheiros.', 'دیودار جنگلات اور برفیلی چوٹیوں کے درمیان ٹریک۔'),
+        title: l('Высокогорные луга', 'Alpine Meadows', 'Praderas alpinas', 'Alpages d’altitude', 'Prados alpinos'),
+        description: l('День активной прогулки среди тянь-шаньских елей и рек.', 'Panoramic alpine day hike surrounded by snow-dusted ridges.', 'Día panorámico entre picos y bosques.', 'Journée panoramique au cœur du massif.', 'Dia panorâmico entre montanhas e pinheiros.'),
       },
       {
         day: 4,
-        title: l('Горячие источники', 'Hot Springs Rest', 'Aguas termales', 'Sources chaudes', 'Águas termais', 'گرم چشمے'),
-        description: l('Восстановление сил в природных термальных источниках.', 'Relaxation in mineral mountain springs after trekking.', 'Descanso en fuentes termales naturales.', 'Détente dans les sources chaudes naturelles.', 'Relaxamento nas águas termais naturais.', 'پہاڑی گرم چشموں میں آرام۔'),
+        title: l('Горячие источники', 'Hot Springs Rest', 'Aguas termales', 'Sources chaudes', 'Águas termais'),
+        description: l('Восстановление сил в природных термальных источниках.', 'Relaxation in mineral mountain springs after trekking.', 'Descanso en fuentes termales naturales.', 'Détente dans les sources chaudes naturelles.', 'Relaxamento nas águas termais naturais.'),
       },
       {
         day: 5,
-        title: l('Панорама озера', 'Lake Panorama', 'Mirador del lago', 'Panorama du lac', 'Mirante do lago', 'جھیل کا نظارہ'),
-        description: l('Переезд к тихим смотровым площадкам побережья.', 'Scenic views along the eastern shore of Issyk-Kul.', 'Vistas panorámicas de Issyk-Kul.', 'Points de vue sur la rive orientale.', 'Mirantes da costa leste.', 'اسک کول کے مشرقی کنارے کے حسین نظارے۔'),
+        title: l('Панорама озера', 'Lake Panorama', 'Mirador del lago', 'Panorama du lac', 'Mirante do lago'),
+        description: l('Переезд к тихим смотровым площадкам побережья.', 'Scenic views along the eastern shore of Issyk-Kul.', 'Vistas panorámicas de Issyk-Kul.', 'Points de vue sur la rive orientale.', 'Mirantes da costa leste.'),
       },
       {
         day: 6,
-        title: l('Возвращение в Бишкек', 'Return to Bishkek', 'Regreso a Biskek', 'Retour à Bichkek', 'Retorno a Bishkek', 'بشکیک واپسی'),
-        description: l('Завершение маршрута и трансфер в город.', 'Comfortable transfer back to Bishkek.', 'Regreso cómodo a la capital.', 'Transfert retour vers la capitale.', 'Retorno confortável à capital.', 'بشکیک واپسی۔'),
+        title: l('Возвращение в Бишкек', 'Return to Bishkek', 'Regreso a Biskek', 'Retour à Bichkek', 'Retorno a Bishkek'),
+        description: l('Завершение маршрута и трансфер в город.', 'Comfortable transfer back to Bishkek.', 'Regreso cómodo a la capital.', 'Transfert retour vers la capitale.', 'Retorno confortável à capital.'),
       },
     ],
   },
@@ -448,7 +415,6 @@ export const TOURS: Tour[] = [
       'Tash-Rabat: Ruta de la Seda',
       'Tach-Rabat : Route de la Soie',
       'Tash-Rabat: Rota da Seda',
-      'تاش رباط: شاہراہ ریشم کی یادیں',
     ),
     shortDescription: l(
       'Путешествие к каменному караван-сараю XV века на высоте более 3 000 метров в сердце Нарына.',
@@ -456,7 +422,6 @@ export const TOURS: Tour[] = [
       'Viaje al caravasar de piedra del siglo XV a más de 3.000 metros.',
       'Voyage vers le caravansérail de pierre du XVe siècle à plus de 3 000 m.',
       'Viagem ao caravançarai de pedra do século XV acima de 3.000 m.',
-      'نارین کے پہاڑوں میں پندرہویں صدی کے تاریخی پتھر کے کارواں سرائے کا سفر۔',
     ),
     fullDescription: l(
       'Погрузитесь в атмосферу древних торговых караванов: осмотр залов Таш-Рабата, панорамная тропа к перевалу и ночёвка в тихом юрточном лагере.',
@@ -464,7 +429,6 @@ export const TOURS: Tour[] = [
       'Descubre la historia de los antiguos comerciantes entre cúpulas de piedra y yurtas.',
       'Plongez dans l’histoire des caravanes et passez la nuit en yourte dans la vallée.',
       'Conheça a história das antigas caravanas e pernoite em iurtas no vale.',
-      'قدیم تجارتی قافلوں کی تاریخ جانیں اور پرسکون وادی کے یورت کیمپ میں رات گزاریں۔',
     ),
     routeSummary: l(
       'Бишкек → Кочкор → Ат-Башы → Караван-сарай Таш-Рабат → Бишкек',
@@ -472,7 +436,6 @@ export const TOURS: Tour[] = [
       'Biskek → Kochkor → At-Bashy → Tash-Rabat → Biskek',
       'Bichkek → Kochkor → At-Bashy → Tach-Rabat → Bichkek',
       'Bishkek → Kochkor → At-Bashy → Tash-Rabat → Bishkek',
-      'بشکیک ← کوچکور ← ات باشی ← تاش رباط ← بشکیک',
     ),
     bookingConditions: l(
       'Рекомендуем тёплую одежду и ветровку для прогулок на высоте 3 105 м.',
@@ -480,7 +443,6 @@ export const TOURS: Tour[] = [
       'Lleva ropa térmica y cortavientos para la altura.',
       'Prévoyez des couches chaudes et un coupe-vent.',
       'Leve roupas quentes e corta-vento para a altitude.',
-      '3,105 میٹر کی بلندی کے لیے گرم کپڑے اور جیکٹ ساتھ رکھیں۔',
     ),
     priceNote: '',
     scheduleNote: '',
@@ -490,18 +452,18 @@ export const TOURS: Tour[] = [
     itinerary: [
       {
         day: 1,
-        title: l('Дорога в долину Ат-Башы', 'Journey to At-Bashy Valley', 'Viaje al valle At-Bashy', 'Route vers At-Bashy', 'Viagem ao vale At-Bashy', 'ات باشی وادی کی طرف سفر'),
-        description: l('Переезд через перевалы с остановками у ремесленников.', 'Scenic transfer with craft village stopover.', 'Traslado panorámico con visita artesanal.', 'Transfert panoramique et arrêt artisanal.', 'Viagem panorâmica com parada artesanal.', 'خوبصورت دروں اور دستکاری کے گاؤں سے گزرتے ہوئے سفر۔'),
+        title: l('Дорога в долину Ат-Башы', 'Journey to At-Bashy Valley', 'Viaje al valle At-Bashy', 'Route vers At-Bashy', 'Viagem ao vale At-Bashy'),
+        description: l('Переезд через перевалы с остановками у ремесленников.', 'Scenic transfer with craft village stopover.', 'Traslado panorámico con visita artesanal.', 'Transfert panoramique et arrêt artisanal.', 'Viagem panorâmica com parada artesanal.'),
       },
       {
         day: 2,
-        title: l('Караван-сарай Таш-Рабат', 'Tash-Rabat Exploration', 'Visita a Tash-Rabat', 'Visite de Tach-Rabat', 'Visita a Tash-Rabat', 'تاش رباط کی سیر'),
-        description: l('Экскурсия по каменной крепости и лёгкая прогулка на смотровую точку.', 'Guided tour of the caravanserai and ridge viewpoint walk.', 'Recorrido guiado y caminata panorámica.', 'Visite guidée et balade sur la crête.', 'Tour guiado e caminhada panorâmica.', 'تاریخی قلعے کی سیر اور پہاڑی نظارے۔'),
+        title: l('Караван-сарай Таш-Рабат', 'Tash-Rabat Exploration', 'Visita a Tash-Rabat', 'Visite de Tach-Rabat', 'Visita a Tash-Rabat'),
+        description: l('Экскурсия по каменной крепости и лёгкая прогулка на смотровую точку.', 'Guided tour of the caravanserai and ridge viewpoint walk.', 'Recorrido guiado y caminata panorámica.', 'Visite guidée et balade sur la crête.', 'Tour guiado e caminhada panorâmica.'),
       },
       {
         day: 3,
-        title: l('Возвращение в Бишкек', 'Return to Bishkek', 'Regreso a Biskek', 'Retour à Bichkek', 'Retorno a Bishkek', 'بشکیک واپسی'),
-        description: l('Спокойная обратная дорога с остановкой на чай и лепёшки.', 'Return drive with traditional tea stop.', 'Regreso con pausa para té local.', 'Retour avec pause thé traditionnel.', 'Retorno com parada para chá tradicional.', 'واپسی کا سفر اور روایتی چائے کا وقفہ۔'),
+        title: l('Возвращение в Бишкек', 'Return to Bishkek', 'Regreso a Biskek', 'Retour à Bichkek', 'Retorno a Bishkek'),
+        description: l('Спокойная обратная дорога с остановкой на чай и лепёшки.', 'Return drive with traditional tea stop.', 'Regreso con pausa para té local.', 'Retour avec pause thé traditionnel.', 'Retorno com parada para chá tradicional.'),
       },
     ],
   },
@@ -519,7 +481,6 @@ export const TOURS: Tour[] = [
       'Lagos y bosques de Sary-Chelek',
       'Lacs et forêts de Sary-Chelek',
       'Lagos e florestas de Sary-Chelek',
-      'ساری چیلیک کی جھیلیں اور جنگلات',
     ),
     shortDescription: l(
       'Нетронутый биосферный заповедник Западного Тянь-Шаня, горные сады и семь чистейших озёр.',
@@ -527,7 +488,6 @@ export const TOURS: Tour[] = [
       'Reserva de la biosfera con bosques de nogales y siete lagos cristalinos.',
       'Réserve de biosphère préservée aux sept lacs cristallins.',
       'Reserva da biosfera intocada com sete lagos cristalinos.',
-      'مغربی تیان شان کا محفوظ قدرتی علاقہ اور سات شفاف جھیلیں۔',
     ),
     fullDescription: l(
       'Один из самых зелёных уголков страны: сочетание тёплых долин, реликтовых ореховых рощ и глубоких зеркальных вод Сары-Челека.',
@@ -535,7 +495,6 @@ export const TOURS: Tour[] = [
       'Uno de los rincones más verdes del país, con lagos tranquilos y hospitalidad rural.',
       'L’un des recoins les plus verdoyants du pays entre vergers sauvages et lacs.',
       'Um dos refúgios mais verdes do país, unindo florestas e lagos calmos.',
-      'کرغزستان کے سرسبز ترین علاقوں میں سے ایک، اخروٹ کے باغات اور پرسکون جھیلیں۔',
     ),
     routeSummary: l(
       'Бишкек → Перевал Тёо-Ашуу → Токтогул → Сары-Челек → Бишкек',
@@ -543,7 +502,6 @@ export const TOURS: Tour[] = [
       'Biskek → Paso Too-Ashuu → Toktogul → Sary-Chelek → Biskek',
       'Bichkek → Col Too-Ashuu → Toktogul → Sary-Chelek → Bichkek',
       'Bishkek → Passo Too-Ashuu → Toktogul → Sary-Chelek → Bishkek',
-      'بشکیک ← توو اشو پاس ← توکتوگل ← ساری چیلیک ← بشکیک',
     ),
     bookingConditions: l(
       'Рекомендуемое время поездки: май – октябрь.',
@@ -551,7 +509,6 @@ export const TOURS: Tour[] = [
       'Mejor época: de mayo a octubre.',
       'Meilleure période : de mai à octobre.',
       'Melhor época: de maio a outubro.',
-      'سفر کا بہترین وقت: مئی سے اکتوبر۔',
     ),
     priceNote: '',
     scheduleNote: '',
@@ -561,28 +518,28 @@ export const TOURS: Tour[] = [
     itinerary: [
       {
         day: 1,
-        title: l('Дорога к Токтогулу', 'Drive to Toktogul', 'Ruta a Toktogul', 'Route vers Toktogul', 'Estrada até Toktogul', 'توکتوگل کی طرف سفر'),
-        description: l('Переезд через тоннель и панорамный спуск к бирюзовому водохранилищу.', 'Cross Too-Ashuu pass descending to Toktogul reservoir.', 'Cruce de montaña hacia Toktogul.', 'Descente vers le réservoir de Toktogul.', 'Descida até o lago Toktogul.', 'پہاڑی درے سے توکتوگل جھیل کی طرف آمد۔'),
+        title: l('Дорога к Токтогулу', 'Drive to Toktogul', 'Ruta a Toktogul', 'Route vers Toktogul', 'Estrada até Toktogul'),
+        description: l('Переезд через тоннель и панорамный спуск к бирюзовому водохранилищу.', 'Cross Too-Ashuu pass descending to Toktogul reservoir.', 'Cruce de montaña hacia Toktogul.', 'Descente vers le réservoir de Toktogul.', 'Descida até o lago Toktogul.'),
       },
       {
         day: 2,
-        title: l('Прибытие в Аркит', 'Arrival at Arkit Village', 'Llegada a Arkit', 'Arrivée à Arkit', 'Chegada em Arkit', 'آرکیت گاؤں آمد'),
-        description: l('Размещение в уютном гостевом доме у входа в заповедник.', 'Check in at a welcoming village guesthouse near the reserve.', 'Estancia en casa rural acogedora.', 'Nuit en maison d’hôtes familiale.', 'Hospedagem familiar junto à reserva.', 'محفوظ علاقے کے قریب مقامی گیسٹ ہاؤس میں قیام۔'),
+        title: l('Прибытие в Аркит', 'Arrival at Arkit Village', 'Llegada a Arkit', 'Arrivée à Arkit', 'Chegada em Arkit'),
+        description: l('Размещение в уютном гостевом доме у входа в заповедник.', 'Check in at a welcoming village guesthouse near the reserve.', 'Estancia en casa rural acogedora.', 'Nuit en maison d’hôtes familiale.', 'Hospedagem familiar junto à reserva.'),
       },
       {
         day: 3,
-        title: l('День на озере Сары-Челек', 'Sary-Chelek Lake Day', 'Día en Sary-Chelek', 'Journée à Sary-Chelek', 'Dia em Sary-Chelek', 'ساری چیلیک جھیل کی سیر'),
-        description: l('Прогулки по береговым тропам и осмотр лесных озёр.', 'Explore shoreline trails and hidden forest lakes.', 'Caminatas por los lagos del bosque.', 'Balades entre lacs forestiers.', 'Trilhas pelos lagos da floresta.', 'جنگلاتی جھیلوں کے کنارے سیر۔'),
+        title: l('День на озере Сары-Челек', 'Sary-Chelek Lake Day', 'Día en Sary-Chelek', 'Journée à Sary-Chelek', 'Dia em Sary-Chelek'),
+        description: l('Прогулки по береговым тропам и осмотр лесных озёр.', 'Explore shoreline trails and hidden forest lakes.', 'Caminatas por los lagos del bosque.', 'Balades entre lacs forestiers.', 'Trilhas pelos lagos da floresta.'),
       },
       {
         day: 4,
-        title: l('Западный Тянь-Шань', 'Western Tian Shan', 'Tian Shan occidental', 'Tian Shan occidental', 'Tian Shan ocidental', 'مغربی تیان شان'),
-        description: l('Свободный день для неспешных прогулок и фотосъёмки.', 'Unhurried nature day for walks and photography.', 'Día libre de naturaleza y fotografía.', 'Journée libre nature et photo.', 'Dia livre para natureza e fotos.', 'قدرتی مناظر اور فوٹوگرافی کا پرسکون دن۔'),
+        title: l('Западный Тянь-Шань', 'Western Tian Shan', 'Tian Shan occidental', 'Tian Shan occidental', 'Tian Shan ocidental'),
+        description: l('Свободный день для неспешных прогулок и фотосъёмки.', 'Unhurried nature day for walks and photography.', 'Día libre de naturaleza y fotografía.', 'Journée libre nature et photo.', 'Dia livre para natureza e fotos.'),
       },
       {
         day: 5,
-        title: l('Возвращение в Бишкек', 'Return to Bishkek', 'Regreso a Biskek', 'Retour à Bichkek', 'Retorno a Bishkek', 'بشکیک واپسی'),
-        description: l('Обратная дорога через живописные ущелья.', 'Scenic overland drive back to Bishkek.', 'Regreso por valles de montaña.', 'Retour panoramique vers Bichkek.', 'Retorno pelas montanhas.', 'واپسی کا سفر۔'),
+        title: l('Возвращение в Бишкек', 'Return to Bishkek', 'Regreso a Biskek', 'Retour à Bichkek', 'Retorno a Bishkek'),
+        description: l('Обратная дорога через живописные ущелья.', 'Scenic overland drive back to Bishkek.', 'Regreso por valles de montaña.', 'Retour panoramique vers Bichkek.', 'Retorno pelas montanhas.'),
       },
     ],
   },
@@ -600,7 +557,6 @@ export const TOURS: Tour[] = [
       'Viaje privado: Arslanbob y montañas del sur',
       'Voyage privé : Arslanbob et sommets du sud',
       'Viagem privada: Arslanbob e montanhas do sul',
-      'نجی ٹور: ارسلان باب اور جنوبی پہاڑ',
     ),
     shortDescription: l(
       'Персональный маршрут к крупнейшему реликтовому ореховому лесу мира, водопадам и аутентичным деревням.',
@@ -608,7 +564,6 @@ export const TOURS: Tour[] = [
       'Ruta privada al mayor bosque de nogales del mundo y sus cascadas.',
       'Itinéraire privé dans la plus grande forêt de noyers au monde.',
       'Roteiro privativo pela maior floresta de nogueiras do mundo.',
-      'دنیا کے سب سے بڑے اخروٹ کے جنگل اور آبشاروں کا نجی سفر۔',
     ),
     fullDescription: l(
       'Индивидуальный ритм, личный водитель-гид и аутентичное знакомство с природой и гостеприимством южного Кыргызстана.',
@@ -616,7 +571,6 @@ export const TOURS: Tour[] = [
       'Ritmo flexible con conductor-guía privado por el sur de Kirguistán.',
       'Rythme sur mesure avec chauffeur-guide dédié dans le sud du pays.',
       'Ritmo personalizado com guia-motorista privado pelo sul do país.',
-      'آپ کی پسند کے مطابق نجی ڈرائیور اور گائیڈ کے ساتھ آرام دہ سفر۔',
     ),
     routeSummary: l(
       'Бишкек → Токтогул → Арсланбоб → Водопады → Ореховый лес → Бишкек',
@@ -624,7 +578,6 @@ export const TOURS: Tour[] = [
       'Biskek → Toktogul → Arslanbob → Cascadas → Biskek',
       'Bichkek → Toktogul → Arslanbob → Cascades → Bichkek',
       'Bishkek → Toktogul → Arslanbob → Cachoeiras → Bishkek',
-      'بشکیک ← توکتوگل ← ارسلان باب ← آبشار ← اخروٹ کا جنگل ← بشکیک',
     ),
     bookingConditions: l(
       'Программа легко адаптируется под интересы семьи, фотографов или небольшой компании.',
@@ -632,7 +585,6 @@ export const TOURS: Tour[] = [
       'Totalmente adaptable para familias o grupos privados.',
       'Entièrement adaptable aux familles ou petits groupes.',
       'Totalmente personalizável para famílias ou grupos privados.',
-      'خاندان یا نجی گروپ کے لیے پروگرام آسانی سے تبدیل کیا جا سکتا ہے۔',
     ),
     priceNote: '',
     scheduleNote: '',
@@ -640,13 +592,13 @@ export const TOURS: Tour[] = [
     gallery: [MEDIA.jetiOguz, MEDIA.cultureShyrdak, MEDIA.heroMountains],
     featured: false,
     itinerary: [
-      {day: 1, title: l('Бишкек — Токтогул', 'Bishkek — Toktogul', 'Biskek — Toktogul', 'Bichkek — Toktogul', 'Bishkek — Toktogul', 'بشکیک — توکتوگل'), description: l('Переезд по горной трассе.', 'Mountain highway transfer.', 'Traslado panorámico.', 'Route de montagne.', 'Viagem pela serra.', 'پہاڑی شاہراہ کا سفر۔')},
-      {day: 2, title: l('Арсланбоб', 'Arslanbob Arrival', 'Llegada a Arslanbob', 'Arrivée à Arslanbob', 'Chegada a Arslanbob', 'ارسلان باب آمد'), description: l('Знакомство с селом и гостеприимной семьёй.', 'Welcome tea with local hosts.', 'Encuentro con anfitriones.', 'Accueil chaleureux chez l’habitant.', 'Recepção familiar local.', 'مقامی میزبانوں سے ملاقات اور چائے۔')},
-      {day: 3, title: l('Большой и Малый водопады', 'Waterfalls Hike', 'Caminata a cascadas', 'Randonnée des cascades', 'Trilha das cachoeiras', 'آبشاروں کا سفر'), description: l('Прогулка через древние деревья.', 'Forest walk to scenic falls.', 'Paseo por nogales centenarios.', 'Marche entre les noyers géants.', 'Caminhada entre nogueiras antigas.', 'قدیم درختوں کے درمیان آبشار کی سیر۔')},
-      {day: 4, title: l('Панорамный хребет', 'Panoramic Ridge', 'Cresta panorámica', 'Crête panoramique', 'Mirante do vale', 'پہاڑی نظارے'), description: l('День неспешных видов и фотографии.', 'Relaxed scenic overlook day.', 'Día tranquilo de vistas.', 'Journée panoramique.', 'Dia tranquilo de paisagens.', 'فوٹوگرافی اور قدرتی مناظر کا دن۔')},
-      {day: 5, title: l('Ремесленные традиции', 'Local Heritage', 'Tradiciones locales', 'Traditions locales', 'Tradições locais', 'مقامی ثقافت'), description: l('Знакомство с укладом горного села.', 'Explore village markets and crafts.', 'Visita al mercado local.', 'Découverte de la vie villageoise.', 'Visita à feira local.', 'گاؤں کی ثقافت اور بازار کی سیر۔')},
-      {day: 6, title: l('Обратный путь', 'Scenic Return Leg', 'Ruta de regreso', 'Retour par les gorges', 'Trecho de retorno', 'واپسی کا پہلا مرحلہ'), description: l('Ночёвка у водохранилища.', 'Overnight stop by the water.', 'Noche junto al embalse.', 'Halte au bord du lac.', 'Pernoite junto ao lago.', 'جھیل کے کنارے قیام۔')},
-      {day: 7, title: l('Прибытие в Бишкек', 'Return to Bishkek', 'Regreso a Biskek', 'Retour à Bichkek', 'Retorno a Bishkek', 'بشکیک واپسی'), description: l('Трансфер в отель или аэропорт.', 'Drop-off at hotel or airport.', 'Traslado final.', 'Transfert hôtel ou aéroport.', 'Traslado final.', 'ہوٹل یا ایئرپورٹ ڈراپ۔')},
+      {day: 1, title: l('Бишкек — Токтогул', 'Bishkek — Toktogul', 'Biskek — Toktogul', 'Bichkek — Toktogul', 'Bishkek — Toktogul'), description: l('Переезд по горной трассе.', 'Mountain highway transfer.', 'Traslado panorámico.', 'Route de montagne.', 'Viagem pela serra.')},
+      {day: 2, title: l('Арсланбоб', 'Arslanbob Arrival', 'Llegada a Arslanbob', 'Arrivée à Arslanbob', 'Chegada a Arslanbob'), description: l('Знакомство с селом и гостеприимной семьёй.', 'Welcome tea with local hosts.', 'Encuentro con anfitriones.', 'Accueil chaleureux chez l’habitant.', 'Recepção familiar local.')},
+      {day: 3, title: l('Большой и Малый водопады', 'Waterfalls Hike', 'Caminata a cascadas', 'Randonnée des cascades', 'Trilha das cachoeiras'), description: l('Прогулка через древние деревья.', 'Forest walk to scenic falls.', 'Paseo por nogales centenarios.', 'Marche entre les noyers géants.', 'Caminhada entre nogueiras antigas.')},
+      {day: 4, title: l('Панорамный хребет', 'Panoramic Ridge', 'Cresta panorámica', 'Crête panoramique', 'Mirante do vale'), description: l('День неспешных видов и фотографии.', 'Relaxed scenic overlook day.', 'Día tranquilo de vistas.', 'Journée panoramique.', 'Dia tranquilo de paisagens.')},
+      {day: 5, title: l('Ремесленные традиции', 'Local Heritage', 'Tradiciones locales', 'Traditions locales', 'Tradições locais'), description: l('Знакомство с укладом горного села.', 'Explore village markets and crafts.', 'Visita al mercado local.', 'Découverte de la vie villageoise.', 'Visita à feira local.')},
+      {day: 6, title: l('Обратный путь', 'Scenic Return Leg', 'Ruta de regreso', 'Retour par les gorges', 'Trecho de retorno'), description: l('Ночёвка у водохранилища.', 'Overnight stop by the water.', 'Noche junto al embalse.', 'Halte au bord du lac.', 'Pernoite junto ao lago.')},
+      {day: 7, title: l('Прибытие в Бишкек', 'Return to Bishkek', 'Regreso a Biskek', 'Retour à Bichkek', 'Retorno a Bishkek'), description: l('Трансфер в отель или аэропорт.', 'Drop-off at hotel or airport.', 'Traslado final.', 'Transfert hôtel ou aéroport.', 'Traslado final.')},
     ],
   },
   {
@@ -663,7 +615,6 @@ export const TOURS: Tour[] = [
       'Biskek: cultura, bazar y gastronomía',
       'Bichkek : culture, bazar et gastronomie',
       'Bishkek: cultura, bazar e gastronomia',
-      'بشکیک: ثقافت، بازار اور کھانے',
     ),
     shortDescription: l(
       'Познакомьтесь со столицей Кыргызстана: площади, музеи, колорит Ошского базара и лучшие блюда национальной кухни.',
@@ -671,7 +622,6 @@ export const TOURS: Tour[] = [
       'Conoce la capital: museos, bazar de Osh y sabores tradicionales.',
       'Découvrez la capitale : musées, bazar d’Osh et cuisine kirghize.',
       'Descubra a capital: museus, bazar de Osh e culinária típica.',
-      'دارالحکومت کی سیر: عجائب گھر، اوش بازار اور روایتی کرغز کھانے۔',
     ),
     fullDescription: l(
       'Отличный старт перед поездкой в горы: городские парки, история кочевой культуры в музеях, специи и сухофрукты базара, а также вечер в этно-ресторане.',
@@ -679,7 +629,6 @@ export const TOURS: Tour[] = [
       'Un excelente comienzo antes de la montaña: historia, aromas y música tradicional.',
       'Une introduction idéale avant la montagne entre histoire, épices et musique.',
       'Um ótimo começo antes das montanhas entre história e sabores locais.',
-      'پہاڑی سفر سے پہلے بہترین آغاز: تاریخ، روایتی مسالے اور موسیقی۔',
     ),
     routeSummary: l(
       'Площадь Ала-Тоо → Национальный музей → Ошский базар → Дубовый парк',
@@ -687,7 +636,6 @@ export const TOURS: Tour[] = [
       'Plaza Ala-Too → Museo Nacional → Bazar de Osh → Parque del Roble',
       'Place Ala-Too → Musée national → Bazar d’Osh → Parc des Chênes',
       'Praça Ala-Too → Museu Nacional → Bazar de Osh → Parque dos Carvalhos',
-      'الا تو اسکوائر ← نیشنل میوزیم ← اوش بازار ← اوک پارک',
     ),
     bookingConditions: l(
       'Экскурсия проводится пешком и на комфортном автомобиле, доступна круглый год.',
@@ -695,7 +643,6 @@ export const TOURS: Tour[] = [
       'Disponible todo el año a pie y en vehículo privado.',
       'Disponible toute l’année à pied et en voiture privée.',
       'Disponível o ano todo a pé e em carro privado.',
-      'سال بھر پیدل اور نجی گاڑی کے ساتھ دستیاب۔',
     ),
     priceNote: '',
     scheduleNote: '',
@@ -705,13 +652,13 @@ export const TOURS: Tour[] = [
     itinerary: [
       {
         day: 1,
-        title: l('Исторический центр и гастрономия', 'Historic Center & Dining', 'Centro histórico y cocina', 'Centre historique et cuisine', 'Centro histórico e culinária', 'تاریخی مرکز اور کھانے'),
-        description: l('Прогулка по площадям, музей и дегустация бешбармака и лагмана.', 'Guided walk, museum visit, and tasting of beshbarmak and lagman.', 'Paseo guiado, museo y cena típica.', 'Visite guidée, musée et dîner local.', 'Caminhada guiada, museu e jantar típico.', 'تاریخی چوک، عجائب گھر اور روایتی کھانوں کی ضیافت۔'),
+        title: l('Исторический центр и гастрономия', 'Historic Center & Dining', 'Centro histórico y cocina', 'Centre historique et cuisine', 'Centro histórico e culinária'),
+        description: l('Прогулка по площадям, музей и дегустация бешбармака и лагмана.', 'Guided walk, museum visit, and tasting of beshbarmak and lagman.', 'Paseo guiado, museo y cena típica.', 'Visite guidée, musée et dîner local.', 'Caminhada guiada, museu e jantar típico.'),
       },
       {
         day: 2,
-        title: l('Ошский базар и ремёсла', 'Osh Bazaar & Crafts', 'Bazar de Osh y artesanía', 'Bazar d’Osh et artisanat', 'Bazar de Osh e artesanato', 'اوش بازار اور دستکاری'),
-        description: l('Знакомство со специями, лепёшками, сухофруктами и сувенирами ручной работы.', 'Discover local spices, flatbreads, dried fruits, and handmade felt gifts.', 'Aromas del bazar y recuerdos hechos a mano.', 'Épices, pains chauds et objets artisanaux.', 'Especiarias, pães e lembranças artesanais.', 'مسالوں، تازہ روٹی اور ہاتھ سے بنی سوغاتوں کی سیر۔'),
+        title: l('Ошский базар и ремёсла', 'Osh Bazaar & Crafts', 'Bazar de Osh y artesanía', 'Bazar d’Osh et artisanat', 'Bazar de Osh e artesanato'),
+        description: l('Знакомство со специями, лепёшками, сухофруктами и сувенирами ручной работы.', 'Discover local spices, flatbreads, dried fruits, and handmade felt gifts.', 'Aromas del bazar y recuerdos hechos a mano.', 'Épices, pains chauds et objets artisanaux.', 'Especiarias, pães e lembranças artesanais.'),
       },
     ],
   },
