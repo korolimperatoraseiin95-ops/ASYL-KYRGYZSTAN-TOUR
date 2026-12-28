@@ -3,7 +3,9 @@ import {HAS_ASSISTANT_API} from '../data/features';
 
 /** Floating WhatsApp button at the right edge; sits above the assistant button when there is one. */
 export function WhatsAppButton() {
-  const {buildWhatsAppUrl} = useApp();
+  const {buildWhatsAppUrl, hasPhoneContact} = useApp();
+  if (!hasPhoneContact) return null;
+
   return (
     <a
       href={buildWhatsAppUrl('Hello ASYL TOUR!')}

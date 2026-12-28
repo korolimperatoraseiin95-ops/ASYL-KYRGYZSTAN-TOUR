@@ -8,6 +8,12 @@ interface SafeImageProps {
   loading?: 'lazy' | 'eager';
 }
 
+/** Each built-in photo also has an 800px copy, so cards and phones download less. */
+function photoSrcSet(src: string): string | undefined {
+  if (!/\/assets\/photos\/[^/]+\.webp$/.test(src)) return undefined;
+  return `${src.replace(/\.webp$/, '-800.webp')} 800w, ${src} 1440w`;
+}
+
 export function SafeImage({src, alt, className = '', loading = 'lazy'}: SafeImageProps) {
   const [failed, setFailed] = useState(false);
 
@@ -26,6 +32,8 @@ export function SafeImage({src, alt, className = '', loading = 'lazy'}: SafeImag
 
   return (
     <img
+      srcSet={photoSrcSet(src)}
+      sizes={loading === 'eager' ? '100vw' : '(min-width: 1024px) 34vw, (min-width: 640px) 50vw, 70vw'}
       src={src}
       alt={alt}
       loading={loading}

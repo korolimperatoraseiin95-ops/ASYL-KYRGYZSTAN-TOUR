@@ -1,8 +1,10 @@
-import {ArrowRight, Instagram, Map as MapIcon, Play} from 'lucide-react';
+import {ArrowRight, Instagram, MapPin, Map as MapIcon, Play} from 'lucide-react';
 import {useApp} from '../context/AppContext';
 import {MEDIA} from '../data/assets';
 import {DESTINATIONS} from '../data/destinations';
 import {UI} from '../data/translations';
+import {HeroCards} from '../components/HeroCards';
+import {HeroScene} from '../components/HeroScene';
 import {SafeImage} from '../components/SafeImage';
 import {
   EthnoCardCorners,
@@ -23,44 +25,38 @@ export function HomePage() {
   return (
     <div className="ethno-felt-light">
       {/* Hero */}
-      <section className="relative h-[88vh] min-h-[560px] max-h-[880px] flex items-end overflow-hidden bg-earth-950">
-        <SafeImage
-          src={MEDIA.alaArcha}
-          alt={UI.hero.title[lang]}
-          loading="eager"
-          className="absolute inset-0 w-full h-full object-cover"
-        />
+      <section className="relative min-h-[92vh] flex items-end lg:items-center overflow-hidden bg-[#0a2348]">
+        <HeroScene alt={UI.hero.sceneAlt[lang]} />
         <div
-          className="absolute inset-0 bg-gradient-to-t from-earth-950/88 via-earth-950/38 to-earth-950/25"
+          className="absolute inset-0 bg-gradient-to-t from-[#04122b]/70 via-[#04122b]/30 to-transparent lg:bg-gradient-to-r lg:from-[#04122b]/62 lg:via-[#04122b]/18 lg:to-transparent"
           aria-hidden="true"
         />
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-5 sm:px-8 pb-16 sm:pb-24 asyl-fade-up">
-          <p className="text-xs sm:text-sm tracking-wide text-gold-400 font-medium mb-4">
-            {UI.hero.locationLine[lang]}
-          </p>
-          <h1
-            className="font-display text-white font-semibold leading-[1.06] max-w-3xl"
-            style={{fontSize: 'clamp(2.45rem, 5vw, 4.4rem)'}}
-          >
-            {UI.hero.title[lang]}
-          </h1>
-          <p className="mt-5 text-base sm:text-lg text-white/85 max-w-xl leading-relaxed">
-            {UI.hero.subtitle[lang]}
-          </p>
-          <div className="mt-8 flex flex-wrap items-center gap-3.5">
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-5 sm:px-8 pt-28 pb-28 lg:pt-24 lg:pb-14 grid grid-cols-1 lg:grid-cols-12 gap-9 lg:gap-8 items-center">
+          <div className="lg:col-span-7 text-white asyl-fade-up">
+            <p className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/40 bg-[#0d3a75]/70 text-xs font-semibold tracking-[0.16em]">
+              <MapPin className="w-3.5 h-3.5" />
+              DISCOVER KYRGYZSTAN
+            </p>
+            <h1
+              className="mt-5 font-bold leading-[1.06] tracking-tight [text-shadow:0_3px_24px_rgb(4_18_43/0.55)]"
+              style={{fontSize: 'clamp(2.4rem, 5.4vw, 4.9rem)'}}
+            >
+              {UI.hero.sceneTitle[lang]}{' '}
+              <span className="text-[#7fe3d4]">{UI.hero.sceneTitleAccent[lang]}</span>
+            </h1>
+            <p className="mt-5 text-base sm:text-xl text-white/95 leading-relaxed max-w-lg [text-shadow:0_2px_12px_rgb(4_18_43/0.7)]">
+              {UI.hero.sceneSubtitle[lang]}
+            </p>
             <button
               onClick={() => navigate('tours')}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-gold-500 text-earth-950 text-sm font-semibold hover:bg-gold-400 transition-colors cursor-pointer whitespace-nowrap"
+              className="mt-7 inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-white text-[#0b2a55] text-base font-bold shadow-xl hover:bg-[#d9f7f1] transition-colors cursor-pointer whitespace-nowrap"
             >
-              <span>{UI.hero.ctaTours[lang]}</span>
+              <span>{UI.hero.sceneCta[lang]}</span>
               <ArrowRight className="w-4 h-4 rtl:rotate-180" />
             </button>
-            <button
-              onClick={() => navigate('discover')}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-md border border-white/40 text-white text-sm font-medium hover:bg-white/10 transition-colors cursor-pointer whitespace-nowrap"
-            >
-              <span>{UI.hero.ctaAbout[lang]}</span>
-            </button>
+          </div>
+          <div className="lg:col-span-5">
+            <HeroCards />
           </div>
         </div>
       </section>

@@ -7,7 +7,7 @@ import {ShyrdakBorderStrip} from './KyrgyzOrnament';
 import type {PageRoute} from '../types';
 
 export function Footer() {
-  const {lang, navigate, adminState, setIsAdminOpen, buildWhatsAppUrl} = useApp();
+  const {lang, navigate, adminState, setIsAdminOpen, buildWhatsAppUrl, hasPhoneContact} = useApp();
 
   const links: {key: PageRoute; label: string}[] = [
     {key: 'home', label: UI.nav.home[lang]},
@@ -47,15 +47,19 @@ export function Footer() {
                 <Instagram className="w-4 h-4" />
                 <span>{adminState.settings.instagramHandle}</span>
               </a>
-              <span className="text-white/25" aria-hidden="true">·</span>
-              <a
-                href={buildWhatsAppUrl('Hello ASYL TOUR!')}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xs font-medium text-white/80 hover:text-gold-400 transition-colors"
-              >
-                WhatsApp
-              </a>
+              {hasPhoneContact && (
+                <>
+                  <span className="text-white/25" aria-hidden="true">·</span>
+                  <a
+                    href={buildWhatsAppUrl('Hello ASYL TOUR!')}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-xs font-medium text-white/80 hover:text-gold-400 transition-colors"
+                  >
+                    WhatsApp
+                  </a>
+                </>
+              )}
             </div>
           </div>
 
@@ -86,10 +90,12 @@ export function Footer() {
                 <MapPin className="w-4 h-4 mt-0.5 text-gold-400 shrink-0" />
                 <span>{UI.contacts.addressValue[lang]}</span>
               </p>
-              <p className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-gold-400 shrink-0" />
-                <span dir="ltr" className="tabular-nums">{adminState.settings.phone}</span>
-              </p>
+              {hasPhoneContact && (
+                <p className="flex items-center gap-2.5">
+                  <Phone className="w-4 h-4 text-gold-400 shrink-0" />
+                  <span dir="ltr" className="tabular-nums">{adminState.settings.phone}</span>
+                </p>
+              )}
               <p className="text-xs text-white/55">{UI.contacts.hoursValue[lang]}</p>
             </div>
           </div>
@@ -99,6 +105,7 @@ export function Footer() {
           <summary className="cursor-pointer hover:text-gold-400 transition-colors">
             {UI.footer.mediaCredits[lang]}
           </summary>
+          <p className="mt-3">{UI.footer.mediaResized[lang]}</p>
           <ul className="mt-3 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-1.5">
             {MEDIA_CREDITS.map((credit) => (
               <li key={credit.page} className="break-words">

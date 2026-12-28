@@ -2,11 +2,12 @@ import {useEffect, useMemo, useState} from 'react';
 import {ArrowRight, MessageCircle, X} from 'lucide-react';
 import {useApp} from '../context/AppContext';
 import {DESTINATIONS} from '../data/destinations';
+import {InstagramContactLink} from './InstagramContactLink';
 import {UI} from '../data/translations';
 import type {DestinationId, SeasonId, TourCategory, TripBuilderCriteria} from '../types';
 
 export function TripBuilderModal() {
-  const {lang, isBuilderOpen, setIsBuilderOpen, tours, navigate, buildWhatsAppUrl} = useApp();
+  const {lang, isBuilderOpen, setIsBuilderOpen, tours, navigate, buildWhatsAppUrl, hasPhoneContact} = useApp();
 
   const [criteria, setCriteria] = useState<TripBuilderCriteria>({
     destinationId: 'any',
@@ -243,15 +244,19 @@ export function TripBuilderModal() {
                 </div>
               )}
 
-              <a
-                href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-5 rounded-md bg-gold-500 text-earth-950 text-sm font-semibold hover:bg-gold-400 transition-colors"
-              >
-                <MessageCircle className="w-4 h-4" />
-                <span>{UI.builder.sendWhatsapp[lang]}</span>
-              </a>
+              {hasPhoneContact ? (
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-5 rounded-md bg-gold-500 text-earth-950 text-sm font-semibold hover:bg-gold-400 transition-colors"
+                >
+                  <MessageCircle className="w-4 h-4" />
+                  <span>{UI.builder.sendWhatsapp[lang]}</span>
+                </a>
+              ) : (
+                <InstagramContactLink />
+              )}
             </div>
           )}
         </div>

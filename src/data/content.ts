@@ -6,11 +6,12 @@ import type {
   SiteSettings,
 } from '../types';
 import {MEDIA} from './assets';
+import {PLACEHOLDER_WHATSAPP} from './features';
 import {l} from './translations';
 
 export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   phone: '+996 555 000 000',
-  whatsappNumber: '996555000000',
+  whatsappNumber: PLACEHOLDER_WHATSAPP,
   instagramHandle: '@asyl_tour_kg',
   instagramUrl: 'https://www.instagram.com/asyl_tour_kg/',
   email: 'info@asyltour.kg',

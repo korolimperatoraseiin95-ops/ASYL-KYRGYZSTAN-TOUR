@@ -13,6 +13,7 @@ import {
   DEFAULT_SITE_SETTINGS,
 } from '../data/content';
 import {TOURS} from '../data/tours';
+import {PLACEHOLDER_WHATSAPP} from '../data/features';
 import {LANGUAGES} from '../data/translations';
 
 const LANG_STORAGE_KEY = 'asyl_tour_lang';
@@ -94,6 +95,8 @@ interface AppContextValue {
   isAssistantOpen: boolean;
   setIsAssistantOpen: (open: boolean) => void;
   buildWhatsAppUrl: (message: string) => string;
+  /** False on the published site while the phone is still a placeholder; contacts then go to Instagram. */
+  hasPhoneContact: boolean;
 }
 
 const AppContext = createContext<AppContextValue | null>(null);
@@ -188,8 +191,10 @@ export function AppProvider({children}: {children: ReactNode}) {
 
   const closeBooking = () => setBookingTourSlug(null);
 
+  const cleanPhone = adminState.settings.whatsappNumber.replace(/\D/g, '') || PLACEHOLDER_WHATSAPP;
+  const hasPhoneContact = import.meta.env.MODE !== 'pages' || cleanPhone !== PLACEHOLDER_WHATSAPP;
+
   const buildWhatsAppUrl = (message: string) => {
-    const cleanPhone = adminState.settings.whatsappNumber.replace(/\D/g, '') || '996555000000';
     return `https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`;
   };
 
@@ -219,6 +224,7 @@ export function AppProvider({children}: {children: ReactNode}) {
         isAssistantOpen,
         setIsAssistantOpen,
         buildWhatsAppUrl,
+        hasPhoneContact,
       }}
     >
       {children}

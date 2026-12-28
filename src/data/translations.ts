@@ -42,6 +42,15 @@ export const UI = {
     close: l('Закрыть', 'Close', 'Cerrar', 'Fermer', 'Fechar'),
   },
   hero: {
+    sceneTitle: l('Кыргызстан начинается', 'Kyrgyzstan starts', 'Kirguistán empieza', 'Le Kirghizistan commence', 'O Quirguistão começa'),
+    sceneTitleAccent: l('здесь.', 'here.', 'aquí.', 'ici.', 'aqui.'),
+    sceneSubtitle: l('Откройте для себя места, в которые хочется возвращаться.', 'Discover places you will want to come back to.', 'Descubra lugares a los que querrá volver.', 'Découvrez des lieux où l’on a envie de revenir.', 'Descubra lugares para onde você vai querer voltar.'),
+    sceneCta: l('Начать путешествие', 'Start your journey', 'Empezar el viaje', 'Commencer le voyage', 'Começar a viagem'),
+    sceneAlt: l('Горное озеро Ала-Куль', 'Ala-Kul mountain lake', 'Lago de montaña Ala-Kul', 'Lac de montagne Ala-Koul', 'Lago de montanha Ala-Kul'),
+    cardPeak: l('Пик Каракол', 'Karakol Peak', 'Pico Karakol', 'Pic Karakol', 'Pico Karakol'),
+    cardYurts: l('Сон-Куль', 'Song-Kul', 'Song-Kul', 'Song-Koul', 'Song-Kul'),
+    cardRiver: l('Горная река', 'Mountain river', 'Río de montaña', 'Rivière', 'Rio de montanha'),
+    cardCanyon: l('Джети-Огуз', 'Jeti-Oguz', 'Jeti-Oguz', 'Djety-Oguz', 'Jeti-Oguz'),
     title: l(
       'Откройте сердце Кыргызстана',
       'Discover the Heart of Kyrgyzstan',
@@ -316,6 +325,8 @@ export const UI = {
     phoneLabel: l('Телефон', 'Phone', 'Teléfono', 'Téléphone', 'Telefone'),
     contactBtn: l('Связаться с нами', 'Contact Us', 'Contáctanos', 'Nous contacter', 'Fale conosco'),
     messageLabel: l('Сообщение', 'Message', 'Mensaje', 'Message', 'Mensagem'),
+    writeInstagram: l('Написать в Instagram', 'Message us on Instagram', 'Escribir por Instagram', 'Écrire sur Instagram', 'Escrever no Instagram'),
+    instagramNote: l('Напишите нам в Instagram: поможем выбрать тур и даты.', 'Message us on Instagram and we will help you choose a tour and dates.', 'Escríbanos por Instagram y le ayudaremos a elegir tour y fechas.', 'Écrivez-nous sur Instagram, nous vous aiderons à choisir un circuit et des dates.', 'Escreva para nós no Instagram e ajudaremos a escolher o passeio e as datas.'),
     formSentNote: l('Нажатие откроет WhatsApp с вашим текстом сообщения.', 'Clicking sends you to WhatsApp with your prepared message.', 'El botón abrirá WhatsApp con tu mensaje listo.', 'Le bouton ouvre WhatsApp avec votre message prêt.', 'O botão abrirá o WhatsApp com sua mensagem pronta.'),
   },
   instagram: {
@@ -349,6 +360,7 @@ export const UI = {
     contacts: l('Контакты', 'Contacts', 'Contacto', 'Contacts', 'Contatos'),
     rights: l('Все права защищены.', 'All rights reserved.', 'Todos los derechos reservados.', 'Tous droits réservés.', 'Todos os direitos reservados.'),
     mediaCredits: l('Авторы фото и видео', 'Photo and video credits', 'Créditos de fotos y vídeos', 'Crédits photo et vidéo', 'Créditos de fotos e vídeos'),
+    mediaResized: l('Размер фото и видео уменьшен.', 'Photos and videos were resized.', 'Se redujo el tamaño de las fotos y los vídeos.', 'Les photos et vidéos ont été redimensionnées.', 'As fotos e os vídeos foram redimensionados.'),
     adminAccess: l('Управление контентом', 'Manage content', 'Gestionar contenido', 'Gérer le contenu', 'Gerenciar conteúdo'),
   },
 } as const;

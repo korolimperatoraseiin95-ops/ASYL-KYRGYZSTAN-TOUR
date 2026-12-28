@@ -141,7 +141,38 @@
   }
 }
 
+.asyl-hero-zoom {
+  transform-origin: 50% 60%;
+  animation: asylHeroZoom 24s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes asylHeroZoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.06);
+  }
+}
+
+.asyl-hero-card {
+  animation: asylHeroCard 7s ease-in-out infinite;
+}
+
+@keyframes asylHeroCard {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .asyl-hero-zoom,
+  .asyl-hero-card,
   .asyl-fade-up,
   .asyl-modal-in {
     animation: none;
