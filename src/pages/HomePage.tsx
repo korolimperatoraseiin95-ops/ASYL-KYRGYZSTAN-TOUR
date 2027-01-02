@@ -42,7 +42,7 @@ export function HomePage() {
               style={{fontSize: 'clamp(2.4rem, 5.4vw, 4.9rem)'}}
             >
               {UI.hero.sceneTitle[lang]}{' '}
-              <span className="text-[#7fe3d4]">{UI.hero.sceneTitleAccent[lang]}</span>
+              <span className="inline-block text-[#7fe3d4]">{UI.hero.sceneTitleAccent[lang]}</span>
             </h1>
             <p className="mt-5 text-base sm:text-xl text-white/95 leading-relaxed max-w-lg [text-shadow:0_2px_12px_rgb(4_18_43/0.7)]">
               {UI.hero.sceneSubtitle[lang]}
@@ -340,7 +340,7 @@ export function HomePage() {
             </div>
             <div>
               <p className="font-display text-4xl font-semibold text-earth-900 tabular-nums">5</p>
-              <p className="mt-1 text-xs text-earth-800/65">RU · EN · ES · FR · PT</p>
+              <p className="mt-1 text-xs text-earth-800/65">RU · EN · ES · FR · PT · KO · JA · ZH</p>
             </div>
           </div>
         </div>

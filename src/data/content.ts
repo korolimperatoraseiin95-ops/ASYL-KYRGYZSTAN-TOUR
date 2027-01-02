@@ -287,11 +287,11 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-languages',
     question: l('На каких языках работает сайт и сопровождение?', 'Which languages are supported?', '¿Qué idiomas están disponibles?', 'Quelles langues sont disponibles ?', 'Quais idiomas são oferecidos?'),
     answer: l(
-      'Сайт полностью переведён на русский, английский, испанский, французский и португальский. Сопровождение гидов согласовывается заранее.',
-      'The platform supports Russian, English, Spanish, French, and Portuguese. Guide languages are arranged individually when booking.',
-      'La web está disponible en 5 idiomas; el idioma del guía se coordina al reservar.',
-      'Le site est disponible en 5 langues ; la langue du guide est confirmée à la réservation.',
-      'O site está em 5 idiomas e o idioma do guia é confirmado na reserva.',
+      'Сайт полностью переведён на русский, английский, испанский, французский, португальский, корейский, японский и китайский. Сопровождение гидов согласовывается заранее.',
+      'The platform supports Russian, English, Spanish, French, Portuguese, Korean, Japanese, and Chinese. Guide languages are arranged individually when booking.',
+      'La web está disponible en 8 idiomas; el idioma del guía se coordina al reservar.',
+      'Le site est disponible en 8 langues ; la langue du guide est confirmée à la réservation.',
+      'O site está em 8 idiomas e o idioma do guia é confirmado na reserva.',
     ),
   },
 ];

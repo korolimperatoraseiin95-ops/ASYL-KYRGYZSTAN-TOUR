@@ -14,7 +14,7 @@ import {
 } from '../data/content';
 import {TOURS} from '../data/tours';
 import {PLACEHOLDER_WHATSAPP} from '../data/features';
-import {LANGUAGES} from '../data/translations';
+import {fillLanguages, LANGUAGES} from '../data/translations';
 
 const LANG_STORAGE_KEY = 'asyl_tour_lang';
 const ADMIN_STORAGE_KEY = 'asyl_tour_admin_state_v1';
@@ -55,7 +55,7 @@ function loadInitialAdminState(): AdminManagedState {
   try {
     const raw = localStorage.getItem(ADMIN_STORAGE_KEY);
     if (!raw) return DEFAULT_ADMIN_STATE;
-    const parsed = JSON.parse(raw) as Partial<AdminManagedState> & {contentVersion?: number};
+    const parsed = fillLanguages(JSON.parse(raw)) as Partial<AdminManagedState> & {contentVersion?: number};
     const isCurrent = parsed.contentVersion === CONTENT_VERSION;
     return {
       customTours: Array.isArray(parsed.customTours) ? parsed.customTours : [],
@@ -115,7 +115,7 @@ export function AppProvider({children}: {children: ReactNode}) {
   const [isAssistantOpen, setIsAssistantOpen] = useState(false);
 
   useEffect(() => {
-    document.documentElement.lang = lang;
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
     document.documentElement.dir = 'ltr';
     try {
       localStorage.setItem(LANG_STORAGE_KEY, lang);

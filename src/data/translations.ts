@@ -1,4 +1,5 @@
 import type {Language, LocalizedText} from '../types';
+import {ASIAN_TEXTS} from './asianTranslations';
 
 export interface LanguageOption {
   code: Language;
@@ -14,7 +15,27 @@ export const LANGUAGES: LanguageOption[] = [
   {code: 'es', short: 'ES', label: 'Spanish', native: 'Español', dir: 'ltr'},
   {code: 'fr', short: 'FR', label: 'French', native: 'Français', dir: 'ltr'},
   {code: 'pt', short: 'PT', label: 'Portuguese', native: 'Português', dir: 'ltr'},
+  {code: 'ko', short: 'KO', label: 'Korean', native: '한국어', dir: 'ltr'},
+  {code: 'ja', short: 'JA', label: 'Japanese', native: '日本語', dir: 'ltr'},
+  {code: 'zh', short: 'ZH', label: 'Chinese', native: '简体中文', dir: 'ltr'},
 ];
+
+/** Korean, Japanese and Chinese for an English text; untranslated texts stay in English. */
+const asianTexts = (en: string): Pick<LocalizedText, 'ko' | 'ja' | 'zh'> => {
+  const [ko, ja, zh] = ASIAN_TEXTS[en] ?? [en, en, en];
+  return {ko, ja, zh};
+};
+
+/** Adds missing languages to content that the browser saved before they existed. */
+export function fillLanguages<T>(value: T): T {
+  if (Array.isArray(value)) return value.map(fillLanguages) as T;
+  if (!value || typeof value !== 'object') return value;
+  const record = value as Record<string, unknown>;
+  if (typeof record.ru === 'string' && typeof record.en === 'string') {
+    return {...asianTexts(record.en), ...record} as T;
+  }
+  return Object.fromEntries(Object.entries(record).map(([key, item]) => [key, fillLanguages(item)])) as T;
+}
 
 export const l = (
   ru: string,
@@ -22,7 +43,7 @@ export const l = (
   es: string,
   fr: string,
   pt: string,
-): LocalizedText => ({ru, en, es, fr, pt});
+): LocalizedText => ({ru, en, es, fr, pt, ...asianTexts(en)});
 
 export const UI = {
   nav: {

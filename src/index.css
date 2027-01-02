@@ -53,11 +53,42 @@
   }
 }
 
+/* The brand fonts have no Korean, Japanese or Chinese letters: use the device's own, no download. */
+html:lang(ko) {
+  --font-sans: "Manrope", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif;
+  --font-display: "Yeseva One", var(--font-sans);
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+html:lang(ja) {
+  --font-sans: "Manrope", "Hiragino Sans", "Yu Gothic UI", "Meiryo", "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+  --font-display: "Yeseva One", var(--font-sans);
+  line-break: strict;
+  word-break: auto-phrase;
+}
+
+html:lang(zh) {
+  --font-sans: "Manrope", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
+  --font-display: "Yeseva One", var(--font-sans);
+  line-break: strict;
+}
+
 .font-display {
   font-family: var(--font-display);
   /* Yeseva One has a single weight: never fake a bold */
   font-weight: 400;
   font-synthesis: none;
+}
+
+/* Keep the country name whole in page titles */
+html:lang(zh) h1 {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+:is(:lang(ko), :lang(ja), :lang(zh)).font-display {
+  font-weight: 700;
 }
 
 .ornament-rule {

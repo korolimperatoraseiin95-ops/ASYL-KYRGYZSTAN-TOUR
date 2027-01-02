@@ -27,6 +27,9 @@ const LANGUAGE_NAMES: Record<string, string> = {
   es: 'Spanish',
   fr: 'French',
   pt: 'Portuguese',
+  ko: 'Korean',
+  ja: 'Japanese',
+  zh: 'Simplified Chinese',
 };
 
 function buildSystemInstruction(lang: string): string {
